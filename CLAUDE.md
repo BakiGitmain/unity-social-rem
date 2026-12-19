@@ -45,6 +45,12 @@ in English, Amharic, or both.
   when logged in also saved to `lesson_progress` via the `save_lesson_progress` RPC (keeps the higher values), and
   merged on login by `<ProgressSync>`. Shown as bars on lesson cards (unit page) and unit cards (grade page).
 - The full quiz is lazy-loaded in the browser; the notes are hidden while it runs (focus mode).
+- **Read aloud** (speaker button next to the notes-language switch, same places as Rem): browser `speechSynthesis`
+  only (free, offline, nothing sent; NOT OpenAI). Learn = the current part (Next/Back keeps reading), Read all = from
+  the part on screen, Main Topics = all topics. Pure + tested `src/lib/speech/script.ts` (math/symbols → words, IPA
+  dropped, short segments, English/Amharic voice chosen per sentence by script); UI `components/study/read-aloud.tsx`
+  highlights the block being read (`data-speak-part` / `data-speak-blocks`, CSS `.speak-now`). No Amharic voice on the
+  device → reads the English notes with a note (Edge has Amharic voices). Speed 1× / 1.25× / 0.8× in localStorage.
 
 ## Math toolkit (all math lessons)
 - Math is DATA, never images: inline LaTeX in `$…$` in any text (KaTeX: `components/math/tex.tsx`, also in Rem chat via

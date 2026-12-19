@@ -1,0 +1,1602 @@
+{
+  "subject": "english",
+  "grade": 9,
+  "unit": {
+    "number": 4,
+    "slug": "unit-4",
+    "label": {
+      "en": "Unit Four",
+      "am": "ምዕራፍ አራት"
+    },
+    "title": {
+      "en": "Artificial Intelligence",
+      "am": "ሰው ሠራሽ አስተውሎት (Artificial Intelligence)"
+    },
+    "description": {
+      "en": "Pronunciation, so and neither, apologizing, a reading on new technologies and jobs, collocations, phrasal verbs and the past passive.",
+      "am": "አነባበብ፣ so እና neither፣ ይቅርታ መጠየቅ፣ ስለ አዳዲስ ቴክኖሎጂዎችና ሥራ ንባብ፣ ተጓዳኝ ቃላት፣ ሐረጋዊ ግሶችና ያለፈ ጊዜ ተገብሮ።"
+    }
+  },
+  "lesson": {
+    "code": "4.3",
+    "slug": "4-3",
+    "sort_order": 3,
+    "minutes": 11,
+    "section": {
+      "code": "4.3",
+      "title": {
+        "en": "Vocabulary: Collocations and Phrasal Verbs",
+        "am": "ቃላት፦ ተጓዳኝ ቃላትና ሐረጋዊ ግሶች"
+      }
+    },
+    "title": {
+      "en": "Vocabulary: Collocations and Phrasal Verbs",
+      "am": "ቃላት፦ ተጓዳኝ ቃላትና ሐረጋዊ ግሶች"
+    },
+    "summary": {
+      "en": "Learn word partners (big mistake, heavy rain, rich culture, strong wind, make a decision, do homework) and the phrasal verbs name after, take after, bring up, carry on, call up, plus other common exam phrasal verbs.",
+      "am": "የቃላት ጥምረቶችን (big mistake፣ heavy rain፣ rich culture፣ strong wind፣ make a decision፣ do homework) እና name after፣ take after፣ bring up፣ carry on፣ call up ሐረጋዊ ግሶችን፣ እንዲሁም ሌሎች የተለመዱ የፈተና ሐረጋዊ ግሶችን መማር።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "What is a collocation?",
+        "am": "ተጓዳኝ ቃል ምንድን ነው?"
+      },
+      "icon": "layers",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "definition",
+          "title": {
+            "en": "Collocation",
+            "am": "ተጓዳኝ ቃላት (Collocation)"
+          },
+          "text": {
+            "en": "A **collocation** is a pair or group of words that usually go together. We say **heavy rain** (not \"strong rain\") and **strong wind** (not \"heavy wind\"). There is no rule: you learn them by reading and listening.",
+            "am": "**ተጓዳኝ ቃላት (collocation)** ብዙ ጊዜ አብረው የሚሄዱ ጥንድ ወይም የቃላት ቡድን ናቸው። **heavy rain** እንላለን (\"strong rain\" አይደለም)፣ **strong wind** እንላለን (\"heavy wind\" አይደለም)። ሕግ የለውም፤ በማንበብና በማዳመጥ ይማራሉ።"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Adjective",
+              "am": "ቅጽል"
+            },
+            {
+              "en": "Nouns it goes with",
+              "am": "አብሮት የሚሄዱ ስሞች"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "big",
+                "am": "big"
+              },
+              {
+                "en": "disappointment, failure, mistake, surprise",
+                "am": "disappointment, failure, mistake, surprise"
+              }
+            ],
+            [
+              {
+                "en": "heavy",
+                "am": "heavy"
+              },
+              {
+                "en": "bag, box, rain, snow, suitcase, traffic",
+                "am": "bag, box, rain, snow, suitcase, traffic"
+              }
+            ],
+            [
+              {
+                "en": "rich",
+                "am": "rich"
+              },
+              {
+                "en": "culture, history, people, vocabulary",
+                "am": "culture, history, people, vocabulary"
+              }
+            ],
+            [
+              {
+                "en": "strong",
+                "am": "strong"
+              },
+              {
+                "en": "accent, drink, smell, taste, wind, stand (opinion)",
+                "am": "accent, drink, smell, taste, wind, stand (opinion)"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Verb collocations: make, do, take, have",
+        "am": "የግስ ጥምረቶች፦ make፣ do፣ take፣ have"
+      },
+      "icon": "list-checks",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Verb",
+              "am": "ግስ"
+            },
+            {
+              "en": "Common partners",
+              "am": "የተለመዱ ጥምረቶች"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "make",
+                "am": "make"
+              },
+              {
+                "en": "a mistake, a decision, a noise, money, progress, an effort, a plan, friends",
+                "am": "a mistake, a decision, a noise, money, progress, an effort, a plan, friends"
+              }
+            ],
+            [
+              {
+                "en": "do",
+                "am": "do"
+              },
+              {
+                "en": "homework, housework, business, your best, exercise, a favour, research",
+                "am": "homework, housework, business, your best, exercise, a favour, research"
+              }
+            ],
+            [
+              {
+                "en": "take",
+                "am": "take"
+              },
+              {
+                "en": "a photo, a break, an exam, a bus/taxi, care of, part in",
+                "am": "a photo, a break, an exam, a bus/taxi, care of, part in"
+              }
+            ],
+            [
+              {
+                "en": "have",
+                "am": "have"
+              },
+              {
+                "en": "breakfast, a party, a rest, fun, a good time",
+                "am": "breakfast, a party, a rest, fun, a good time"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "make or do?",
+            "am": "make ወይስ do?"
+          },
+          "text": {
+            "en": "**make** = create or produce something new (make a cake, make a plan). **do** = activities, work and tasks (do the dishes, do homework). Remember: \"I **made** a mistake when I **did** my homework.\"",
+            "am": "**make** = አዲስ ነገር መፍጠር ወይም ማምረት (make a cake፣ make a plan)። **do** = ተግባራት፣ ሥራና ኃላፊነቶች (do the dishes፣ do homework)። አስታውሱ፦ \"I **made** a mistake when I **did** my homework.\""
+          }
+        },
+        {
+          "type": "keypoint",
+          "variant": "note",
+          "title": {
+            "en": "Verb + preposition",
+            "am": "ግስ + መስተዋድድ"
+          },
+          "text": {
+            "en": "These are collocations too: depend **on**, interested **in**, good **at**, afraid **of**, responsible **for**, listen **to**, agree **with** someone.",
+            "am": "እነዚህም ጥምረቶች ናቸው፦ depend **on**፣ interested **in**፣ good **at**፣ afraid **of**፣ responsible **for**፣ listen **to**፣ agree **with** someone።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Phrasal verbs from the module letter",
+        "am": "ከሞጁሉ ደብዳቤ የተገኙ ሐረጋዊ ግሶች"
+      },
+      "icon": "scroll-text",
+      "blocks": [
+        {
+          "type": "example",
+          "title": {
+            "en": "Dear Tigist (module letter)",
+            "am": "ውድ ትግስት (የሞጁሉ ደብዳቤ)"
+          },
+          "text": {
+            "en": "\"...My sister decided to **name** her child **after** his grandfather. In fact her child **takes after** his father. She also finds it hard to imagine **bringing up** her first child. However, with my mother's help she **carried on** to bring her child up. ... I will **call** you **up** as soon as I can.\"",
+            "am": "\"...My sister decided to **name** her child **after** his grandfather. In fact her child **takes after** his father. She also finds it hard to imagine **bringing up** her first child. However, with my mother's help she **carried on** to bring her child up. ... I will **call** you **up** as soon as I can.\"\n(እህቴ ልጇን በአያቱ ስም ሰየመች፤ ልጁ አባቱን ይመስላል፤ ልጅ ማሳደግ ከባድ መስሎአት ነበር፤ በእናቴ እርዳታ ቀጠለች፤ በቅርቡ እደውልልሻለሁ።)"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Phrasal verb",
+              "am": "ሐረጋዊ ግስ"
+            },
+            {
+              "en": "Meaning",
+              "am": "ትርጉም"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "name (someone) after",
+                "am": "name (someone) after"
+              },
+              {
+                "en": "give a child the same name as another person",
+                "am": "በሌላ ሰው ስም መሰየም"
+              }
+            ],
+            [
+              {
+                "en": "take after",
+                "am": "take after"
+              },
+              {
+                "en": "look or behave like an older family member",
+                "am": "የቤተሰብ አባልን መምሰል"
+              }
+            ],
+            [
+              {
+                "en": "bring up",
+                "am": "bring up"
+              },
+              {
+                "en": "raise and care for a child",
+                "am": "ልጅ ማሳደግ"
+              }
+            ],
+            [
+              {
+                "en": "carry on",
+                "am": "carry on"
+              },
+              {
+                "en": "continue",
+                "am": "መቀጠል"
+              }
+            ],
+            [
+              {
+                "en": "call (someone) up",
+                "am": "call (someone) up"
+              },
+              {
+                "en": "telephone someone",
+                "am": "ስልክ መደወል"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "More phrasal verbs for the exam",
+        "am": "ለፈተና ተጨማሪ ሐረጋዊ ግሶች"
+      },
+      "icon": "git-branch",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Phrasal verb",
+              "am": "ሐረጋዊ ግስ"
+            },
+            {
+              "en": "Meaning",
+              "am": "ትርጉም"
+            },
+            {
+              "en": "Example",
+              "am": "ምሳሌ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "look after",
+                "am": "look after"
+              },
+              {
+                "en": "take care of",
+                "am": "መንከባከብ"
+              },
+              {
+                "en": "She looks after her little brother.",
+                "am": "She looks after her little brother."
+              }
+            ],
+            [
+              {
+                "en": "look for",
+                "am": "look for"
+              },
+              {
+                "en": "try to find",
+                "am": "መፈለግ"
+              },
+              {
+                "en": "I'm looking for my keys.",
+                "am": "I'm looking for my keys."
+              }
+            ],
+            [
+              {
+                "en": "give up",
+                "am": "give up"
+              },
+              {
+                "en": "stop trying / stop a habit",
+                "am": "መተው"
+              },
+              {
+                "en": "Don't give up; you can pass!",
+                "am": "Don't give up; you can pass!"
+              }
+            ],
+            [
+              {
+                "en": "put off",
+                "am": "put off"
+              },
+              {
+                "en": "postpone, delay",
+                "am": "ማስተላለፍ"
+              },
+              {
+                "en": "They put off the meeting until Monday.",
+                "am": "They put off the meeting until Monday."
+              }
+            ],
+            [
+              {
+                "en": "turn down",
+                "am": "turn down"
+              },
+              {
+                "en": "refuse; make quieter",
+                "am": "አለመቀበል፤ ድምፅ መቀነስ"
+              },
+              {
+                "en": "He turned down the job offer.",
+                "am": "He turned down the job offer."
+              }
+            ],
+            [
+              {
+                "en": "find out",
+                "am": "find out"
+              },
+              {
+                "en": "discover information",
+                "am": "ማወቅ፣ ማግኘት"
+              },
+              {
+                "en": "I found out the truth.",
+                "am": "I found out the truth."
+              }
+            ],
+            [
+              {
+                "en": "run out of",
+                "am": "run out of"
+              },
+              {
+                "en": "have no more left",
+                "am": "ማለቅ"
+              },
+              {
+                "en": "We ran out of fuel on the road.",
+                "am": "We ran out of fuel on the road."
+              }
+            ],
+            [
+              {
+                "en": "get along (with)",
+                "am": "get along (with)"
+              },
+              {
+                "en": "have a good relationship",
+                "am": "መግባባት"
+              },
+              {
+                "en": "I get along well with my classmates.",
+                "am": "I get along well with my classmates."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Exam trick",
+            "am": "የፈተና ዘዴ"
+          },
+          "text": {
+            "en": "Replace the phrasal verb with each option's one-word meaning. The sentence that still makes sense is your answer: \"She **takes after** her mother\" → \"She **resembles** her mother\" ✓.",
+            "am": "ሐረጋዊ ግሱን በእያንዳንዱ አማራጭ ትርጉም ተኩ። ትርጉም የሚሰጠው መልሱ ነው፦ \"She **takes after** her mother\" → \"She **resembles** her mother\" ✓።"
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "collocation",
+        "am": "ተጓዳኝ ቃላት"
+      },
+      "definition": {
+        "en": "Words that usually go together (heavy rain, make a mistake).",
+        "am": "ብዙ ጊዜ አብረው የሚሄዱ ቃላት (heavy rain፣ make a mistake)።"
+      }
+    },
+    {
+      "term": {
+        "en": "take after",
+        "am": "መምሰል"
+      },
+      "definition": {
+        "en": "To look or behave like an older family member.",
+        "am": "የቤተሰብ አባልን በመልክ ወይም በጠባይ መምሰል።"
+      }
+    },
+    {
+      "term": {
+        "en": "bring up",
+        "am": "ማሳደግ"
+      },
+      "definition": {
+        "en": "To raise and care for a child.",
+        "am": "ልጅን ማሳደግና መንከባከብ።"
+      }
+    },
+    {
+      "term": {
+        "en": "carry on",
+        "am": "መቀጠል"
+      },
+      "definition": {
+        "en": "To continue doing something.",
+        "am": "አንድን ነገር ማድረግ መቀጠል።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "Collocations",
+        "am": "ተጓዳኝ ቃላት"
+      },
+      "points": [
+        {
+          "en": "big + disappointment/failure/mistake/surprise; heavy + bag/rain/snow/traffic.",
+          "am": "big + disappointment/failure/mistake/surprise፤ heavy + bag/rain/snow/traffic።"
+        },
+        {
+          "en": "rich + culture/history/people/vocabulary; strong + accent/drink/smell/taste/wind/stand.",
+          "am": "rich + culture/history/people/vocabulary፤ strong + accent/drink/smell/taste/wind/stand።"
+        },
+        {
+          "en": "make = create (a mistake, a decision, money); do = tasks (homework, business, your best).",
+          "am": "make = መፍጠር (a mistake፣ a decision፣ money)፤ do = ተግባራት (homework፣ business፣ your best)።"
+        },
+        {
+          "en": "depend on, interested in, good at, afraid of, responsible for.",
+          "am": "depend on፣ interested in፣ good at፣ afraid of፣ responsible for።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Phrasal verbs",
+        "am": "ሐረጋዊ ግሶች"
+      },
+      "points": [
+        {
+          "en": "name after = give the same name; take after = resemble; bring up = raise; carry on = continue; call up = phone.",
+          "am": "name after = በስም መሰየም፤ take after = መምሰል፤ bring up = ማሳደግ፤ carry on = መቀጠል፤ call up = መደወል።"
+        },
+        {
+          "en": "look after = care for; give up = stop; put off = postpone; turn down = refuse; find out = discover; run out of = have none left.",
+          "am": "look after = መንከባከብ፤ give up = መተው፤ put off = ማስተላለፍ፤ turn down = አለመቀበል፤ find out = ማወቅ፤ run out of = ማለቅ።"
+        }
+      ]
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw1",
+      "type": "choice",
+      "question": {
+        "en": "Complete with the right collocation: \"It will be a ______ failure for you if you do not accept my advice.\"",
+        "am": "ትክክለኛውን ተጓዳኝ ቃል ሙሉ፦ \"It will be a ______ failure for you if you do not accept my advice.\""
+      },
+      "tip": {
+        "en": "Which adjective naturally goes with the noun after the blank?",
+        "am": "ከክፍት ቦታው በኋላ ካለው ስም ጋር በተፈጥሮ የሚሄደው ቅጽል የትኛው ነው?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "big",
+                "am": "big"
+              },
+              {
+                "en": "heavy",
+                "am": "heavy"
+              },
+              {
+                "en": "rich",
+                "am": "rich"
+              },
+              {
+                "en": "strong",
+                "am": "strong"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "big failure.",
+              "am": "big failure።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "big",
+          "am": "big"
+        }
+      }
+    },
+    {
+      "id": "hw2",
+      "type": "choice",
+      "question": {
+        "en": "Complete with the right collocation: \"We expect ______ rain in the coming two months.\"",
+        "am": "ትክክለኛውን ተጓዳኝ ቃል ሙሉ፦ \"We expect ______ rain in the coming two months.\""
+      },
+      "tip": {
+        "en": "Which adjective naturally goes with the noun after the blank?",
+        "am": "ከክፍት ቦታው በኋላ ካለው ስም ጋር በተፈጥሮ የሚሄደው ቅጽል የትኛው ነው?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "big",
+                "am": "big"
+              },
+              {
+                "en": "heavy",
+                "am": "heavy"
+              },
+              {
+                "en": "rich",
+                "am": "rich"
+              },
+              {
+                "en": "strong",
+                "am": "strong"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "heavy rain.",
+              "am": "heavy rain።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "heavy",
+          "am": "heavy"
+        }
+      }
+    },
+    {
+      "id": "hw3",
+      "type": "choice",
+      "question": {
+        "en": "Complete with the right collocation: \"Several people have been displaced because of ______ wind destruction.\"",
+        "am": "ትክክለኛውን ተጓዳኝ ቃል ሙሉ፦ \"Several people have been displaced because of ______ wind destruction.\""
+      },
+      "tip": {
+        "en": "Which adjective naturally goes with the noun after the blank?",
+        "am": "ከክፍት ቦታው በኋላ ካለው ስም ጋር በተፈጥሮ የሚሄደው ቅጽል የትኛው ነው?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 3,
+            "options": [
+              {
+                "en": "big",
+                "am": "big"
+              },
+              {
+                "en": "heavy",
+                "am": "heavy"
+              },
+              {
+                "en": "rich",
+                "am": "rich"
+              },
+              {
+                "en": "strong",
+                "am": "strong"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "strong wind.",
+              "am": "strong wind።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "strong",
+          "am": "strong"
+        }
+      }
+    },
+    {
+      "id": "hw4",
+      "type": "choice",
+      "question": {
+        "en": "Complete with the right collocation: \"Even though we have ______ culture, we do not use it for our socio-economic development.\"",
+        "am": "ትክክለኛውን ተጓዳኝ ቃል ሙሉ፦ \"Even though we have ______ culture, we do not use it for our socio-economic development.\""
+      },
+      "tip": {
+        "en": "Which adjective naturally goes with the noun after the blank?",
+        "am": "ከክፍት ቦታው በኋላ ካለው ስም ጋር በተፈጥሮ የሚሄደው ቅጽል የትኛው ነው?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 2,
+            "options": [
+              {
+                "en": "big",
+                "am": "big"
+              },
+              {
+                "en": "heavy",
+                "am": "heavy"
+              },
+              {
+                "en": "rich",
+                "am": "rich"
+              },
+              {
+                "en": "strong",
+                "am": "strong"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "rich culture.",
+              "am": "rich culture።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "rich",
+          "am": "rich"
+        }
+      }
+    },
+    {
+      "id": "hw5",
+      "type": "choice",
+      "question": {
+        "en": "Complete with the right collocation: \"Every student must avoid having ______ drink while coming to class.\"",
+        "am": "ትክክለኛውን ተጓዳኝ ቃል ሙሉ፦ \"Every student must avoid having ______ drink while coming to class.\""
+      },
+      "tip": {
+        "en": "Which adjective naturally goes with the noun after the blank?",
+        "am": "ከክፍት ቦታው በኋላ ካለው ስም ጋር በተፈጥሮ የሚሄደው ቅጽል የትኛው ነው?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 3,
+            "options": [
+              {
+                "en": "big",
+                "am": "big"
+              },
+              {
+                "en": "heavy",
+                "am": "heavy"
+              },
+              {
+                "en": "rich",
+                "am": "rich"
+              },
+              {
+                "en": "strong",
+                "am": "strong"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "strong drink (alcohol).",
+              "am": "strong drink (አልኮል)።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "strong",
+          "am": "strong"
+        }
+      }
+    },
+    {
+      "id": "hw6",
+      "type": "choice",
+      "question": {
+        "en": "Complete with the right collocation: \"Our ______ history usually surprises people from abroad.\"",
+        "am": "ትክክለኛውን ተጓዳኝ ቃል ሙሉ፦ \"Our ______ history usually surprises people from abroad.\""
+      },
+      "tip": {
+        "en": "Which adjective naturally goes with the noun after the blank?",
+        "am": "ከክፍት ቦታው በኋላ ካለው ስም ጋር በተፈጥሮ የሚሄደው ቅጽል የትኛው ነው?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 2,
+            "options": [
+              {
+                "en": "big",
+                "am": "big"
+              },
+              {
+                "en": "heavy",
+                "am": "heavy"
+              },
+              {
+                "en": "rich",
+                "am": "rich"
+              },
+              {
+                "en": "strong",
+                "am": "strong"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "rich history.",
+              "am": "rich history።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "rich",
+          "am": "rich"
+        }
+      }
+    },
+    {
+      "id": "hw7",
+      "type": "choice",
+      "question": {
+        "en": "Complete with the right collocation: \"We need to have a ______ stand for our country's sovereignty.\"",
+        "am": "ትክክለኛውን ተጓዳኝ ቃል ሙሉ፦ \"We need to have a ______ stand for our country's sovereignty.\""
+      },
+      "tip": {
+        "en": "Which adjective naturally goes with the noun after the blank?",
+        "am": "ከክፍት ቦታው በኋላ ካለው ስም ጋር በተፈጥሮ የሚሄደው ቅጽል የትኛው ነው?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 3,
+            "options": [
+              {
+                "en": "big",
+                "am": "big"
+              },
+              {
+                "en": "heavy",
+                "am": "heavy"
+              },
+              {
+                "en": "rich",
+                "am": "rich"
+              },
+              {
+                "en": "strong",
+                "am": "strong"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "a strong stand = a firm opinion.",
+              "am": "a strong stand = ጠንካራ አቋም።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "strong",
+          "am": "strong"
+        }
+      }
+    },
+    {
+      "id": "hw8",
+      "type": "choice",
+      "question": {
+        "en": "Complete with the right collocation: \"An accident caused ______ traffic on the highway.\"",
+        "am": "ትክክለኛውን ተጓዳኝ ቃል ሙሉ፦ \"An accident caused ______ traffic on the highway.\""
+      },
+      "tip": {
+        "en": "Which adjective naturally goes with the noun after the blank?",
+        "am": "ከክፍት ቦታው በኋላ ካለው ስም ጋር በተፈጥሮ የሚሄደው ቅጽል የትኛው ነው?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "big",
+                "am": "big"
+              },
+              {
+                "en": "heavy",
+                "am": "heavy"
+              },
+              {
+                "en": "rich",
+                "am": "rich"
+              },
+              {
+                "en": "strong",
+                "am": "strong"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "heavy traffic.",
+              "am": "heavy traffic።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "heavy",
+          "am": "heavy"
+        }
+      }
+    },
+    {
+      "id": "hw9",
+      "type": "choice",
+      "question": {
+        "en": "Complete with the right collocation: \"You can see they're very ______ people by what they wear.\"",
+        "am": "ትክክለኛውን ተጓዳኝ ቃል ሙሉ፦ \"You can see they're very ______ people by what they wear.\""
+      },
+      "tip": {
+        "en": "Which adjective naturally goes with the noun after the blank?",
+        "am": "ከክፍት ቦታው በኋላ ካለው ስም ጋር በተፈጥሮ የሚሄደው ቅጽል የትኛው ነው?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 2,
+            "options": [
+              {
+                "en": "big",
+                "am": "big"
+              },
+              {
+                "en": "heavy",
+                "am": "heavy"
+              },
+              {
+                "en": "rich",
+                "am": "rich"
+              },
+              {
+                "en": "strong",
+                "am": "strong"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "rich people.",
+              "am": "rich people።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "rich",
+          "am": "rich"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Vocabulary: Collocations and Phrasal Verbs",
+      "am": "ፈተና፦ ቃላት፦ ተጓዳኝ ቃላትና ሐረጋዊ ግሶች"
+    },
+    "description": {
+      "en": "National-exam style: choose the best answer (A–D).",
+      "am": "የብሔራዊ ፈተና ዓይነት፦ ትክክለኛውን መልስ (A–D) ምረጡ።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "Which is a correct collocation?",
+          "am": "ትክክለኛው ጥምረት የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "strong rain",
+            "am": "strong rain"
+          },
+          {
+            "en": "rich rain",
+            "am": "rich rain"
+          },
+          {
+            "en": "big rain",
+            "am": "big rain"
+          },
+          {
+            "en": "heavy rain",
+            "am": "heavy rain"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "We say heavy rain.",
+          "am": "heavy rain እንላለን።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"There was a lot of _____ traffic on the road to Adama this morning.\"",
+          "am": "\"There was a lot of _____ traffic on the road to Adama this morning.\""
+        },
+        "options": [
+          {
+            "en": "strong",
+            "am": "strong"
+          },
+          {
+            "en": "big",
+            "am": "big"
+          },
+          {
+            "en": "heavy",
+            "am": "heavy"
+          },
+          {
+            "en": "rich",
+            "am": "rich"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "heavy traffic.",
+          "am": "heavy traffic።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Amharic has a _____ vocabulary and a long written history.\"",
+          "am": "\"Amharic has a _____ vocabulary and a long written history.\""
+        },
+        "options": [
+          {
+            "en": "rich",
+            "am": "rich"
+          },
+          {
+            "en": "heavy",
+            "am": "heavy"
+          },
+          {
+            "en": "strong",
+            "am": "strong"
+          },
+          {
+            "en": "big",
+            "am": "big"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "rich vocabulary.",
+          "am": "rich vocabulary።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"He speaks English with a _____ accent.\"",
+          "am": "\"He speaks English with a _____ accent.\""
+        },
+        "options": [
+          {
+            "en": "heavy",
+            "am": "heavy"
+          },
+          {
+            "en": "big",
+            "am": "big"
+          },
+          {
+            "en": "rich",
+            "am": "rich"
+          },
+          {
+            "en": "strong",
+            "am": "strong"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "strong accent (a very noticeable accent).",
+          "am": "strong accent።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Failing the exam was a _____ disappointment for her.\"",
+          "am": "\"Failing the exam was a _____ disappointment for her.\""
+        },
+        "options": [
+          {
+            "en": "heavy",
+            "am": "heavy"
+          },
+          {
+            "en": "big",
+            "am": "big"
+          },
+          {
+            "en": "rich",
+            "am": "rich"
+          },
+          {
+            "en": "strong",
+            "am": "strong"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "big disappointment.",
+          "am": "big disappointment።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Please don't _____ a noise; the baby is sleeping.\"",
+          "am": "\"Please don't _____ a noise; the baby is sleeping.\""
+        },
+        "options": [
+          {
+            "en": "do",
+            "am": "do"
+          },
+          {
+            "en": "take",
+            "am": "take"
+          },
+          {
+            "en": "make",
+            "am": "make"
+          },
+          {
+            "en": "have",
+            "am": "have"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "make a noise.",
+          "am": "make a noise።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"I always _____ my homework before dinner.\"",
+          "am": "\"I always _____ my homework before dinner.\""
+        },
+        "options": [
+          {
+            "en": "make",
+            "am": "make"
+          },
+          {
+            "en": "give",
+            "am": "give"
+          },
+          {
+            "en": "take",
+            "am": "take"
+          },
+          {
+            "en": "do",
+            "am": "do"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "do homework (a task).",
+          "am": "do homework።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"It's time to _____ a decision about university.\"",
+          "am": "\"It's time to _____ a decision about university.\""
+        },
+        "options": [
+          {
+            "en": "do",
+            "am": "do"
+          },
+          {
+            "en": "bring",
+            "am": "bring"
+          },
+          {
+            "en": "take part",
+            "am": "take part"
+          },
+          {
+            "en": "make",
+            "am": "make"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "make a decision.",
+          "am": "make a decision።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Success _____ hard work.\"",
+          "am": "\"Success _____ hard work.\""
+        },
+        "options": [
+          {
+            "en": "depends of",
+            "am": "depends of"
+          },
+          {
+            "en": "depends on",
+            "am": "depends on"
+          },
+          {
+            "en": "depends in",
+            "am": "depends in"
+          },
+          {
+            "en": "depends at",
+            "am": "depends at"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "depend on.",
+          "am": "depend on።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"My sister decided to name her child _____ his grandfather.\"",
+          "am": "\"My sister decided to name her child _____ his grandfather.\""
+        },
+        "options": [
+          {
+            "en": "for",
+            "am": "for"
+          },
+          {
+            "en": "on",
+            "am": "on"
+          },
+          {
+            "en": "up",
+            "am": "up"
+          },
+          {
+            "en": "after",
+            "am": "after"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "name someone after = give the same name as.",
+          "am": "name after = በሌላ ሰው ስም መሰየም።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Her child **takes after** his father.\" This means the child ...",
+          "am": "\"Her child **takes after** his father.\" This means the child ..."
+        },
+        "options": [
+          {
+            "en": "looks or behaves like his father",
+            "am": "looks or behaves like his father"
+          },
+          {
+            "en": "follows his father everywhere",
+            "am": "follows his father everywhere"
+          },
+          {
+            "en": "takes things from his father",
+            "am": "takes things from his father"
+          },
+          {
+            "en": "lives after his father",
+            "am": "lives after his father"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "take after = resemble an older relative.",
+          "am": "take after = መምሰል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"She finds it hard to imagine **bringing up** her first child.\" Bringing up means ...",
+          "am": "\"She finds it hard to imagine **bringing up** her first child.\" Bringing up means ..."
+        },
+        "options": [
+          {
+            "en": "raising and caring for",
+            "am": "raising and caring for"
+          },
+          {
+            "en": "carrying",
+            "am": "carrying"
+          },
+          {
+            "en": "calling",
+            "am": "calling"
+          },
+          {
+            "en": "naming",
+            "am": "naming"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "bring up = raise a child.",
+          "am": "bring up = ማሳደግ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"With my mother's help she **carried on**.\" Carried on means ...",
+          "am": "\"With my mother's help she **carried on**.\" Carried on means ..."
+        },
+        "options": [
+          {
+            "en": "stopped",
+            "am": "stopped"
+          },
+          {
+            "en": "continued",
+            "am": "continued"
+          },
+          {
+            "en": "cried",
+            "am": "cried"
+          },
+          {
+            "en": "moved house",
+            "am": "moved house"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "carry on = continue.",
+          "am": "carry on = መቀጠል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"I will **call** you **up** as soon as I can.\" Call up means ...",
+          "am": "\"I will **call** you **up** as soon as I can.\" Call up means ..."
+        },
+        "options": [
+          {
+            "en": "visit",
+            "am": "visit"
+          },
+          {
+            "en": "telephone",
+            "am": "telephone"
+          },
+          {
+            "en": "wake up",
+            "am": "wake up"
+          },
+          {
+            "en": "invite to a party",
+            "am": "invite to a party"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "call up = phone someone.",
+          "am": "call up = መደወል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The meeting was _____ until next week because the manager was ill.\"",
+          "am": "\"The meeting was _____ until next week because the manager was ill.\""
+        },
+        "options": [
+          {
+            "en": "taken after",
+            "am": "taken after"
+          },
+          {
+            "en": "put on",
+            "am": "put on"
+          },
+          {
+            "en": "put off",
+            "am": "put off"
+          },
+          {
+            "en": "given up",
+            "am": "given up"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "put off = postpone.",
+          "am": "put off = ማስተላለፍ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"We _____ fuel in the middle of the road.\"",
+          "am": "\"We _____ fuel in the middle of the road.\""
+        },
+        "options": [
+          {
+            "en": "ran into",
+            "am": "ran into"
+          },
+          {
+            "en": "ran out of",
+            "am": "ran out of"
+          },
+          {
+            "en": "looked after",
+            "am": "looked after"
+          },
+          {
+            "en": "carried on",
+            "am": "carried on"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "run out of = have no more left.",
+          "am": "run out of = ማለቅ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Don't _____! You are almost at the end of the race.\"",
+          "am": "\"Don't _____! You are almost at the end of the race.\""
+        },
+        "options": [
+          {
+            "en": "call up",
+            "am": "call up"
+          },
+          {
+            "en": "bring up",
+            "am": "bring up"
+          },
+          {
+            "en": "give up",
+            "am": "give up"
+          },
+          {
+            "en": "let up",
+            "am": "let up"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "give up = stop trying.",
+          "am": "give up = መተው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"He was offered the job, but he _____ it _____ because the salary was low.\"",
+          "am": "\"He was offered the job, but he _____ it _____ because the salary was low.\""
+        },
+        "options": [
+          {
+            "en": "took / after",
+            "am": "took / after"
+          },
+          {
+            "en": "turned / down",
+            "am": "turned / down"
+          },
+          {
+            "en": "called / up",
+            "am": "called / up"
+          },
+          {
+            "en": "put / on",
+            "am": "put / on"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "turn down = refuse.",
+          "am": "turn down = አለመቀበል።"
+        },
+        "needs_calculation": false
+      }
+    ]
+  }
+}

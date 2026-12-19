@@ -1,0 +1,1536 @@
+{
+  "subject": "mathematics",
+  "grade": 9,
+  "unit": {
+    "number": 2,
+    "slug": "unit-2",
+    "label": {
+      "en": "Unit Two",
+      "am": "ምዕራፍ ሁለት"
+    },
+    "title": {
+      "en": "The Number System",
+      "am": "የቁጥር ሥርዓት"
+    },
+    "description": {
+      "en": "Euclid's division lemma, primes and divisibility, GCF and LCM, rational and irrational numbers, real numbers and intervals, exponents and radicals.",
+      "am": "የዩክሊድ የማካፈል ለማ፣ ቀዳሚ ቁጥሮችና የመካፈል ሙከራዎች፣ ታ.ጋ.አ እና ት.ጋ.ብ፣ ምክንያታዊና ኢ-ምክንያታዊ ቁጥሮች፣ እውነተኛ ቁጥሮችና ክፍተቶች፣ ኤክስፖነንቶችና ራዲካሎች።"
+    }
+  },
+  "lesson": {
+    "code": "2.1",
+    "slug": "2-1",
+    "sort_order": 1,
+    "minutes": 14,
+    "title": {
+      "en": "Euclid's Division Lemma, Primes and Divisibility",
+      "am": "የዩክሊድ የማካፈል ለማ፣ ቀዳሚ ቁጥሮችና የመካፈል ሙከራዎች"
+    },
+    "summary": {
+      "en": "The number sets N, Z, Q, I and R; Euclid's division lemma a = bq + r; prime and composite numbers; and the divisibility tests for 2, 3, 4, 5, 6, 8, 9 and 10, including missing-digit questions.",
+      "am": "የቁጥር ስብስቦች N፣ Z፣ Q፣ I እና R፤ የዩክሊድ የማካፈል ለማ a = bq + r፤ ቀዳሚና ውሁድ ቁጥሮች፤ እና የ2፣ 3፣ 4፣ 5፣ 6፣ 8፣ 9 እና 10 የመካፈል ሙከራዎች፣ የጎደለ አሃዝ ጥያቄዎችን ጨምሮ።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "The number sets",
+        "am": "የቁጥር ስብስቦች"
+      },
+      "icon": "layers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Numbers come in families. Each new family includes the one before it.",
+            "am": "ቁጥሮች በቤተሰብ ይመደባሉ። እያንዳንዱ አዲስ ቤተሰብ ከእሱ በፊት ያለውን ያካትታል።"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Symbol",
+              "am": "ምልክት"
+            },
+            {
+              "en": "Name",
+              "am": "ስም"
+            },
+            {
+              "en": "Examples",
+              "am": "ምሳሌዎች"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "$\\mathbb{N}$",
+                "am": "$\\mathbb{N}$"
+              },
+              {
+                "en": "Natural numbers",
+                "am": "የተፈጥሮ ቁጥሮች"
+              },
+              {
+                "en": "$1, 2, 3, \\dots$",
+                "am": "$1, 2, 3, \\dots$"
+              }
+            ],
+            [
+              {
+                "en": "$\\mathbb{Z}$",
+                "am": "$\\mathbb{Z}$"
+              },
+              {
+                "en": "Integers",
+                "am": "ኢንቲጀሮች"
+              },
+              {
+                "en": "$\\dots, -2, -1, 0, 1, 2, \\dots$",
+                "am": "$\\dots, -2, -1, 0, 1, 2, \\dots$"
+              }
+            ],
+            [
+              {
+                "en": "$\\mathbb{Q}$",
+                "am": "$\\mathbb{Q}$"
+              },
+              {
+                "en": "Rational numbers",
+                "am": "ምክንያታዊ ቁጥሮች"
+              },
+              {
+                "en": "$\\frac{1}{2}, -3, 0.75$",
+                "am": "$\\frac{1}{2}, -3, 0.75$"
+              }
+            ],
+            [
+              {
+                "en": "$\\mathbb{I}$",
+                "am": "$\\mathbb{I}$"
+              },
+              {
+                "en": "Irrational numbers",
+                "am": "ኢ-ምክንያታዊ ቁጥሮች"
+              },
+              {
+                "en": "$\\sqrt{2}, \\pi$",
+                "am": "$\\sqrt{2}, \\pi$"
+              }
+            ],
+            [
+              {
+                "en": "$\\mathbb{R}$",
+                "am": "$\\mathbb{R}$"
+              },
+              {
+                "en": "Real numbers",
+                "am": "እውነተኛ ቁጥሮች"
+              },
+              {
+                "en": "All of the above",
+                "am": "ከላይ ያሉት ሁሉ"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Order",
+            "am": "ቅደም ተከተል"
+          },
+          "text": {
+            "en": "$\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$, and $\\mathbb{R} = \\mathbb{Q} \\cup \\mathbb{I}$.",
+            "am": "$\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$፣ እና $\\mathbb{R} = \\mathbb{Q} \\cup \\mathbb{I}$።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Euclid's division lemma",
+        "am": "የዩክሊድ የማካፈል ለማ"
+      },
+      "icon": "scale",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "When you divide, you get a **quotient** and a **remainder**. Euclid wrote this as one equation.",
+            "am": "ስታካፍሉ **ድርሻ (quotient)** እና **ቀሪ (remainder)** ታገኛላችሁ። ዩክሊድ ይህን በአንድ እኩልታ ጻፈው።"
+          }
+        },
+        {
+          "type": "keypoint",
+          "variant": "definition",
+          "title": {
+            "en": "Euclid's division lemma",
+            "am": "የዩክሊድ የማካፈል ለማ"
+          },
+          "text": {
+            "en": "**Euclid's division lemma:** for integers $a \\ge 0$ and $b > 0$ there are unique integers $q$ and $r$ with $a = b \\cdot q + r$ and $0 \\le r < b$.",
+            "am": "**የዩክሊድ የማካፈል ለማ፦** ለኢንቲጀሮች $a \\ge 0$ እና $b > 0$፣ $a = b \\cdot q + r$ እና $0 \\le r < b$ የሆኑ ብቸኛ ኢንቲጀሮች $q$ እና $r$ አሉ።"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Letter",
+              "am": "ፊደል"
+            },
+            {
+              "en": "Name",
+              "am": "ስም"
+            },
+            {
+              "en": "In $17 = 5 \\cdot 3 + 2$",
+              "am": "በ$17 = 5 \\cdot 3 + 2$"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "$a$",
+                "am": "$a$"
+              },
+              {
+                "en": "dividend (what we divide)",
+                "am": "ተካፋይ (የምናካፍለው)"
+              },
+              {
+                "en": "$17$",
+                "am": "$17$"
+              }
+            ],
+            [
+              {
+                "en": "$b$",
+                "am": "$b$"
+              },
+              {
+                "en": "divisor (what we divide by)",
+                "am": "አካፋይ (የምናካፍልበት)"
+              },
+              {
+                "en": "$5$",
+                "am": "$5$"
+              }
+            ],
+            [
+              {
+                "en": "$q$",
+                "am": "$q$"
+              },
+              {
+                "en": "quotient",
+                "am": "ድርሻ"
+              },
+              {
+                "en": "$3$",
+                "am": "$3$"
+              }
+            ],
+            [
+              {
+                "en": "$r$",
+                "am": "$r$"
+              },
+              {
+                "en": "remainder (always smaller than b)",
+                "am": "ቀሪ (ሁልጊዜ ከb ያነሰ)"
+              },
+              {
+                "en": "$2$",
+                "am": "$2$"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "Divisible",
+            "am": "ተካፋይ (Divisible)"
+          },
+          "text": {
+            "en": "If $r = 0$, then $a$ is **divisible** by $b$: $a$ is a multiple of $b$, and $b$ is a factor of $a$.",
+            "am": "$r = 0$ ከሆነ $a$ በ$b$ **ይካፈላል**፦ $a$ የ$b$ ብዜት ነው፣ $b$ ደግሞ የ$a$ አካፋይ ነው።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Worked examples: using the lemma",
+        "am": "የተሠሩ ምሳሌዎች፦ ለማውን መጠቀም"
+      },
+      "icon": "pen-line",
+      "blocks": [
+        {
+          "type": "worked",
+          "title": {
+            "en": "Remainder 3 when divided by 4",
+            "am": "በ4 ሲካፈል ቀሪው 3"
+          },
+          "problem": {
+            "en": "Find all positive integers that leave remainder 3 when divided by 4.",
+            "am": "በ4 ሲካፈሉ 3 የሚቀራቸውን ሁሉንም አዎንታዊ ኢንቲጀሮች ፈልጉ።"
+          },
+          "guide": {
+            "asks": {
+              "en": "Every number that gives remainder 3 after dividing by 4.",
+              "am": "በ4 ተካፍሎ 3 የሚቀረው እያንዳንዱ ቁጥር።"
+            },
+            "rule": {
+              "en": "$a = bq + r$ with $0 \\le r < b$.",
+              "am": "$a = bq + r$ ከ$0 \\le r < b$ ጋር።"
+            },
+            "check": {
+              "en": "$11 \\div 4 = 2$ remainder $3$ ✓",
+              "am": "$11 \\div 4 = 2$ ቀሪ $3$ ✓"
+            }
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "Write the lemma with $b = 4$ and $r = 3$: $a = 4q + 3$",
+                "am": "ለማውን በ$b = 4$ እና በ$r = 3$ ጻፉ፦ $a = 4q + 3$"
+              },
+              "why": {
+                "en": "Divided by 4 means $b = 4$; remainder 3 means $r = 3$.",
+                "am": "በ4 ማካፈል ማለት $b = 4$፤ ቀሪ 3 ማለት $r = 3$።"
+              }
+            },
+            {
+              "text": {
+                "en": "$q$ can be $0, 1, 2, 3, \\dots$",
+                "am": "$q$ $0, 1, 2, 3, \\dots$ ሊሆን ይችላል"
+              },
+              "why": {
+                "en": "The quotient is any whole number $\\ge 0$.",
+                "am": "ድርሻው ማንኛውም ሙሉ ቁጥር $\\ge 0$ ነው።"
+              }
+            },
+            {
+              "text": {
+                "en": "$q = 0 \\to 3$, $q = 1 \\to 7$, $q = 2 \\to 11$, $q = 3 \\to 15$",
+                "am": "$q = 0 \\to 3$፣ $q = 1 \\to 7$፣ $q = 2 \\to 11$፣ $q = 3 \\to 15$"
+              },
+              "why": {
+                "en": "Put each $q$ in to see the pattern: add 4 each time.",
+                "am": "ንድፉን ለማየት እያንዳንዱን $q$ አስገቡ፦ በየጊዜው 4 ይጨመራል።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "$a = 4n + 3$, $n = 0, 1, 2, \\dots$ → $3, 7, 11, 15, \\dots$",
+            "am": "$a = 4n + 3$፣ $n = 0, 1, 2, \\dots$ → $3, 7, 11, 15, \\dots$"
+          }
+        },
+        {
+          "type": "worked",
+          "title": {
+            "en": "Aman's shopping",
+            "am": "የአማን ግዢ"
+          },
+          "problem": {
+            "en": "Aman has 68 birr. Each item costs 7 birr and he wants 5 birr left. How many items can he buy?",
+            "am": "አማን 68 ብር አለው። እያንዳንዱ ዕቃ 7 ብር ያወጣል፤ 5 ብር እንዲቀረው ይፈልጋል። ስንት ዕቃ መግዛት ይችላል?"
+          },
+          "guide": {
+            "check": {
+              "en": "$7 \\times 9 = 63$, and $63 + 5 = 68$ ✓",
+              "am": "$7 \\times 9 = 63$፣ $63 + 5 = 68$ ✓"
+            }
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "Write $68 = 7 \\cdot q + 5$",
+                "am": "$68 = 7 \\cdot q + 5$ ጻፉ"
+              },
+              "why": {
+                "en": "Total money = price × items + money left.",
+                "am": "ጠቅላላ ገንዘብ = ዋጋ × ዕቃዎች + የቀረው ገንዘብ።"
+              }
+            },
+            {
+              "text": {
+                "en": "$7q = 68 - 5 = 63$",
+                "am": "$7q = 68 - 5 = 63$"
+              },
+              "why": {
+                "en": "Take away the 5 birr he keeps.",
+                "am": "የሚያስቀረውን 5 ብር ቀንሱ።"
+              }
+            },
+            {
+              "text": {
+                "en": "$q = 63 \\div 7 = 9$",
+                "am": "$q = 63 \\div 7 = 9$"
+              },
+              "why": {
+                "en": "Divide by the price of one item.",
+                "am": "በአንድ ዕቃ ዋጋ አካፍሉ።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "9 items ($68 = 7 \\cdot 9 + 5$)",
+            "am": "9 ዕቃዎች ($68 = 7 \\cdot 9 + 5$)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Prime and composite numbers",
+        "am": "ቀዳሚና ውሁድ ቁጥሮች"
+      },
+      "icon": "sparkles",
+      "blocks": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "sparkles",
+              "title": {
+                "en": "Prime",
+                "am": "ቀዳሚ (Prime)"
+              },
+              "text": {
+                "en": "Exactly two different factors: 1 and itself. $2, 3, 5, 7, 11, 13, \\dots$",
+                "am": "በትክክል ሁለት የተለያዩ አካፋዮች፦ 1 እና ራሱ። $2, 3, 5, 7, 11, 13, \\dots$"
+              }
+            },
+            {
+              "icon": "layers",
+              "title": {
+                "en": "Composite",
+                "am": "ውሁድ (Composite)"
+              },
+              "text": {
+                "en": "More than two factors. $4, 6, 8, 9, 10, \\dots$",
+                "am": "ከሁለት በላይ አካፋዮች። $4, 6, 8, 9, 10, \\dots$"
+              }
+            }
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "The number 1",
+            "am": "ቁጥር 1"
+          },
+          "text": {
+            "en": "**1 is neither prime nor composite**: it has only one factor. **2 is the only even prime.**",
+            "am": "**1 ቀዳሚም ውሁድም አይደለም**፦ አንድ አካፋይ ብቻ አለው። **2 ብቸኛው ጥንድ ቀዳሚ ቁጥር ነው።**"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Divisibility tests",
+        "am": "የመካፈል ሙከራዎች"
+      },
+      "icon": "list-checks",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Divisible by",
+              "am": "የሚካፈለው በ"
+            },
+            {
+              "en": "Test",
+              "am": "ሙከራ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "2",
+                "am": "2"
+              },
+              {
+                "en": "Last digit is even (0, 2, 4, 6, 8)",
+                "am": "የመጨረሻው አሃዝ ጥንድ ነው (0፣ 2፣ 4፣ 6፣ 8)"
+              }
+            ],
+            [
+              {
+                "en": "3",
+                "am": "3"
+              },
+              {
+                "en": "Sum of the digits is divisible by 3",
+                "am": "የአሃዞቹ ድምር በ3 ይካፈላል"
+              }
+            ],
+            [
+              {
+                "en": "4",
+                "am": "4"
+              },
+              {
+                "en": "Last two digits form a number divisible by 4",
+                "am": "የመጨረሻዎቹ ሁለት አሃዞች በ4 የሚካፈል ቁጥር ይሠራሉ"
+              }
+            ],
+            [
+              {
+                "en": "5",
+                "am": "5"
+              },
+              {
+                "en": "Last digit is 0 or 5",
+                "am": "የመጨረሻው አሃዝ 0 ወይም 5 ነው"
+              }
+            ],
+            [
+              {
+                "en": "6",
+                "am": "6"
+              },
+              {
+                "en": "Divisible by 2 AND by 3",
+                "am": "በ2 እና በ3 ይካፈላል"
+              }
+            ],
+            [
+              {
+                "en": "8",
+                "am": "8"
+              },
+              {
+                "en": "Last three digits form a number divisible by 8",
+                "am": "የመጨረሻዎቹ ሦስት አሃዞች በ8 የሚካፈል ቁጥር ይሠራሉ"
+              }
+            ],
+            [
+              {
+                "en": "9",
+                "am": "9"
+              },
+              {
+                "en": "Sum of the digits is divisible by 9",
+                "am": "የአሃዞቹ ድምር በ9 ይካፈላል"
+              }
+            ],
+            [
+              {
+                "en": "10",
+                "am": "10"
+              },
+              {
+                "en": "Last digit is 0",
+                "am": "የመጨረሻው አሃዝ 0 ነው"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Worked example: testing 2334",
+        "am": "የተሠራ ምሳሌ፦ 2334ን መሞከር"
+      },
+      "icon": "search",
+      "blocks": [
+        {
+          "type": "worked",
+          "title": {
+            "en": "Which numbers divide 2334?",
+            "am": "2334ን የሚያካፍሉት የትኞቹ ቁጥሮች ናቸው?"
+          },
+          "problem": {
+            "en": "Test 2334 for divisibility by 2, 3, 4, 5, 6, 8, 9 and 10.",
+            "am": "2334ን በ2፣ 3፣ 4፣ 5፣ 6፣ 8፣ 9 እና 10 መካፈሉን ፈትኑ።"
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "Last digit 4 is even → divisible by 2 ✓",
+                "am": "የመጨረሻው አሃዝ 4 ጥንድ ነው → በ2 ይካፈላል ✓"
+              },
+              "why": {
+                "en": "The test for 2 only looks at the last digit.",
+                "am": "የ2 ሙከራ የመጨረሻውን አሃዝ ብቻ ይመለከታል።"
+              }
+            },
+            {
+              "text": {
+                "en": "Digit sum $2 + 3 + 3 + 4 = 12$ → divisible by 3 ✓, not by 9 ✗",
+                "am": "የአሃዞች ድምር $2 + 3 + 3 + 4 = 12$ → በ3 ይካፈላል ✓፣ በ9 አይካፈልም ✗"
+              },
+              "why": {
+                "en": "12 is a multiple of 3 but not of 9.",
+                "am": "12 የ3 ብዜት ነው፤ የ9 ግን አይደለም።"
+              }
+            },
+            {
+              "text": {
+                "en": "2 ✓ and 3 ✓ → divisible by 6 ✓",
+                "am": "2 ✓ እና 3 ✓ → በ6 ይካፈላል ✓"
+              },
+              "why": {
+                "en": "6 = 2 × 3, so it needs both.",
+                "am": "6 = 2 × 3 ስለሆነ ሁለቱንም ይፈልጋል።"
+              }
+            },
+            {
+              "text": {
+                "en": "Last two digits 34: $34 \\div 4$ is not whole → not by 4 ✗",
+                "am": "የመጨረሻዎቹ ሁለት አሃዞች 34፦ $34 \\div 4$ ሙሉ አይደለም → በ4 አይካፈልም ✗"
+              },
+              "why": {
+                "en": "34 = 4 × 8 + 2.",
+                "am": "34 = 4 × 8 + 2።"
+              }
+            },
+            {
+              "text": {
+                "en": "Last three digits 334: not divisible by 8 ✗; last digit not 0 or 5 → not by 5 or 10 ✗",
+                "am": "የመጨረሻዎቹ ሦስት 334፦ በ8 አይካፈልም ✗፤ የመጨረሻው 0 ወይም 5 አይደለም → በ5 ወይም በ10 አይካፈልም ✗"
+              },
+              "why": {
+                "en": "If it fails for 4, it must fail for 8 too.",
+                "am": "በ4 ካልተካፈለ በ8ም አይካፈልም።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "2334 is divisible by 2, 3 and 6 only.",
+            "am": "2334 በ2፣ 3 እና 6 ብቻ ይካፈላል።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Missing-digit questions",
+        "am": "የጎደለ አሃዝ ጥያቄዎች"
+      },
+      "icon": "target",
+      "blocks": [
+        {
+          "type": "worked",
+          "title": {
+            "en": "$74{,}3k2$ divisible by 4",
+            "am": "$74{,}3k2$ በ4 እንዲካፈል"
+          },
+          "problem": {
+            "en": "Find the digit $k$ so that $74{,}3k2$ is divisible by 4.",
+            "am": "$74{,}3k2$ በ4 እንዲካፈል አሃዙን $k$ ፈልጉ።"
+          },
+          "guide": {
+            "mistake": {
+              "en": "Testing the whole number or only the last digit. For 4, use exactly the last TWO digits.",
+              "am": "ሙሉውን ቁጥር ወይም የመጨረሻውን አሃዝ ብቻ መሞከር። ለ4 በትክክል የመጨረሻዎቹን ሁለት አሃዞች ተጠቀሙ።"
+            }
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "Only the last two digits matter: \"$k2$\"",
+                "am": "የመጨረሻዎቹ ሁለት አሃዞች ብቻ ናቸው የሚያስፈልጉት፦ «$k2$»"
+              },
+              "why": {
+                "en": "Test for 4: last two digits.",
+                "am": "የ4 ሙከራ፦ የመጨረሻዎቹ ሁለት አሃዞች።"
+              }
+            },
+            {
+              "text": {
+                "en": "Two-digit numbers ending in 2 that 4 divides: $12, 32, 52, 72, 92$",
+                "am": "በ2 የሚያልቁና በ4 የሚካፈሉ ባለሁለት አሃዝ ቁጥሮች፦ $12, 32, 52, 72, 92$"
+              },
+              "why": {
+                "en": "Check $02, 12, 22, \\dots, 92$ one by one.",
+                "am": "$02, 12, 22, \\dots, 92$ን አንድ በአንድ ፈትሹ።"
+              }
+            },
+            {
+              "text": {
+                "en": "Read the tens digit of each: $k = 1, 3, 5, 7, 9$",
+                "am": "የእያንዳንዱን የአስሮች አሃዝ አንብቡ፦ $k = 1, 3, 5, 7, 9$"
+              },
+              "why": {
+                "en": "The tens digit is $k$.",
+                "am": "የአስሮቹ አሃዝ $k$ ነው።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "$k \\in \\{1, 3, 5, 7, 9\\}$",
+            "am": "$k \\in \\{1, 3, 5, 7, 9\\}$"
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "Euclid's division lemma",
+        "am": "የዩክሊድ የማካፈል ለማ"
+      },
+      "definition": {
+        "en": "$a = bq + r$ with $0 \\le r < b$.",
+        "am": "$a = bq + r$ ከ$0 \\le r < b$ ጋር።"
+      }
+    },
+    {
+      "term": {
+        "en": "Divisible",
+        "am": "ተካፋይ"
+      },
+      "definition": {
+        "en": "$a$ is divisible by $b$ when the remainder is 0.",
+        "am": "ቀሪው 0 ሲሆን $a$ በ$b$ ይካፈላል።"
+      }
+    },
+    {
+      "term": {
+        "en": "Prime",
+        "am": "ቀዳሚ ቁጥር"
+      },
+      "definition": {
+        "en": "A number with exactly two different factors, 1 and itself.",
+        "am": "በትክክል ሁለት የተለያዩ አካፋዮች ያሉት ቁጥር፣ 1 እና ራሱ።"
+      }
+    },
+    {
+      "term": {
+        "en": "Composite",
+        "am": "ውሁድ ቁጥር"
+      },
+      "definition": {
+        "en": "A number with more than two factors.",
+        "am": "ከሁለት በላይ አካፋዮች ያሉት ቁጥር።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "Euclid's lemma",
+        "am": "የዩክሊድ ለማ"
+      },
+      "points": [
+        {
+          "en": "$a = bq + r$, $0 \\le r < b$; $r = 0$ means divisible.",
+          "am": "$a = bq + r$፣ $0 \\le r < b$፤ $r = 0$ ማለት ይካፈላል።"
+        },
+        {
+          "en": "Remainder 3 when divided by 4: $a = 4n + 3$.",
+          "am": "በ4 ሲካፈል ቀሪ 3፦ $a = 4n + 3$።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Primes & tests",
+        "am": "ቀዳሚ ቁጥሮችና ሙከራዎች"
+      },
+      "points": [
+        {
+          "en": "1 is neither prime nor composite; 2 is the only even prime.",
+          "am": "1 ቀዳሚም ውሁድም አይደለም፤ 2 ብቸኛው ጥንድ ቀዳሚ ነው።"
+        },
+        {
+          "en": "3 and 9: digit sum. 4: last two digits. 8: last three. 6: 2 and 3.",
+          "am": "3 እና 9፦ የአሃዞች ድምር። 4፦ የመጨረሻ ሁለት። 8፦ የመጨረሻ ሦስት። 6፦ 2 እና 3።"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Euclid's Division Lemma, Primes and Divisibility",
+      "am": "ፈተና፦ የዩክሊድ የማካፈል ለማ፣ ቀዳሚ ቁጥሮችና የመካፈል ሙከራዎች"
+    },
+    "description": {
+      "en": "12 questions, most in national-exam style.",
+      "am": "12 ጥያቄዎች፣ አብዛኞቹ በብሔራዊ ፈተና ዓይነት።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "Which number is divisible by 4?",
+          "am": "በ4 የሚካፈለው ቁጥር የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "$7{,}318$",
+            "am": "$7{,}318$"
+          },
+          {
+            "en": "$5{,}126$",
+            "am": "$5{,}126$"
+          },
+          {
+            "en": "$9{,}432$",
+            "am": "$9{,}432$"
+          },
+          {
+            "en": "$3{,}110$",
+            "am": "$3{,}110$"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "$9{,}432$: the last two digits 32 are divisible by 4.",
+          "am": "$9{,}432$፦ የመጨረሻዎቹ ሁለት አሃዞች 32 በ4 ይካፈላሉ።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "rule": {
+            "en": "Divisible by 4 ⇔ the last two digits are divisible by 4.",
+            "am": "በ4 መካፈል ⇔ የመጨረሻዎቹ ሁለት አሃዞች በ4 ይካፈላሉ።"
+          },
+          "wrong": [
+            {
+              "en": "a) 18 ÷ 4 = 4 r 2.",
+              "am": "a) 18 ÷ 4 = 4 ቀሪ 2።"
+            },
+            {
+              "en": "b) 26 ÷ 4 = 6 r 2.",
+              "am": "b) 26 ÷ 4 = 6 ቀሪ 2።"
+            },
+            {
+              "en": "d) 10 ÷ 4 = 2 r 2.",
+              "am": "d) 10 ÷ 4 = 2 ቀሪ 2።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "$74{,}3k2$ is divisible by 4. Which can $k$ be?",
+          "am": "$74{,}3k2$ በ4 ይካፈላል። $k$ የትኛው ሊሆን ይችላል?"
+        },
+        "options": [
+          {
+            "en": "$2$",
+            "am": "$2$"
+          },
+          {
+            "en": "$4$",
+            "am": "$4$"
+          },
+          {
+            "en": "$7$",
+            "am": "$7$"
+          },
+          {
+            "en": "$8$",
+            "am": "$8$"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "\"72\" is divisible by 4 (72 = 4 × 18). $k$ must be odd: 1, 3, 5, 7, 9.",
+          "am": "«72» በ4 ይካፈላል (72 = 4 × 18)። $k$ ጎዶሎ መሆን አለበት፦ 1፣ 3፣ 5፣ 7፣ 9።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "wrong": [
+            {
+              "en": "a) 22 is not divisible by 4.",
+              "am": "a) 22 በ4 አይካፈልም።"
+            },
+            {
+              "en": "b) 42 is not divisible by 4.",
+              "am": "b) 42 በ4 አይካፈልም።"
+            },
+            {
+              "en": "d) 82 is not divisible by 4.",
+              "am": "d) 82 በ4 አይካፈልም።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "Which describes ALL positive integers that leave remainder 3 when divided by 4?",
+          "am": "በ4 ሲካፈሉ 3 የሚቀራቸውን ሁሉንም አዎንታዊ ኢንቲጀሮች የሚገልጸው የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "$3n + 4$",
+            "am": "$3n + 4$"
+          },
+          {
+            "en": "$4n + 3$",
+            "am": "$4n + 3$"
+          },
+          {
+            "en": "$4n - 3$",
+            "am": "$4n - 3$"
+          },
+          {
+            "en": "$n + 7$",
+            "am": "$n + 7$"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "$a = bq + r$ with $b = 4$, $r = 3$: $a = 4n + 3$, $n = 0, 1, 2, \\dots$",
+          "am": "$a = bq + r$ በ$b = 4$፣ $r = 3$፦ $a = 4n + 3$፣ $n = 0, 1, 2, \\dots$"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "wrong": [
+            {
+              "en": "a) Swaps divisor and remainder: $3n + 4$ gives 4, 7, 10… (10 ÷ 4 leaves 2).",
+              "am": "a) አካፋይና ቀሪን ያቀያይራል፦ $3n + 4$ 4፣ 7፣ 10… ይሰጣል (10 ÷ 4 ቀሪ 2)።"
+            },
+            {
+              "en": "c) $4n - 3$ gives 1, 5, 9… (remainder 1).",
+              "am": "c) $4n - 3$ 1፣ 5፣ 9… ይሰጣል (ቀሪ 1)።"
+            },
+            {
+              "en": "d) $n + 7$ gives every number from 8.",
+              "am": "d) $n + 7$ ከ8 ጀምሮ ሁሉንም ቁጥሮች ይሰጣል።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "Which statement is TRUE?",
+          "am": "እውነት የሆነው የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "1 is a prime number",
+            "am": "1 ቀዳሚ ቁጥር ነው"
+          },
+          {
+            "en": "Every prime is odd",
+            "am": "እያንዳንዱ ቀዳሚ ጎዶሎ ነው"
+          },
+          {
+            "en": "2 is the only even prime",
+            "am": "2 ብቸኛው ጥንድ ቀዳሚ ነው"
+          },
+          {
+            "en": "9 is prime",
+            "am": "9 ቀዳሚ ነው"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "2 has exactly two factors (1, 2), and every other even number has 2 as an extra factor.",
+          "am": "2 በትክክል ሁለት አካፋዮች (1፣ 2) አሉት፤ ሌላ ማንኛውም ጥንድ ቁጥር 2ን እንደ ተጨማሪ አካፋይ ይይዛል።"
+        },
+        "needs_calculation": false,
+        "guide": {
+          "wrong": [
+            {
+              "en": "a) 1 has only one factor: neither prime nor composite.",
+              "am": "a) 1 አንድ አካፋይ ብቻ አለው፦ ቀዳሚም ውሁድም አይደለም።"
+            },
+            {
+              "en": "b) 2 is prime and even.",
+              "am": "b) 2 ቀዳሚና ጥንድ ነው።"
+            },
+            {
+              "en": "d) 9 = 3 × 3, composite.",
+              "am": "d) 9 = 3 × 3፣ ውሁድ ነው።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "The number 2334 is divisible by:",
+          "am": "ቁጥር 2334 የሚካፈለው በ፦"
+        },
+        "options": [
+          {
+            "en": "2, 3 and 6 only",
+            "am": "2፣ 3 እና 6 ብቻ"
+          },
+          {
+            "en": "2, 4 and 8",
+            "am": "2፣ 4 እና 8"
+          },
+          {
+            "en": "3 and 9",
+            "am": "3 እና 9"
+          },
+          {
+            "en": "2, 3, 6 and 9",
+            "am": "2፣ 3፣ 6 እና 9"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Even ✓, digit sum 12 ✓ (3, not 9), 34 not ÷ 4.",
+          "am": "ጥንድ ✓፣ የአሃዞች ድምር 12 ✓ (3፣ 9 አይደለም)፣ 34 በ4 አይካፈልም።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "wrong": [
+            {
+              "en": "b) 34 is not divisible by 4, so not by 8 either.",
+              "am": "b) 34 በ4 አይካፈልም፤ ስለዚህ በ8ም አይካፈልም።"
+            },
+            {
+              "en": "c) Misses 2 and 6; and 12 is not a multiple of 9.",
+              "am": "c) 2 እና 6ን ይዘላል፤ 12ም የ9 ብዜት አይደለም።"
+            },
+            {
+              "en": "d) Digit sum 12 is not divisible by 9.",
+              "am": "d) የአሃዞች ድምር 12 በ9 አይካፈልም።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "A number is divisible by 6 when it is divisible by:",
+          "am": "አንድ ቁጥር በ6 የሚካፈለው በሚከተሉት ሲካፈል ነው፦"
+        },
+        "options": [
+          {
+            "en": "2 or 3",
+            "am": "2 ወይም 3"
+          },
+          {
+            "en": "2 and 3",
+            "am": "2 እና 3"
+          },
+          {
+            "en": "3 and 9",
+            "am": "3 እና 9"
+          },
+          {
+            "en": "1 and 6 only",
+            "am": "1 እና 6 ብቻ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "$6 = 2 \\times 3$, so the number needs both tests.",
+          "am": "$6 = 2 \\times 3$ ስለሆነ ቁጥሩ ሁለቱንም ሙከራዎች ማለፍ አለበት።"
+        },
+        "needs_calculation": false,
+        "guide": {
+          "wrong": [
+            {
+              "en": "a) 4 is divisible by 2 but not by 6.",
+              "am": "a) 4 በ2 ይካፈላል ግን በ6 አይካፈልም።"
+            },
+            {
+              "en": "c) 9 passes both but 9 ÷ 6 is not whole.",
+              "am": "c) 9 ሁለቱንም ያልፋል ግን 9 ÷ 6 ሙሉ አይደለም።"
+            },
+            {
+              "en": "d) Every number is divisible by 1; this tests nothing.",
+              "am": "d) እያንዳንዱ ቁጥር በ1 ይካፈላል፤ ይህ ምንም አይፈትንም።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "In $a = bq + r$, the remainder $r$ must satisfy:",
+          "am": "በ$a = bq + r$ ውስጥ ቀሪው $r$ የሚያሟላው፦"
+        },
+        "options": [
+          {
+            "en": "$0 \\le r < b$",
+            "am": "$0 \\le r < b$"
+          },
+          {
+            "en": "$0 < r \\le b$",
+            "am": "$0 < r \\le b$"
+          },
+          {
+            "en": "$r > b$",
+            "am": "$r > b$"
+          },
+          {
+            "en": "$r = q$",
+            "am": "$r = q$"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "The remainder is never negative and always smaller than the divisor.",
+          "am": "ቀሪው አሉታዊ አይሆንም፤ ሁልጊዜም ከአካፋዩ ያንሳል።"
+        },
+        "needs_calculation": false,
+        "guide": {
+          "wrong": [
+            {
+              "en": "b) $r = b$ would mean one more full group fits.",
+              "am": "b) $r = b$ ማለት አንድ ተጨማሪ ሙሉ ቡድን ይገባል ማለት ነው።"
+            },
+            {
+              "en": "c) A remainder bigger than $b$ is impossible.",
+              "am": "c) ከ$b$ የሚበልጥ ቀሪ አይቻልም።"
+            },
+            {
+              "en": "d) Remainder and quotient are not related like that.",
+              "am": "d) ቀሪና ድርሻ እንደዚያ አይገናኙም።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "Which number is divisible by 9?",
+          "am": "በ9 የሚካፈለው ቁጥር የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "$4{,}617$",
+            "am": "$4{,}617$"
+          },
+          {
+            "en": "$5{,}312$",
+            "am": "$5{,}312$"
+          },
+          {
+            "en": "$1{,}234$",
+            "am": "$1{,}234$"
+          },
+          {
+            "en": "$7{,}001$",
+            "am": "$7{,}001$"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "$4 + 6 + 1 + 7 = 18$, a multiple of 9.",
+          "am": "$4 + 6 + 1 + 7 = 18$፣ የ9 ብዜት ነው።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "wrong": [
+            {
+              "en": "b) Digit sum 11.",
+              "am": "b) የአሃዞች ድምር 11።"
+            },
+            {
+              "en": "c) Digit sum 10.",
+              "am": "c) የአሃዞች ድምር 10።"
+            },
+            {
+              "en": "d) Digit sum 8.",
+              "am": "d) የአሃዞች ድምር 8።"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "number",
+        "question": {
+          "en": "Aman has 68 birr. Items cost 7 birr each and he wants 5 birr left. How many items can he buy?",
+          "am": "አማን 68 ብር አለው። ዕቃዎች እያንዳንዳቸው 7 ብር ናቸው፤ 5 ብር እንዲቀረው ይፈልጋል። ስንት ዕቃ መግዛት ይችላል?"
+        },
+        "answer": {
+          "value": 9
+        },
+        "explanation": {
+          "en": "$68 = 7 \\cdot 9 + 5$, so 9 items.",
+          "am": "$68 = 7 \\cdot 9 + 5$፣ ስለዚህ 9 ዕቃዎች።"
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "$68 - 5 = 63$",
+              "am": "$68 - 5 = 63$"
+            }
+          },
+          {
+            "text": {
+              "en": "$63 \\div 7 = 9$",
+              "am": "$63 \\div 7 = 9$"
+            }
+          }
+        ],
+        "needs_calculation": true
+      },
+      {
+        "kind": "number",
+        "question": {
+          "en": "What is the remainder when 100 is divided by 7?",
+          "am": "100 በ7 ሲካፈል ቀሪው ስንት ነው?"
+        },
+        "answer": {
+          "value": 2
+        },
+        "explanation": {
+          "en": "$100 = 7 \\cdot 14 + 2$.",
+          "am": "$100 = 7 \\cdot 14 + 2$።"
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "$7 \\cdot 14 = 98$",
+              "am": "$7 \\cdot 14 = 98$"
+            }
+          },
+          {
+            "text": {
+              "en": "$100 - 98 = 2$",
+              "am": "$100 - 98 = 2$"
+            }
+          }
+        ],
+        "needs_calculation": true
+      },
+      {
+        "kind": "number",
+        "question": {
+          "en": "The digits of a number add up to $24 + k$, where $k$ is one digit. Which $k$ makes the number divisible by 9?",
+          "am": "የአንድ ቁጥር አሃዞች ድምር $24 + k$ ነው፤ $k$ አንድ አሃዝ ነው። ቁጥሩ በ9 እንዲካፈል $k$ ስንት ይሆናል?"
+        },
+        "answer": {
+          "value": 3
+        },
+        "explanation": {
+          "en": "The next multiple of 9 after 24 is 27, so $k = 3$ (36 would need $k = 12$).",
+          "am": "ከ24 ቀጥሎ ያለው የ9 ብዜት 27 ነው፤ ስለዚህ $k = 3$ (36 $k = 12$ ይፈልጋል)።"
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "$24 + k = 27$",
+              "am": "$24 + k = 27$"
+            }
+          },
+          {
+            "text": {
+              "en": "$k = 3$",
+              "am": "$k = 3$"
+            }
+          }
+        ],
+        "needs_calculation": true
+      },
+      {
+        "question": {
+          "en": "Which is composite?",
+          "am": "ውሁድ የሆነው የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "$13$",
+            "am": "$13$"
+          },
+          {
+            "en": "$17$",
+            "am": "$17$"
+          },
+          {
+            "en": "$21$",
+            "am": "$21$"
+          },
+          {
+            "en": "$23$",
+            "am": "$23$"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "$21 = 3 \\times 7$ has more than two factors.",
+          "am": "$21 = 3 \\times 7$ ከሁለት በላይ አካፋዮች አሉት።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "wrong": [
+            {
+              "en": "a) 13 is prime.",
+              "am": "a) 13 ቀዳሚ ነው።"
+            },
+            {
+              "en": "b) 17 is prime.",
+              "am": "b) 17 ቀዳሚ ነው።"
+            },
+            {
+              "en": "d) 23 is prime.",
+              "am": "d) 23 ቀዳሚ ነው።"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "h1",
+      "question": {
+        "en": "C.W. 1: Find the digit $k$ so that $74{,}3k2$ is divisible by 4. Give all possible values.",
+        "am": "የክፍል ሥራ 1፦ $74{,}3k2$ በ4 እንዲካፈል አሃዙን $k$ ፈልጉ። ሁሉንም የሚቻሉ እሴቶች ስጡ።"
+      },
+      "tip": {
+        "en": "Divisible by 4: look only at the last two digits, \"$k2$\".",
+        "am": "በ4 መካፈል፦ የመጨረሻዎቹን ሁለት አሃዞች ብቻ ተመልከቱ፣ «$k2$»።"
+      },
+      "hints": [
+        {
+          "en": "List $12, 22, 32, \\dots, 92$ and keep those 4 divides.",
+          "am": "$12, 22, 32, \\dots, 92$ን ዘርዝሩና 4 የሚያካፍላቸውን ያዙ።"
+        },
+        {
+          "en": "$12 = 4 \\cdot 3$ ✓, $22$ ✗, $32 = 4 \\cdot 8$ ✓ …",
+          "am": "$12 = 4 \\cdot 3$ ✓፣ $22$ ✗፣ $32 = 4 \\cdot 8$ ✓ …"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "All values of $k$",
+            "am": "ሁሉም የ$k$ እሴቶች"
+          },
+          "spec": {
+            "kind": "set",
+            "value": [
+              "1",
+              "3",
+              "5",
+              "7",
+              "9"
+            ]
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "guide": {
+          "asks": {
+            "en": "Which digits $k$ make $74{,}3k2$ a multiple of 4?",
+            "am": "የትኞቹ አሃዞች $k$ $74{,}3k2$ን የ4 ብዜት ያደርጋሉ?"
+          },
+          "rule": {
+            "en": "A number is divisible by 4 when its last two digits are.",
+            "am": "አንድ ቁጥር የመጨረሻዎቹ ሁለት አሃዞቹ በ4 ሲካፈሉ በ4 ይካፈላል።"
+          },
+          "mistake": {
+            "en": "Only checking that the last digit (2) is even: that is the test for 2, not 4.",
+            "am": "የመጨረሻው አሃዝ (2) ጥንድ መሆኑን ብቻ ማረጋገጥ፦ ያ የ2 ሙከራ ነው፣ የ4 አይደለም።"
+          },
+          "check": {
+            "en": "$74{,}312 \\div 4 = 18{,}578$ ✓",
+            "am": "$74{,}312 \\div 4 = 18{,}578$ ✓"
+          }
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "The last two digits are \"$k2$\".",
+              "am": "የመጨረሻዎቹ ሁለት አሃዞች «$k2$» ናቸው።"
+            },
+            "why": {
+              "en": "Only they decide divisibility by 4.",
+              "am": "በ4 መካፈልን የሚወስኑት እነሱ ብቻ ናቸው።"
+            }
+          },
+          {
+            "text": {
+              "en": "Divisible by 4: $12, 32, 52, 72, 92$. Not: $02, 22, 42, 62, 82$.",
+              "am": "በ4 የሚካፈሉ፦ $12, 32, 52, 72, 92$። የማይካፈሉ፦ $02, 22, 42, 62, 82$።"
+            },
+            "why": {
+              "en": "Divide each by 4 and look at the remainder.",
+              "am": "እያንዳንዱን በ4 አካፍሉና ቀሪውን ተመልከቱ።"
+            }
+          },
+          {
+            "text": {
+              "en": "Read the tens digit: $k = 1, 3, 5, 7, 9$.",
+              "am": "የአስሮቹን አሃዝ አንብቡ፦ $k = 1, 3, 5, 7, 9$።"
+            },
+            "why": {
+              "en": "The tens digit of \"$k2$\" is $k$.",
+              "am": "የ«$k2$» የአስሮች አሃዝ $k$ ነው።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "$k \\in \\{1, 3, 5, 7, 9\\}$",
+          "am": "$k \\in \\{1, 3, 5, 7, 9\\}$"
+        }
+      }
+    },
+    {
+      "id": "h2",
+      "question": {
+        "en": "C.W. 2: Find the possible value(s) of $k$. (a) $57k40$ is divisible by 4. (b) A number with one missing digit $k$ is divisible by 9, and its known digits add up to 24.",
+        "am": "የክፍል ሥራ 2፦ የሚቻሉትን የ$k$ እሴቶች ፈልጉ። (a) $57k40$ በ4 ይካፈላል። (b) አንድ አሃዙ $k$ የጎደለ ቁጥር በ9 ይካፈላል፤ የሚታወቁት አሃዞቹ ድምር 24 ነው።"
+      },
+      "tip": {
+        "en": "(a) Look at the last two digits. (b) The digit sum must be a multiple of 9.",
+        "am": "(a) የመጨረሻዎቹን ሁለት አሃዞች ተመልከቱ። (b) የአሃዞቹ ድምር የ9 ብዜት መሆን አለበት።"
+      },
+      "hints": [
+        {
+          "en": "(a) The last two digits are 40, and $40 = 4 \\cdot 10$. Does $k$ matter?",
+          "am": "(a) የመጨረሻዎቹ ሁለት አሃዞች 40 ናቸው፤ $40 = 4 \\cdot 10$። $k$ ይጠቅማል?"
+        },
+        {
+          "en": "(b) $24 + k$ must be 27 or 36. $k$ is one digit (0–9).",
+          "am": "(b) $24 + k$ 27 ወይም 36 መሆን አለበት። $k$ አንድ አሃዝ ነው (0–9)።"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "(a) all values of $k$",
+            "am": "(a) ሁሉም የ$k$ እሴቶች"
+          },
+          "spec": {
+            "kind": "set",
+            "value": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ]
+          }
+        },
+        {
+          "label": {
+            "en": "(b) $k$ =",
+            "am": "(b) $k$ ="
+          },
+          "spec": {
+            "kind": "number",
+            "value": 3
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "guide": {
+          "rule": {
+            "en": "4: last two digits. 9: the sum of ALL digits is a multiple of 9.",
+            "am": "4፦ የመጨረሻዎቹ ሁለት አሃዞች። 9፦ የሁሉም አሃዞች ድምር የ9 ብዜት ነው።"
+          },
+          "mistake": {
+            "en": "(b) Choosing $k = 12$ for 36: $k$ must be a single digit.",
+            "am": "(b) ለ36 $k = 12$ መምረጥ፦ $k$ አንድ አሃዝ መሆን አለበት።"
+          }
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "(a) Last two digits: 40.",
+              "am": "(a) የመጨረሻዎቹ ሁለት አሃዞች፦ 40።"
+            },
+            "why": {
+              "en": "$k$ is in the hundreds place, so it does not affect the test.",
+              "am": "$k$ በመቶዎች ቦታ ስላለ ሙከራውን አይነካም።"
+            }
+          },
+          {
+            "text": {
+              "en": "(a) $40 \\div 4 = 10$ ✓ → every digit works: $k = 0, 1, \\dots, 9$.",
+              "am": "(a) $40 \\div 4 = 10$ ✓ → ሁሉም አሃዝ ይሠራል፦ $k = 0, 1, \\dots, 9$።"
+            }
+          },
+          {
+            "text": {
+              "en": "(b) Digit sum $= 24 + k$, which must be a multiple of 9.",
+              "am": "(b) የአሃዞች ድምር $= 24 + k$፣ የ9 ብዜት መሆን አለበት።"
+            },
+            "why": {
+              "en": "Test for 9.",
+              "am": "የ9 ሙከራ።"
+            }
+          },
+          {
+            "text": {
+              "en": "(b) Multiples of 9 between 24 and 33: only 27 → $k = 27 - 24 = 3$.",
+              "am": "(b) በ24 እና በ33 መካከል ያለ የ9 ብዜት፦ 27 ብቻ → $k = 27 - 24 = 3$።"
+            },
+            "why": {
+              "en": "$k$ is 0–9, so $24 + k$ is 24–33.",
+              "am": "$k$ 0–9 ስለሆነ $24 + k$ 24–33 ነው።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "(a) any digit 0–9; (b) $k = 3$",
+          "am": "(a) ማንኛውም አሃዝ 0–9፤ (b) $k = 3$"
+        }
+      }
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "question": {
+        "en": "Exam style: Find the smallest positive integer that leaves remainder 2 when divided by 5 and is greater than 20.",
+        "am": "የፈተና ዓይነት፦ በ5 ሲካፈል 2 የሚቀረውና ከ20 የሚበልጥ ትንሹን አዎንታዊ ኢንቲጀር ፈልጉ።"
+      },
+      "tip": {
+        "en": "Write $a = 5n + 2$ and try values of $n$.",
+        "am": "$a = 5n + 2$ ጻፉና የ$n$ እሴቶችን ሞክሩ።"
+      },
+      "hints": [
+        {
+          "en": "$n = 4 \\to 22$",
+          "am": "$n = 4 \\to 22$"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "Number",
+            "am": "ቁጥር"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 22
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "$a = 5n + 2$: 2, 7, 12, 17, 22, …",
+              "am": "$a = 5n + 2$፦ 2፣ 7፣ 12፣ 17፣ 22፣ …"
+            },
+            "why": {
+              "en": "Euclid's lemma with $b = 5$, $r = 2$.",
+              "am": "የዩክሊድ ለማ በ$b = 5$፣ $r = 2$።"
+            }
+          },
+          {
+            "text": {
+              "en": "The first one above 20 is 22.",
+              "am": "ከ20 በላይ የመጀመሪያው 22 ነው።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "22",
+          "am": "22"
+        }
+      }
+    }
+  ]
+}

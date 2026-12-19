@@ -1,0 +1,769 @@
+{
+  "subject": "geography",
+  "grade": 9,
+  "unit": {
+    "number": 1,
+    "slug": "unit-1",
+    "label": {
+      "en": "Unit One",
+      "am": "ምዕራፍ አንድ"
+    },
+    "title": {
+      "en": "The Concept of Geography and Map-Reading",
+      "am": "የጂኦግራፊ ጽንሰ ሐሳብ እና ካርታ ንባብ"
+    },
+    "description": {
+      "en": "What geography is, how it became a science, its branches and scope, and how to read maps.",
+      "am": "ጂኦግራፊ ምን እንደሆነ፣ እንዴት ሳይንስ እንደሆነ፣ ቅርንጫፎቹና ወሰኑ፣ እንዲሁም ካርታ እንዴት እንደሚነበብ።"
+    }
+  },
+  "lesson": {
+    "code": "1.2.2",
+    "slug": "1-2-2",
+    "sort_order": 9,
+    "minutes": 8,
+    "section": {
+      "code": "1.2",
+      "title": {
+        "en": "Introduction to the Concept of Map-Reading",
+        "am": "የካርታ ንባብ ጽንሰ ሐሳብ መግቢያ"
+      }
+    },
+    "title": {
+      "en": "Uses of Maps",
+      "am": "የካርታ ጥቅሞች"
+    },
+    "summary": {
+      "en": "What maps are used for: the four basic uses (location, area, distance, direction) and other uses such as showing distribution, surface configuration, comparison and planning.",
+      "am": "ካርታዎች ለምን እንደሚጠቅሙ፦ አራቱ መሠረታዊ ጥቅሞች (አቀማመጥ፣ ስፋት፣ ርቀት፣ አቅጣጫ) እና ሌሎች ጥቅሞች፣ ለምሳሌ ስርጭትን፣ የመሬት ገጽታን፣ ንጽጽርንና ዕቅድን ማሳየት።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Maps convey information",
+        "am": "ካርታዎች መረጃ ያስተላልፋሉ"
+      },
+      "icon": "map",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "The map is geography's most important tool. It can show **very simple** information or **highly detailed** results of a study.",
+            "am": "ካርታ የጂኦግራፊ በጣም አስፈላጊ መሣሪያ ነው። **በጣም ቀላል** መረጃን ወይም የአንድን ጥናት **በጣም ዝርዝር** ውጤት ሊያሳይ ይችላል።"
+          }
+        },
+        {
+          "type": "keypoint",
+          "variant": "note",
+          "title": {
+            "en": "Numbering note",
+            "am": "የቁጥር ማስታወሻ"
+          },
+          "text": {
+            "en": "In the remedial module this topic is **Unit 2: Map Reading and Interpretation**. On this site it is section **1.2** (remedial syllabus numbering).",
+            "am": "በማካካሻ ሞጁሉ ይህ ርዕስ **ምዕራፍ 2፦ ካርታ ንባብና ትርጓሜ** ነው። በዚህ ድረ ገጽ ክፍል **1.2** ነው (በማካካሻ ሥርዓተ ትምህርቱ ቁጥር)።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The four basic uses",
+        "am": "አራቱ መሠረታዊ ጥቅሞች"
+      },
+      "icon": "compass",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Maps are basically used to identify:",
+            "am": "ካርታዎች በመሠረቱ የሚከተሉትን ለመለየት ያገለግላሉ፦"
+          }
+        },
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "map-pin",
+              "title": {
+                "en": "Location",
+                "am": "አቀማመጥ (Location)"
+              },
+              "text": {
+                "en": "Where a place is.",
+                "am": "አንድ ቦታ የት እንዳለ።"
+              }
+            },
+            {
+              "icon": "layers",
+              "title": {
+                "en": "Area",
+                "am": "ስፋት (Area)"
+              },
+              "text": {
+                "en": "How big a place is.",
+                "am": "አንድ ቦታ ምን ያህል ሰፊ እንደሆነ።"
+              }
+            },
+            {
+              "icon": "ruler",
+              "title": {
+                "en": "Distance",
+                "am": "ርቀት (Distance)"
+              },
+              "text": {
+                "en": "How far apart two places are.",
+                "am": "ሁለት ቦታዎች ምን ያህል እንደሚራራቁ።"
+              }
+            },
+            {
+              "icon": "compass",
+              "title": {
+                "en": "Direction",
+                "am": "አቅጣጫ (Direction)"
+              },
+              "text": {
+                "en": "Which way one place is from another.",
+                "am": "አንዱ ቦታ ከሌላው በየትኛው አቅጣጫ እንዳለ።"
+              }
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Memory trick",
+            "am": "የማስታወሻ ዘዴ"
+          },
+          "text": {
+            "en": "**LADD** = Location, Area, Distance, Direction.",
+            "am": "**LADD** = አቀማመጥ (Location)፣ ስፋት (Area)፣ ርቀት (Distance)፣ አቅጣጫ (Direction)።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Location: relative and absolute",
+        "am": "አቀማመጥ፦ አንጻራዊና ፍጹም"
+      },
+      "icon": "globe",
+      "blocks": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "users",
+              "title": {
+                "en": "Relative location",
+                "am": "አንጻራዊ አቀማመጥ (Relative location)"
+              },
+              "text": {
+                "en": "Described by neighbours, land masses and water bodies.",
+                "am": "በጎረቤቶች፣ በየብስና በውኃ አካላት ይገለጻል።"
+              }
+            },
+            {
+              "icon": "target",
+              "title": {
+                "en": "Absolute location",
+                "am": "ፍጹም አቀማመጥ (Absolute location)"
+              },
+              "text": {
+                "en": "Described by the grid of latitude and longitude.",
+                "am": "በኬክሮስና በኬንትሮስ መረብ ይገለጻል።"
+              }
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Limit",
+              "am": "ወሰን"
+            },
+            {
+              "en": "Ethiopia",
+              "am": "ኢትዮጵያ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Latitude",
+                "am": "ኬክሮስ (Latitude)"
+              },
+              {
+                "en": "3°N – 15°N",
+                "am": "3°ሰ – 15°ሰ"
+              }
+            ],
+            [
+              {
+                "en": "Longitude",
+                "am": "ኬንትሮስ (Longitude)"
+              },
+              {
+                "en": "33°E – 48°E",
+                "am": "33°ም – 48°ም"
+              }
+            ],
+            [
+              {
+                "en": "West end (≈33°E)",
+                "am": "ምዕራባዊ ጫፍ (≈33°ም)"
+              },
+              {
+                "en": "Akobo, Gambela",
+                "am": "አኮቦ፣ ጋምቤላ"
+              }
+            ],
+            [
+              {
+                "en": "East end (≈48°E)",
+                "am": "ምሥራቃዊ ጫፍ (≈48°ም)"
+              },
+              {
+                "en": "Ogaden",
+                "am": "ኦጋዴን"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Distance, area and direction",
+        "am": "ርቀት፣ ስፋትና አቅጣጫ"
+      },
+      "icon": "ruler",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            {
+              "en": "**Distance:** measure on the map, then multiply by the scale.",
+              "am": "**ርቀት፦** በካርታው ላይ ይለኩ፣ ከዚያ በመለኪያው ያባዙ።"
+            },
+            {
+              "en": "**Area:** length × width on the map, then convert with the scale.",
+              "am": "**ስፋት፦** በካርታው ላይ ርዝመት × ወርድ፣ ከዚያ በመለኪያው ይቀይሩ።"
+            },
+            {
+              "en": "**Direction:** find one place by referring to another, e.g. the bearing of Mekele from Addis Ababa.",
+              "am": "**አቅጣጫ፦** አንዱን ቦታ በሌላው በመጥቀስ ማግኘት፤ ለምሳሌ መቀሌ ከአዲስ አበባ ያለው አቅጣጫ።"
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": {
+            "en": "Module example: distance",
+            "am": "የሞጁሉ ምሳሌ፦ ርቀት"
+          },
+          "problem": {
+            "en": "10 cm is measured on a map with scale 1 : 10,000. What is the real distance?",
+            "am": "መለኪያው 1 : 10,000 በሆነ ካርታ ላይ 10 ሴ.ሜ ተለክቷል። እውነተኛው ርቀት ስንት ነው?"
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "10 cm × 10,000 = 100,000 cm",
+                "am": "10 ሴ.ሜ × 10,000 = 100,000 ሴ.ሜ"
+              },
+              "why": {
+                "en": "1 cm on the map stands for 10,000 cm on the ground.",
+                "am": "በካርታው 1 ሴ.ሜ በመሬት ላይ 10,000 ሴ.ሜን ይወክላል።"
+              }
+            },
+            {
+              "text": {
+                "en": "100,000 cm ÷ 100,000 = 1 km",
+                "am": "100,000 ሴ.ሜ ÷ 100,000 = 1 ኪ.ሜ"
+              },
+              "why": {
+                "en": "1 km = 100,000 cm.",
+                "am": "1 ኪ.ሜ = 100,000 ሴ.ሜ።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "1 km",
+            "am": "1 ኪ.ሜ"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Other uses of maps",
+        "am": "ሌሎች የካርታ ጥቅሞች"
+      },
+      "icon": "list-checks",
+      "blocks": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "users",
+              "title": {
+                "en": "Show distribution",
+                "am": "ስርጭትን ማሳየት"
+              },
+              "text": {
+                "en": "A **distribution map** shows where people, minerals, vegetation or settlements are found.",
+                "am": "**የስርጭት ካርታ** ሰዎች፣ ማዕድናት፣ ዕፅዋት ወይም ሰፈራዎች የት እንደሚገኙ።"
+              }
+            },
+            {
+              "icon": "mountain-snow",
+              "title": {
+                "en": "Surface configuration",
+                "am": "የመሬት ገጽታ (Surface configuration)"
+              },
+              "text": {
+                "en": "Topographic maps show height and depth, e.g. Ras Dashen 4,620 m.",
+                "am": "የመልክዓ ምድር ካርታዎች ከፍታና ጥልቀትን ያሳያሉ፤ ለምሳሌ ራስ ዳሸን 4,620 ሜ።"
+              }
+            },
+            {
+              "icon": "scale",
+              "title": {
+                "en": "Visual comparison",
+                "am": "በዓይን ማነጻጸር"
+              },
+              "text": {
+                "en": "Compare places that are too big to see at once, e.g. landforms of Ethiopia and Kenya.",
+                "am": "በአንድ ጊዜ ለማየት በጣም ትላልቅ የሆኑ ቦታዎችን ማነጻጸር፤ ለምሳሌ የኢትዮጵያና የኬንያ የመሬት ቅርጾች።"
+              }
+            },
+            {
+              "icon": "building-2",
+              "title": {
+                "en": "Development planning",
+                "am": "የልማት ዕቅድ"
+              },
+              "text": {
+                "en": "Planners use maps to see current conditions and plan the future.",
+                "am": "ዕቅድ አውጪዎች አሁን ያለውን ሁኔታ ለማየትና ለወደፊት ለማቀድ ካርታ ይጠቀማሉ።"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Watch out in exams",
+        "am": "በፈተና ተጠንቀቁ"
+      },
+      "icon": "target",
+      "blocks": [
+        {
+          "type": "example",
+          "title": {
+            "en": "Height on a flat map",
+            "am": "በጠፍጣፋ ካርታ ላይ ከፍታ"
+          },
+          "text": {
+            "en": "A map is **two-dimensional**, so height cannot be seen directly. It must be shown with **symbols, spot heights or contour lines**.",
+            "am": "ካርታ **ባለሁለት ገጽታ** ስለሆነ ከፍታ በቀጥታ አይታይም። በ**ምልክቶች፣ በነጥብ ከፍታዎች ወይም በኮንቱር መስመሮች** መታየት አለበት።"
+          }
+        },
+        {
+          "type": "example",
+          "title": {
+            "en": "Ras Dashen",
+            "am": "ራስ ዳሸን"
+          },
+          "text": {
+            "en": "Ras Dashen (4,620 m) is the **highest peak of Ethiopia**: a common example of surface configuration.",
+            "am": "ራስ ዳሸን (4,620 ሜ) **የኢትዮጵያ ከፍተኛው ጫፍ** ነው፤ የመሬት ገጽታ የተለመደ ምሳሌ ነው።"
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "Relative location",
+        "am": "አንጻራዊ አቀማመጥ"
+      },
+      "definition": {
+        "en": "Location described in relation to other places, land masses or water bodies.",
+        "am": "ከሌሎች ቦታዎች፣ ከየብስ ወይም ከውኃ አካላት አንጻር የሚገለጽ አቀማመጥ።"
+      }
+    },
+    {
+      "term": {
+        "en": "Absolute location",
+        "am": "ፍጹም አቀማመጥ"
+      },
+      "definition": {
+        "en": "Exact location given by latitude and longitude.",
+        "am": "በኬክሮስና በኬንትሮስ የሚሰጥ ትክክለኛ አቀማመጥ።"
+      }
+    },
+    {
+      "term": {
+        "en": "Surface configuration",
+        "am": "የመሬት ገጽታ"
+      },
+      "definition": {
+        "en": "The heights, depths and shapes of the land, shown on topographic maps.",
+        "am": "በመልክዓ ምድር ካርታ የሚታዩ የመሬት ከፍታ፣ ጥልቀትና ቅርጽ።"
+      }
+    },
+    {
+      "term": {
+        "en": "Distribution map",
+        "am": "የስርጭት ካርታ"
+      },
+      "definition": {
+        "en": "A map showing where something is found, e.g. population or minerals.",
+        "am": "አንድ ነገር የት እንደሚገኝ የሚያሳይ ካርታ፤ ለምሳሌ ሕዝብ ወይም ማዕድናት።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "Basic uses (LADD)",
+        "am": "መሠረታዊ ጥቅሞች (LADD)"
+      },
+      "points": [
+        {
+          "en": "**Location, Area, Distance, Direction.**",
+          "am": "**አቀማመጥ፣ ስፋት፣ ርቀት፣ አቅጣጫ።**"
+        },
+        {
+          "en": "Ethiopia: 3°N–15°N, 33°E–48°E.",
+          "am": "ኢትዮጵያ፦ 3°ሰ–15°ሰ፣ 33°ም–48°ም።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Other uses",
+        "am": "ሌሎች ጥቅሞች"
+      },
+      "points": [
+        {
+          "en": "Distribution, surface configuration, comparison, planning.",
+          "am": "ስርጭት፣ የመሬት ገጽታ፣ ንጽጽር፣ ዕቅድ።"
+        },
+        {
+          "en": "Distance = map distance × scale (10 cm on 1:10,000 = 1 km).",
+          "am": "ርቀት = የካርታ ርቀት × መለኪያ (10 ሴ.ሜ በ1:10,000 = 1 ኪ.ሜ)።"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Uses of Maps",
+      "am": "ፈተና፦ የካርታ ጥቅሞች"
+    },
+    "description": {
+      "en": "10 questions, most in national-exam style.",
+      "am": "10 ጥያቄዎች፣ አብዛኞቹ በብሔራዊ ፈተና ዓይነት።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "Which is NOT one of the four basic uses of a map?",
+          "am": "ከአራቱ መሠረታዊ የካርታ ጥቅሞች ውስጥ ያልሆነው የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "Showing location",
+            "am": "አቀማመጥ ማሳየት"
+          },
+          {
+            "en": "Measuring distance",
+            "am": "ርቀት መለካት"
+          },
+          {
+            "en": "Measuring air temperature",
+            "am": "የአየር ሙቀት መለካት"
+          },
+          {
+            "en": "Finding direction",
+            "am": "አቅጣጫ ማግኘት"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "The basic uses are location, area, distance and direction. Temperature is measured with a thermometer.",
+          "am": "መሠረታዊ ጥቅሞቹ አቀማመጥ፣ ስፋት፣ ርቀትና አቅጣጫ ናቸው። ሙቀት በቴርሞሜትር ይለካል።"
+        }
+      },
+      {
+        "question": {
+          "en": "The absolute location of Ethiopia is:",
+          "am": "የኢትዮጵያ ፍጹም አቀማመጥ፦"
+        },
+        "options": [
+          {
+            "en": "3°N–15°N and 33°E–48°E",
+            "am": "3°ሰ–15°ሰ እና 33°ም–48°ም"
+          },
+          {
+            "en": "3°S–15°S and 33°W–48°W",
+            "am": "3°ደ–15°ደ እና 33°ም(W)–48°ም(W)"
+          },
+          {
+            "en": "15°N–33°N and 3°E–48°E",
+            "am": "15°ሰ–33°ሰ እና 3°ም–48°ም"
+          },
+          {
+            "en": "Between Kenya and Sudan",
+            "am": "በኬንያና በሱዳን መካከል"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Absolute location uses latitude and longitude: 3°N–15°N, 33°E–48°E. \"Between Kenya and Sudan\" is relative location.",
+          "am": "ፍጹም አቀማመጥ ኬክሮስና ኬንትሮስ ይጠቀማል። «በኬንያና በሱዳን መካከል» አንጻራዊ አቀማመጥ ነው።"
+        }
+      },
+      {
+        "question": {
+          "en": "Describing Ethiopia by its neighbouring countries is an example of:",
+          "am": "ኢትዮጵያን በጎረቤት አገሮቿ መግለጽ የምን ምሳሌ ነው?"
+        },
+        "options": [
+          {
+            "en": "Absolute location",
+            "am": "ፍጹም አቀማመጥ"
+          },
+          {
+            "en": "Relative location",
+            "am": "አንጻራዊ አቀማመጥ"
+          },
+          {
+            "en": "Astronomical location",
+            "am": "ሥነ ፈለካዊ አቀማመጥ"
+          },
+          {
+            "en": "Area",
+            "am": "ስፋት"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Relative location uses neighbours, land masses and water bodies.",
+          "am": "አንጻራዊ አቀማመጥ ጎረቤቶችን፣ የብስንና የውኃ አካላትን ይጠቀማል።"
+        }
+      },
+      {
+        "question": {
+          "en": "10 cm is measured on a map of scale 1:10,000. The real distance is:",
+          "am": "መለኪያው 1:10,000 በሆነ ካርታ ላይ 10 ሴ.ሜ ተለክቷል። እውነተኛው ርቀት፦"
+        },
+        "options": [
+          {
+            "en": "100 m",
+            "am": "100 ሜ"
+          },
+          {
+            "en": "1 km",
+            "am": "1 ኪ.ሜ"
+          },
+          {
+            "en": "10 km",
+            "am": "10 ኪ.ሜ"
+          },
+          {
+            "en": "100 km",
+            "am": "100 ኪ.ሜ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "10 × 10,000 = 100,000 cm = 1 km.",
+          "am": "10 × 10,000 = 100,000 ሴ.ሜ = 1 ኪ.ሜ።"
+        },
+        "needs_calculation": true
+      },
+      {
+        "question": {
+          "en": "Maps that show heights and depths of valleys, plains and mountains are:",
+          "am": "የሸለቆዎችን፣ የሜዳዎችንና የተራሮችን ከፍታና ጥልቀት የሚያሳዩ ካርታዎች፦"
+        },
+        "options": [
+          {
+            "en": "Topographic maps",
+            "am": "የመልክዓ ምድር (Topographic) ካርታዎች"
+          },
+          {
+            "en": "Population maps",
+            "am": "የሕዝብ ካርታዎች"
+          },
+          {
+            "en": "Political maps",
+            "am": "የፖለቲካ ካርታዎች"
+          },
+          {
+            "en": "Road maps",
+            "am": "የመንገድ ካርታዎች"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Topographic maps show surface configuration.",
+          "am": "የመልክዓ ምድር ካርታዎች የመሬት ገጽታን ያሳያሉ።"
+        }
+      },
+      {
+        "question": {
+          "en": "Why can't height be seen directly on a map?",
+          "am": "ከፍታ በካርታ ላይ በቀጥታ የማይታየው ለምንድን ነው?"
+        },
+        "options": [
+          {
+            "en": "Maps are two-dimensional",
+            "am": "ካርታዎች ባለሁለት ገጽታ ናቸው"
+          },
+          {
+            "en": "Maps are too small",
+            "am": "ካርታዎች በጣም ትንሽ ናቸው"
+          },
+          {
+            "en": "Maps have no scale",
+            "am": "ካርታዎች መለኪያ የላቸውም"
+          },
+          {
+            "en": "Height is not important",
+            "am": "ከፍታ አስፈላጊ አይደለም"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "A flat map has only length and width, so height must be shown by symbols or contours.",
+          "am": "ጠፍጣፋ ካርታ ርዝመትና ወርድ ብቻ ስላለው ከፍታ በምልክቶች ወይም በኮንቱር መታየት አለበት።"
+        }
+      },
+      {
+        "question": {
+          "en": "The highest peak of Ethiopia is:",
+          "am": "የኢትዮጵያ ከፍተኛው ጫፍ፦"
+        },
+        "options": [
+          {
+            "en": "Mount Batu",
+            "am": "ባቱ ተራራ"
+          },
+          {
+            "en": "Ras Dashen (4,620 m)",
+            "am": "ራስ ዳሸን (4,620 ሜ)"
+          },
+          {
+            "en": "Mount Guna",
+            "am": "ጉና ተራራ"
+          },
+          {
+            "en": "Mount Zuquala",
+            "am": "ዝቋላ ተራራ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Ras Dashen in the Semien Mountains, 4,620 m.",
+          "am": "በሰሜን ተራሮች የሚገኘው ራስ ዳሸን፣ 4,620 ሜ።"
+        }
+      },
+      {
+        "question": {
+          "en": "A planner uses a map to decide where to build new schools. This is the use of maps for:",
+          "am": "አንድ ዕቅድ አውጪ አዳዲስ ትምህርት ቤቶች የት እንደሚገነቡ ለመወሰን ካርታ ይጠቀማል። ይህ የካርታ ጥቅም፦"
+        },
+        "options": [
+          {
+            "en": "Visual comparison",
+            "am": "በዓይን ማነጻጸር"
+          },
+          {
+            "en": "Development planning",
+            "am": "የልማት ዕቅድ"
+          },
+          {
+            "en": "Surface configuration",
+            "am": "የመሬት ገጽታ"
+          },
+          {
+            "en": "Direction",
+            "am": "አቅጣጫ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Maps show current conditions and trends, which planners need.",
+          "am": "ካርታዎች ዕቅድ አውጪዎች የሚያስፈልጋቸውን ወቅታዊ ሁኔታና አዝማሚያ ያሳያሉ።"
+        }
+      },
+      {
+        "question": {
+          "en": "Comparing the landforms of Ethiopia and Kenya with a map is an example of:",
+          "am": "የኢትዮጵያንና የኬንያን የመሬት ቅርጾች በካርታ ማነጻጸር የምን ምሳሌ ነው?"
+        },
+        "options": [
+          {
+            "en": "Visual comparison",
+            "am": "በዓይን ማነጻጸር"
+          },
+          {
+            "en": "Absolute location",
+            "am": "ፍጹም አቀማመጥ"
+          },
+          {
+            "en": "Measuring area",
+            "am": "ስፋት መለካት"
+          },
+          {
+            "en": "Bearing",
+            "am": "አቅጣጫ መለኪያ"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Places too big to see at once can be compared on maps.",
+          "am": "በአንድ ጊዜ ለማየት በጣም ትላልቅ ቦታዎች በካርታ ሊነጻጸሩ ይችላሉ።"
+        }
+      },
+      {
+        "question": {
+          "en": "Finding where Mekele lies from Addis Ababa is the use of a map for:",
+          "am": "መቀሌ ከአዲስ አበባ የት እንዳለ ማግኘት የካርታ ምን ጥቅም ነው?"
+        },
+        "options": [
+          {
+            "en": "Area",
+            "am": "ስፋት"
+          },
+          {
+            "en": "Direction",
+            "am": "አቅጣጫ"
+          },
+          {
+            "en": "Distribution",
+            "am": "ስርጭት"
+          },
+          {
+            "en": "Planning",
+            "am": "ዕቅድ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Direction is found by referring to another place.",
+          "am": "አቅጣጫ ሌላ ቦታን በመጥቀስ ይገኛል።"
+        }
+      }
+    ]
+  }
+}

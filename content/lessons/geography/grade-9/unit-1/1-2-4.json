@@ -1,0 +1,685 @@
+{
+  "subject": "geography",
+  "grade": 9,
+  "unit": {
+    "number": 1,
+    "slug": "unit-1",
+    "label": {
+      "en": "Unit One",
+      "am": "ምዕራፍ አንድ"
+    },
+    "title": {
+      "en": "The Concept of Geography and Map-Reading",
+      "am": "የጂኦግራፊ ጽንሰ ሐሳብ እና ካርታ ንባብ"
+    },
+    "description": {
+      "en": "What geography is, how it became a science, its branches and scope, and how to read maps.",
+      "am": "ጂኦግራፊ ምን እንደሆነ፣ እንዴት ሳይንስ እንደሆነ፣ ቅርንጫፎቹና ወሰኑ፣ እንዲሁም ካርታ እንዴት እንደሚነበብ።"
+    }
+  },
+  "lesson": {
+    "code": "1.2.4",
+    "slug": "1-2-4",
+    "sort_order": 11,
+    "minutes": 7,
+    "section": {
+      "code": "1.2",
+      "title": {
+        "en": "Introduction to the Concept of Map-Reading",
+        "am": "የካርታ ንባብ ጽንሰ ሐሳብ መግቢያ"
+      }
+    },
+    "title": {
+      "en": "Marginal Information and Conventional Signs",
+      "am": "የኅዳግ መረጃና የተለመዱ ምልክቶች"
+    },
+    "summary": {
+      "en": "From the module (no class notes yet): the information printed in a map's margins (title, date, author, scale, legend, north arrow, magnetic declination...) and the conventional signs and symbols all map-makers use.",
+      "am": "ከሞጁሉ (ገና የክፍል ማስታወሻ የለም)፦ በካርታ ኅዳግ ላይ የሚታተም መረጃ (ርዕስ፣ ቀን፣ አዘጋጅ፣ መለኪያ፣ መፍቻ፣ የሰሜን ቀስት፣ የማግኔት ልዩነት...) እና ሁሉም ካርታ ሠሪዎች የሚጠቀሙባቸው የተለመዱ ምልክቶች።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "What is marginal information?",
+        "am": "የኅዳግ መረጃ ምንድን ነው?"
+      },
+      "icon": "file-text",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "definition",
+          "title": {
+            "en": "Marginal information",
+            "am": "የኅዳግ መረጃ (Marginal information)"
+          },
+          "text": {
+            "en": "**Marginal information** is information about the map printed in its **margins** (edges). It helps the reader use the map.",
+            "am": "**የኅዳግ መረጃ** ስለ ካርታው በ**ኅዳጎቹ** (ጠርዞቹ) ላይ የሚታተም መረጃ ነው። አንባቢው ካርታውን እንዲጠቀም ይረዳል።"
+          }
+        },
+        {
+          "type": "keypoint",
+          "variant": "note",
+          "title": {
+            "en": "Source",
+            "am": "ምንጭ"
+          },
+          "text": {
+            "en": "This lesson is built from the **remedial module** (§2.4–2.5); the class only wrote the heading so far.",
+            "am": "ይህ ትምህርት ከ**ማካካሻ ሞጁሉ** (§2.4–2.5) የተዘጋጀ ነው፤ ክፍሉ እስካሁን ርዕሱን ብቻ ጽፏል።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Marginal information (1)",
+        "am": "የኅዳግ መረጃ (1)"
+      },
+      "icon": "book-text",
+      "blocks": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "file-text",
+              "title": {
+                "en": "Title",
+                "am": "ርዕስ (Title)"
+              },
+              "text": {
+                "en": "The map's name, e.g. \"Soil Map\".",
+                "am": "የካርታው ስም፤ ለምሳሌ «የአፈር ካርታ»።"
+              }
+            },
+            {
+              "icon": "calendar-clock",
+              "title": {
+                "en": "Year of publication",
+                "am": "የታተመበት ዓመት"
+              },
+              "text": {
+                "en": "Tells how old the map is (is it up to date?).",
+                "am": "ካርታው ምን ያህል እንደቆየ ይነግራል (ወቅታዊ ነው?)።"
+              }
+            },
+            {
+              "icon": "pen-line",
+              "title": {
+                "en": "Author",
+                "am": "አዘጋጅ (Author)"
+              },
+              "text": {
+                "en": "Who prepared the map (copyright owner).",
+                "am": "ካርታውን ማን እንዳዘጋጀው (የቅጂ መብት ባለቤት)።"
+              }
+            },
+            {
+              "icon": "landmark",
+              "title": {
+                "en": "Place of publication & publisher",
+                "am": "የታተመበት ቦታና አሳታሚ"
+              },
+              "text": {
+                "en": "Where and by whom it was published.",
+                "am": "የት እና በማን እንደታተመ።"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Marginal information (2)",
+        "am": "የኅዳግ መረጃ (2)"
+      },
+      "icon": "compass",
+      "blocks": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "ruler",
+              "title": {
+                "en": "Scale",
+                "am": "መለኪያ (Scale)"
+              },
+              "text": {
+                "en": "The extent to which the area has been reduced.",
+                "am": "ቦታው ምን ያህል እንደተቀነሰ።"
+              }
+            },
+            {
+              "icon": "list-checks",
+              "title": {
+                "en": "Legend / key",
+                "am": "መፍቻ (Legend / key)"
+              },
+              "text": {
+                "en": "Explains the signs and symbols used.",
+                "am": "ጥቅም ላይ የዋሉትን ምልክቶች ያብራራል።"
+              }
+            },
+            {
+              "icon": "globe",
+              "title": {
+                "en": "Type of projection",
+                "am": "የካርታ ትንበያ ዓይነት (Projection)"
+              },
+              "text": {
+                "en": "The method used to draw the round earth flat.",
+                "am": "ክብ ምድርን ጠፍጣፋ አድርጎ ለመሳል የተጠቀመበት ዘዴ።"
+              }
+            },
+            {
+              "icon": "compass",
+              "title": {
+                "en": "North arrow",
+                "am": "የሰሜን ቀስት (North arrow)"
+              },
+              "text": {
+                "en": "Shows the north direction.",
+                "am": "የሰሜን አቅጣጫን ያሳያል።"
+              }
+            },
+            {
+              "icon": "target",
+              "title": {
+                "en": "Magnetic declination",
+                "am": "የማግኔት ልዩነት (Magnetic declination)"
+              },
+              "text": {
+                "en": "The difference between magnetic north and true north.",
+                "am": "በማግኔታዊ ሰሜንና በእውነተኛ ሰሜን መካከል ያለው ልዩነት።"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Conventional signs and symbols",
+        "am": "የተለመዱ ምልክቶች"
+      },
+      "icon": "map-pin",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "definition",
+          "title": {
+            "en": "Conventional signs",
+            "am": "የተለመዱ ምልክቶች (Conventional signs)"
+          },
+          "text": {
+            "en": "**Conventional signs and symbols** are agreed by map-makers all over the world, so they mean the same thing on every map.",
+            "am": "**የተለመዱ ምልክቶች** በዓለም ዙሪያ ባሉ ካርታ ሠሪዎች ስምምነት የተደረገባቸው ስለሆኑ በሁሉም ካርታዎች ላይ አንድ ዓይነት ትርጉም አላቸው።"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Good symbols are **uniform** throughout the map, **easy to read**, and keep a **constant size and orientation**.",
+            "am": "ጥሩ ምልክቶች በካርታው ሁሉ **ወጥ**፣ **ለማንበብ ቀላል** እና **ቋሚ መጠንና አቀማመጥ** ያላቸው ናቸው።"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Feature",
+              "am": "ገጽታ"
+            },
+            {
+              "en": "Usual symbol",
+              "am": "የተለመደ ምልክት"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Towns, cities",
+                "am": "ከተሞች"
+              },
+              {
+                "en": "Dots or patches of shading",
+                "am": "ነጥቦች ወይም ጥላዎች"
+              }
+            ],
+            [
+              {
+                "en": "Rivers, lakes",
+                "am": "ወንዞች፣ ሐይቆች"
+              },
+              {
+                "en": "Blue",
+                "am": "ሰማያዊ"
+              }
+            ],
+            [
+              {
+                "en": "Political boundaries",
+                "am": "የፖለቲካ ድንበሮች"
+              },
+              {
+                "en": "Dotted or solid lines",
+                "am": "ነጠብጣብ ወይም ሙሉ መስመሮች"
+              }
+            ],
+            [
+              {
+                "en": "All-weather road",
+                "am": "የሁሉም ወቅት መንገድ"
+              },
+              {
+                "en": "Red line",
+                "am": "ቀይ መስመር"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Read first",
+            "am": "መጀመሪያ አንብቡ"
+          },
+          "text": {
+            "en": "Always look at the **legend/key** first: it explains every symbol.",
+            "am": "ሁልጊዜ መጀመሪያ **መፍቻውን** ተመልከቱ፤ እያንዳንዱን ምልክት ያብራራል።"
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "Marginal information",
+        "am": "የኅዳግ መረጃ"
+      },
+      "definition": {
+        "en": "Information about a map printed in its margins.",
+        "am": "በካርታ ኅዳግ ላይ የሚታተም ስለ ካርታው ያለ መረጃ።"
+      }
+    },
+    {
+      "term": {
+        "en": "Legend",
+        "am": "መፍቻ"
+      },
+      "definition": {
+        "en": "The key that explains the signs and symbols on a map.",
+        "am": "በካርታ ላይ ያሉትን ምልክቶች የሚያብራራ ቁልፍ።"
+      }
+    },
+    {
+      "term": {
+        "en": "Magnetic declination",
+        "am": "የማግኔት ልዩነት"
+      },
+      "definition": {
+        "en": "The difference between magnetic north and true north.",
+        "am": "በማግኔታዊ ሰሜንና በእውነተኛ ሰሜን መካከል ያለው ልዩነት።"
+      }
+    },
+    {
+      "term": {
+        "en": "Conventional signs",
+        "am": "የተለመዱ ምልክቶች"
+      },
+      "definition": {
+        "en": "Signs and symbols agreed by map-makers worldwide.",
+        "am": "በዓለም ዙሪያ ባሉ ካርታ ሠሪዎች የተስማሙባቸው ምልክቶች።"
+      }
+    },
+    {
+      "term": {
+        "en": "North arrow",
+        "am": "የሰሜን ቀስት"
+      },
+      "definition": {
+        "en": "The arrow that shows the north direction on a map.",
+        "am": "በካርታ ላይ የሰሜን አቅጣጫን የሚያሳይ ቀስት።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "Marginal information",
+        "am": "የኅዳግ መረጃ"
+      },
+      "points": [
+        {
+          "en": "Title, year, author, publisher, scale, legend, projection, north arrow, magnetic declination.",
+          "am": "ርዕስ፣ ዓመት፣ አዘጋጅ፣ አሳታሚ፣ መለኪያ፣ መፍቻ፣ ትንበያ፣ የሰሜን ቀስት፣ የማግኔት ልዩነት።"
+        },
+        {
+          "en": "Age → year; symbols → legend; reduction → scale.",
+          "am": "ዕድሜ → ዓመት፤ ምልክቶች → መፍቻ፤ መቀነስ → መለኪያ።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Conventional signs",
+        "am": "የተለመዱ ምልክቶች"
+      },
+      "points": [
+        {
+          "en": "Agreed worldwide; uniform, easy to read, constant size.",
+          "am": "በዓለም ዙሪያ የተስማሙባቸው፤ ወጥ፣ ለማንበብ ቀላል፣ ቋሚ መጠን።"
+        },
+        {
+          "en": "Towns = dots, water = blue, boundaries = dotted/solid lines.",
+          "am": "ከተሞች = ነጥቦች፣ ውኃ = ሰማያዊ፣ ድንበሮች = ነጠብጣብ/ሙሉ መስመሮች።"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Marginal Information and Signs",
+      "am": "ፈተና፦ የኅዳግ መረጃና ምልክቶች"
+    },
+    "description": {
+      "en": "10 questions, most in national-exam style.",
+      "am": "10 ጥያቄዎች፣ አብዛኞቹ በብሔራዊ ፈተና ዓይነት።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "Which marginal information tells the extent of reduction of the mapped area?",
+          "am": "የተሳለው ቦታ ምን ያህል እንደተቀነሰ የሚነግረው የኅዳግ መረጃ የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "Title",
+            "am": "ርዕስ"
+          },
+          {
+            "en": "Legend",
+            "am": "መፍቻ"
+          },
+          {
+            "en": "Scale",
+            "am": "መለኪያ"
+          },
+          {
+            "en": "North arrow",
+            "am": "የሰሜን ቀስት"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Scale shows how much the area has been reduced.",
+          "am": "መለኪያ ቦታው ምን ያህል እንደተቀነሰ ያሳያል።"
+        }
+      },
+      {
+        "question": {
+          "en": "Which marginal information explains the signs and symbols on a map?",
+          "am": "በካርታ ላይ ያሉትን ምልክቶች የሚያብራራው የኅዳግ መረጃ፦"
+        },
+        "options": [
+          {
+            "en": "Legend/key",
+            "am": "መፍቻ"
+          },
+          {
+            "en": "Author",
+            "am": "አዘጋጅ"
+          },
+          {
+            "en": "Year of publication",
+            "am": "የታተመበት ዓመት"
+          },
+          {
+            "en": "Projection",
+            "am": "ትንበያ"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "The legend (key) explains every symbol.",
+          "am": "መፍቻው እያንዳንዱን ምልክት ያብራራል።"
+        }
+      },
+      {
+        "question": {
+          "en": "Which marginal information tells how old a map is?",
+          "am": "ካርታው ምን ያህል እንደቆየ የሚነግረው የኅዳግ መረጃ፦"
+        },
+        "options": [
+          {
+            "en": "Scale",
+            "am": "መለኪያ"
+          },
+          {
+            "en": "Year of publication",
+            "am": "የታተመበት ዓመት"
+          },
+          {
+            "en": "Title",
+            "am": "ርዕስ"
+          },
+          {
+            "en": "Magnetic declination",
+            "am": "የማግኔት ልዩነት"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "The year shows whether the content may be out of date.",
+          "am": "ዓመቱ ይዘቱ ጊዜው ያለፈበት ሊሆን እንደሚችል ያሳያል።"
+        }
+      },
+      {
+        "question": {
+          "en": "The difference between magnetic north and true north is called:",
+          "am": "በማግኔታዊ ሰሜንና በእውነተኛ ሰሜን መካከል ያለው ልዩነት፦"
+        },
+        "options": [
+          {
+            "en": "Projection",
+            "am": "ትንበያ"
+          },
+          {
+            "en": "Magnetic declination",
+            "am": "የማግኔት ልዩነት"
+          },
+          {
+            "en": "Bearing",
+            "am": "አቅጣጫ መለኪያ"
+          },
+          {
+            "en": "Legend",
+            "am": "መፍቻ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Magnetic declination (variation).",
+          "am": "የማግኔት ልዩነት (Variation)።"
+        }
+      },
+      {
+        "question": {
+          "en": "Which is NOT marginal information?",
+          "am": "የኅዳግ መረጃ ያልሆነው የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "Title",
+            "am": "ርዕስ"
+          },
+          {
+            "en": "North arrow",
+            "am": "የሰሜን ቀስት"
+          },
+          {
+            "en": "A river drawn on the map",
+            "am": "በካርታው ላይ የተሳለ ወንዝ"
+          },
+          {
+            "en": "Scale",
+            "am": "መለኪያ"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "A river is map content, not information in the margin.",
+          "am": "ወንዝ የካርታው ይዘት ነው፣ በኅዳግ ላይ ያለ መረጃ አይደለም።"
+        }
+      },
+      {
+        "question": {
+          "en": "Conventional signs are signs that:",
+          "am": "የተለመዱ ምልክቶች የሚባሉት፦"
+        },
+        "options": [
+          {
+            "en": "Each map-maker invents freely",
+            "am": "እያንዳንዱ ካርታ ሠሪ በነፃነት የሚፈጥራቸው"
+          },
+          {
+            "en": "Are agreed by map-makers worldwide",
+            "am": "በዓለም ዙሪያ ባሉ ካርታ ሠሪዎች የተስማሙባቸው"
+          },
+          {
+            "en": "Are only used in Ethiopia",
+            "am": "በኢትዮጵያ ብቻ የሚጠቀሙ"
+          },
+          {
+            "en": "Show only height",
+            "am": "ከፍታን ብቻ የሚያሳዩ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "They mean the same thing on every map.",
+          "am": "በሁሉም ካርታ ላይ አንድ ዓይነት ትርጉም አላቸው።"
+        }
+      },
+      {
+        "question": {
+          "en": "On most maps, rivers and lakes are shown in:",
+          "am": "በአብዛኞቹ ካርታዎች ወንዞችና ሐይቆች የሚታዩት በ፦"
+        },
+        "options": [
+          {
+            "en": "Red",
+            "am": "ቀይ"
+          },
+          {
+            "en": "Blue",
+            "am": "ሰማያዊ"
+          },
+          {
+            "en": "Black dots",
+            "am": "ጥቁር ነጥቦች"
+          },
+          {
+            "en": "Brown lines",
+            "am": "ቡናማ መስመሮች"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Water bodies are usually printed in blue.",
+          "am": "የውኃ አካላት አብዛኛውን ጊዜ በሰማያዊ ይታተማሉ።"
+        }
+      },
+      {
+        "question": {
+          "en": "Which is a requirement of good map symbols?",
+          "am": "የጥሩ የካርታ ምልክቶች መስፈርት የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "They change size across the map",
+            "am": "በካርታው ላይ መጠናቸው ይለዋወጣል"
+          },
+          {
+            "en": "They are uniform and easy to read",
+            "am": "ወጥና ለማንበብ ቀላል ናቸው"
+          },
+          {
+            "en": "They are different on every page",
+            "am": "በእያንዳንዱ ገጽ የተለያዩ ናቸው"
+          },
+          {
+            "en": "They hide information",
+            "am": "መረጃን ይደብቃሉ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Symbols should be uniform, easy to read and of constant size.",
+          "am": "ምልክቶች ወጥ፣ ለማንበብ ቀላልና ቋሚ መጠን ያላቸው መሆን አለባቸው።"
+        }
+      },
+      {
+        "question": {
+          "en": "The marginal information that shows the north direction is the:",
+          "am": "የሰሜን አቅጣጫን የሚያሳየው የኅዳግ መረጃ፦"
+        },
+        "options": [
+          {
+            "en": "Legend",
+            "am": "መፍቻ"
+          },
+          {
+            "en": "North arrow",
+            "am": "የሰሜን ቀስት"
+          },
+          {
+            "en": "Title",
+            "am": "ርዕስ"
+          },
+          {
+            "en": "Publisher",
+            "am": "አሳታሚ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "The north (orientation) arrow.",
+          "am": "የሰሜን (አቅጣጫ) ቀስት።"
+        }
+      },
+      {
+        "question": {
+          "en": "\"Type of projection\" tells the reader:",
+          "am": "«የትንበያ ዓይነት» ለአንባቢው የሚነግረው፦"
+        },
+        "options": [
+          {
+            "en": "The method used to draw the round earth on a flat map",
+            "am": "ክብ ምድርን በጠፍጣፋ ካርታ ላይ ለመሳል የተጠቀመበትን ዘዴ"
+          },
+          {
+            "en": "The price of the map",
+            "am": "የካርታውን ዋጋ"
+          },
+          {
+            "en": "Who owns the land",
+            "am": "መሬቱ የማን እንደሆነ"
+          },
+          {
+            "en": "The weather",
+            "am": "የአየር ሁኔታውን"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Projection = how the curved earth is drawn flat.",
+          "am": "ትንበያ = ጠማማው ምድር እንዴት ጠፍጣፋ ሆኖ እንደተሳለ።"
+        }
+      }
+    ]
+  }
+}

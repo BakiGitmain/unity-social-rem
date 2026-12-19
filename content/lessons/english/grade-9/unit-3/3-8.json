@@ -1,0 +1,1022 @@
+{
+  "subject": "english",
+  "grade": 9,
+  "unit": {
+    "number": 3,
+    "slug": "unit-3",
+    "label": {
+      "en": "Unit Three",
+      "am": "ምዕራፍ ሦስት"
+    },
+    "title": {
+      "en": "Traffic Accidents",
+      "am": "የትራፊክ አደጋዎች"
+    },
+    "description": {
+      "en": "Causes, consequences and solutions of road traffic accidents, with listening, reading, grammar, speaking and writing skills.",
+      "am": "የመንገድ ትራፊክ አደጋዎች መንስኤዎች፣ ውጤቶችና መፍትሔዎች፤ ከማዳመጥ፣ ንባብ፣ ሰዋስው፣ ንግግርና ጽሑፍ ክህሎቶች ጋር።"
+    }
+  },
+  "lesson": {
+    "code": "3.8",
+    "slug": "3-8",
+    "sort_order": 8,
+    "minutes": 10,
+    "section": {
+      "code": "3.8",
+      "title": {
+        "en": "Vocabulary: Guessing Meaning from Context and Phrasal Verbs with \"Let\"",
+        "am": "ቃላት፦ ትርጉምን ከዐውድ መገመትና \"Let\" ያላቸው ሐረጋዊ ግሶች"
+      }
+    },
+    "title": {
+      "en": "Vocabulary: Guessing Meaning from Context and Phrasal Verbs with \"Let\"",
+      "am": "ቃላት፦ ትርጉምን ከዐውድ መገመትና \"Let\" ያላቸው ሐረጋዊ ግሶች"
+    },
+    "summary": {
+      "en": "Use clues around a new word (definition, synonym, contrast, example) to guess its meaning, and learn the phrasal verbs let on, let out, let up, let down, let in, let off and let by.",
+      "am": "በአዲስ ቃል ዙሪያ ያሉ ፍንጮችን (ትርጉም፣ ተመሳሳይ፣ ተቃራኒ፣ ምሳሌ) ተጠቅሞ ትርጉሙን መገመት፣ እና let on፣ let out፣ let up፣ let down፣ let in፣ let off፣ let by ሐረጋዊ ግሶችን መማር።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "What is contextual guessing?",
+        "am": "ከዐውድ መገመት ምንድን ነው?"
+      },
+      "icon": "brain",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "You cannot learn every word, and in the exam there is no dictionary. **Contextual guessing** means using the words and sentences around a new word (its **context**) to find its meaning.",
+            "am": "ሁሉንም ቃል መማር አትችሉም፤ በፈተናም መዝገበ ቃላት የለም። **ከዐውድ መገመት (contextual guessing)** ማለት በአዲሱ ቃል ዙሪያ ያሉትን ቃላትና ዓረፍተ ነገሮች (**ዐውዱን / context**) ተጠቅሞ ትርጉሙን ማግኘት ነው።"
+          }
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "en": "Read the whole sentence (and the one before and after).",
+              "am": "ዓረፍተ ነገሩን በሙሉ (ከፊቱና ከኋላው ያለውን ጭምር) አንብቡ።"
+            },
+            {
+              "en": "Decide the word type: noun, verb, adjective?",
+              "am": "የቃሉን ዓይነት ወስኑ፦ ስም፣ ግስ፣ ቅጽል?"
+            },
+            {
+              "en": "Look for a clue word (is, or, but, such as, because).",
+              "am": "ፍንጭ ቃል ፈልጉ (is፣ or፣ but፣ such as፣ because)።"
+            },
+            {
+              "en": "Put your guess in place of the word: does the sentence still make sense?",
+              "am": "ግምታችሁን በቃሉ ቦታ አስገቡ፦ ዓረፍተ ነገሩ አሁንም ትርጉም ይሰጣል?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Five kinds of context clues",
+        "am": "አምስት ዓይነት የዐውድ ፍንጮች"
+      },
+      "icon": "search",
+      "blocks": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "book-open",
+              "title": {
+                "en": "Definition",
+                "am": "ትርጉም"
+              },
+              "text": {
+                "en": "The sentence explains the word: **is, means, refers to**. \"A **franchise** is a business arrangement in which ...\"",
+                "am": "ዓረፍተ ነገሩ ቃሉን ያብራራል፦ **is፣ means፣ refers to**። \"A **franchise** is a business arrangement in which ...\""
+              }
+            },
+            {
+              "icon": "layers",
+              "title": {
+                "en": "Synonym (restatement)",
+                "am": "ተመሳሳይ ቃል"
+              },
+              "text": {
+                "en": "A word with the same meaning: **or, that is, commas, dashes**. \"austere styles – their clothing and homes are plain\"",
+                "am": "ተመሳሳይ ትርጉም ያለው ቃል፦ **or፣ that is፣ ኮማ፣ ሰረዝ**። \"austere styles – their clothing and homes are plain\""
+              }
+            },
+            {
+              "icon": "scale",
+              "title": {
+                "en": "Antonym (contrast)",
+                "am": "ተቃራኒ"
+              },
+              "text": {
+                "en": "An opposite idea: **but, however, unlike, whereas**. \"Unlike his **hyperactive** brother, Abel sits quietly.\"",
+                "am": "ተቃራኒ ሐሳብ፦ **but፣ however፣ unlike፣ whereas**። \"Unlike his **hyperactive** brother, Abel sits quietly.\""
+              }
+            },
+            {
+              "icon": "list-checks",
+              "title": {
+                "en": "Example",
+                "am": "ምሳሌ"
+              },
+              "text": {
+                "en": "Examples show the meaning: **such as, for example, like**. \"**celestial** bodies such as the sun, the moon and the stars\"",
+                "am": "ምሳሌዎች ትርጉሙን ያሳያሉ፦ **such as፣ for example፣ like**። \"**celestial** bodies such as the sun, the moon and the stars\""
+              }
+            },
+            {
+              "icon": "lightbulb",
+              "title": {
+                "en": "General sense (cause/result)",
+                "am": "አጠቃላይ ትርጉም"
+              },
+              "text": {
+                "en": "The situation tells you: **because, so, as a result**. \"Because the explanation was **nebulous**, students asked him to make himself clear.\"",
+                "am": "ሁኔታው ይነግራችኋል፦ **because፣ so፣ as a result**። \"Because the explanation was **nebulous**, students asked him to make himself clear.\""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Module words: practice",
+        "am": "የሞጁሉ ቃላት፦ ልምምድ"
+      },
+      "icon": "pen-line",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Word",
+              "am": "ቃል"
+            },
+            {
+              "en": "Clue in the sentence",
+              "am": "በዓረፍተ ነገሩ ያለ ፍንጭ"
+            },
+            {
+              "en": "Meaning",
+              "am": "ትርጉም"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "nebulous",
+                "am": "nebulous"
+              },
+              {
+                "en": "\"students asked him to make himself clear\"",
+                "am": "\"ግልጽ እንዲያደርግ ጠየቁት\""
+              },
+              {
+                "en": "unclear, vague",
+                "am": "ግልጽ ያልሆነ"
+              }
+            ],
+            [
+              {
+                "en": "pseudonym",
+                "am": "pseudonym"
+              },
+              {
+                "en": "\"writers usually use false names\"",
+                "am": "\"ጸሐፊዎች የውሸት ስም ይጠቀማሉ\""
+              },
+              {
+                "en": "a false name used by a writer (pen name)",
+                "am": "የብዕር ስም"
+              }
+            ],
+            [
+              {
+                "en": "austere",
+                "am": "austere"
+              },
+              {
+                "en": "\"their clothing and homes are plain\"",
+                "am": "\"ልብሳቸውና ቤታቸው ቀላል ነው\""
+              },
+              {
+                "en": "plain, simple, without decoration",
+                "am": "ቀላል፣ ያልተጌጠ"
+              }
+            ],
+            [
+              {
+                "en": "franchise",
+                "am": "franchise"
+              },
+              {
+                "en": "\"a business arrangement ... rights from a larger company to sell\"",
+                "am": "\"ከትልቅ ኩባንያ የመሸጥ መብት\""
+              },
+              {
+                "en": "the right to sell a company's products under its name",
+                "am": "የኩባንያን ምርት በስሙ የመሸጥ መብት"
+              }
+            ],
+            [
+              {
+                "en": "hyperactive",
+                "am": "hyperactive"
+              },
+              {
+                "en": "\"cannot sit still for a minute\"",
+                "am": "\"ለደቂቃ ዝም ብሎ መቀመጥ አይችልም\""
+              },
+              {
+                "en": "too active, always moving",
+                "am": "ከመጠን በላይ ንቁ"
+              }
+            ],
+            [
+              {
+                "en": "celestial",
+                "am": "celestial"
+              },
+              {
+                "en": "\"the sun, the moon and the stars\"",
+                "am": "\"ፀሐይ፣ ጨረቃና ከዋክብት\""
+              },
+              {
+                "en": "of the sky or heavens",
+                "am": "የሰማይ"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Word parts help too",
+            "am": "የቃል ክፍሎችም ይረዳሉ"
+          },
+          "text": {
+            "en": "**pseudo-** = false (pseudonym = false name). **hyper-** = too much (hyperactive). **un- / in- / dis-** = not. **-less** = without (careless).",
+            "am": "**pseudo-** = ሐሰተኛ (pseudonym = የውሸት ስም)። **hyper-** = ከመጠን በላይ (hyperactive)። **un- / in- / dis-** = አይደለም። **-less** = የሌለው (careless)።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What is a phrasal verb?",
+        "am": "ሐረጋዊ ግስ ምንድን ነው?"
+      },
+      "icon": "git-branch",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "definition",
+          "title": {
+            "en": "Phrasal verb",
+            "am": "ሐረጋዊ ግስ (Phrasal verb)"
+          },
+          "text": {
+            "en": "A **phrasal verb** is a verb + a small word (**particle**) like up, down, in, out, on, off, by. Together they have a NEW meaning: \"let down\" is not \"let\" + \"down\"; it means \"disappoint\".",
+            "am": "**ሐረጋዊ ግስ (phrasal verb)** ግስ + ትንሽ ቃል (**particle**) እንደ up፣ down፣ in፣ out፣ on፣ off፣ by ነው። በአንድ ላይ አዲስ ትርጉም አላቸው፦ \"let down\" \"let\" + \"down\" አይደለም፤ \"ማሳዘን\" ማለት ነው።"
+          }
+        },
+        {
+          "type": "example",
+          "title": {
+            "en": "Separable phrasal verbs",
+            "am": "የሚለያዩ ሐረጋዊ ግሶች"
+          },
+          "text": {
+            "en": "Many phrasal verbs can take the object in the middle: \"let **the cat** out\" / \"let out **the cat**\". With a pronoun, the pronoun MUST go in the middle: \"let **him** off\" (NOT \"let off him\").",
+            "am": "ብዙ ሐረጋዊ ግሶች ተሳቢውን መሃል ላይ ሊወስዱ ይችላሉ፦ \"let **the cat** out\" / \"let out **the cat**\"። ተውላጠ ስም ከሆነ ግን መሃል ላይ መሆን አለበት፦ \"let **him** off\" (\"let off him\" አይደለም)።"
+          }
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Guess from context",
+            "am": "ከዐውድ ገምቱ"
+          },
+          "text": {
+            "en": "Phrasal verbs are guessed like new words: look at the sentence. \"The rain shows no sign of **letting up**\" → the rain is not stopping → let up = stop / become weaker.",
+            "am": "ሐረጋዊ ግሶችም እንደ አዲስ ቃላት ከዐውድ ይገመታሉ። \"The rain shows no sign of **letting up**\" → ዝናቡ አላቆመም → let up = ማቆም / መቀነስ።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Phrasal verbs with LET",
+        "am": "LET ያላቸው ሐረጋዊ ግሶች"
+      },
+      "icon": "list-checks",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Phrasal verb",
+              "am": "ሐረጋዊ ግስ"
+            },
+            {
+              "en": "Meaning",
+              "am": "ትርጉም"
+            },
+            {
+              "en": "Example (from the module)",
+              "am": "ምሳሌ (ከሞጁሉ)"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "let on",
+                "am": "let on"
+              },
+              {
+                "en": "tell a secret, show that you know",
+                "am": "ምስጢር መናገር፣ እንደምታውቁ ማሳየት"
+              },
+              {
+                "en": "She never let on that she had a boyfriend.",
+                "am": "She never let on that she had a boyfriend."
+              }
+            ],
+            [
+              {
+                "en": "let out",
+                "am": "let out"
+              },
+              {
+                "en": "allow to leave; release",
+                "am": "እንዲወጡ መፍቀድ፣ መልቀቅ"
+              },
+              {
+                "en": "The students were let out of the school early.",
+                "am": "The students were let out of the school early."
+              }
+            ],
+            [
+              {
+                "en": "let up",
+                "am": "let up"
+              },
+              {
+                "en": "stop or become less strong",
+                "am": "ማቆም ወይም መቀነስ"
+              },
+              {
+                "en": "The rain shows no sign of letting up.",
+                "am": "The rain shows no sign of letting up."
+              }
+            ],
+            [
+              {
+                "en": "let down",
+                "am": "let down"
+              },
+              {
+                "en": "disappoint; also make a dress longer",
+                "am": "ማሳዘን፤ ልብስን ማስረዘም"
+              },
+              {
+                "en": "I promised to meet him and I will not let him down. / I need to let down this dress; it is too short.",
+                "am": "I promised to meet him and I will not let him down. / I need to let down this dress; it is too short."
+              }
+            ],
+            [
+              {
+                "en": "let in",
+                "am": "let in"
+              },
+              {
+                "en": "allow to enter",
+                "am": "እንዲገባ መፍቀድ"
+              },
+              {
+                "en": "He opened the window to let in the air.",
+                "am": "He opened the window to let in the air."
+              }
+            ],
+            [
+              {
+                "en": "let off",
+                "am": "let off"
+              },
+              {
+                "en": "not punish",
+                "am": "አለመቅጣት፣ መተው"
+              },
+              {
+                "en": "The police officer let him off without arresting him.",
+                "am": "The police officer let him off without arresting him."
+              }
+            ],
+            [
+              {
+                "en": "let by",
+                "am": "let by"
+              },
+              {
+                "en": "allow to pass",
+                "am": "እንዲያልፍ መፍቀድ"
+              },
+              {
+                "en": "Let's move to the side and let them by.",
+                "am": "Let's move to the side and let them by."
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "contextual guessing",
+        "am": "ከዐውድ መገመት"
+      },
+      "definition": {
+        "en": "Finding the meaning of a new word from the words around it.",
+        "am": "የአዲስ ቃልን ትርጉም በዙሪያው ካሉ ቃላት ማግኘት።"
+      }
+    },
+    {
+      "term": {
+        "en": "context",
+        "am": "ዐውድ"
+      },
+      "definition": {
+        "en": "The words, sentences and situation around a word.",
+        "am": "በአንድ ቃል ዙሪያ ያሉ ቃላት፣ ዓረፍተ ነገሮችና ሁኔታ።"
+      }
+    },
+    {
+      "term": {
+        "en": "phrasal verb",
+        "am": "ሐረጋዊ ግስ"
+      },
+      "definition": {
+        "en": "A verb + particle (up, down, in, out...) with a new meaning, e.g. let down = disappoint.",
+        "am": "ግስ + particle (up፣ down፣ in፣ out...) አዲስ ትርጉም ያለው፤ ለምሳሌ let down = ማሳዘን።"
+      }
+    },
+    {
+      "term": {
+        "en": "particle",
+        "am": "ተጓዳኝ ቃል"
+      },
+      "definition": {
+        "en": "The small word (up, down, on, off, in, out, by) in a phrasal verb.",
+        "am": "በሐረጋዊ ግስ ውስጥ ያለ ትንሽ ቃል (up፣ down፣ on፣ off፣ in፣ out፣ by)።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "Context clues",
+        "am": "የዐውድ ፍንጮች"
+      },
+      "points": [
+        {
+          "en": "Definition (is, means), synonym (or, that is, dash), antonym (but, unlike), example (such as), general sense (because, so).",
+          "am": "ትርጉም (is፣ means)፣ ተመሳሳይ (or፣ that is፣ ሰረዝ)፣ ተቃራኒ (but፣ unlike)፣ ምሳሌ (such as)፣ አጠቃላይ ትርጉም (because፣ so)።"
+        },
+        {
+          "en": "Test your guess: put it in place of the word.",
+          "am": "ግምታችሁን በቃሉ ቦታ አስገብታችሁ ፈትኑ።"
+        },
+        {
+          "en": "nebulous = unclear; pseudonym = false name; austere = plain; franchise = right to sell a company's products; hyperactive = too active; celestial = of the sky.",
+          "am": "nebulous = ግልጽ ያልሆነ፤ pseudonym = የብዕር ስም፤ austere = ቀላል፤ franchise = የመሸጥ መብት፤ hyperactive = ከመጠን በላይ ንቁ፤ celestial = የሰማይ።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Phrasal verbs with LET",
+        "am": "LET ያላቸው ሐረጋዊ ግሶች"
+      },
+      "points": [
+        {
+          "en": "let on = reveal a secret; let out = allow to leave; let up = stop / weaken.",
+          "am": "let on = ምስጢር መናገር፤ let out = እንዲወጡ መፍቀድ፤ let up = ማቆም / መቀነስ።"
+        },
+        {
+          "en": "let down = disappoint (or make clothes longer); let in = allow to enter.",
+          "am": "let down = ማሳዘን (ወይም ልብስ ማስረዘም)፤ let in = እንዲገባ መፍቀድ።"
+        },
+        {
+          "en": "let off = not punish; let by = allow to pass.",
+          "am": "let off = አለመቅጣት፤ let by = እንዲያልፍ መፍቀድ።"
+        },
+        {
+          "en": "Pronoun goes in the middle: let him off, let me down.",
+          "am": "ተውላጠ ስም መሃል ላይ፦ let him off፣ let me down።"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Vocabulary: Guessing Meaning from Context and Phrasal Verbs with \"Let\"",
+      "am": "ፈተና፦ ቃላት፦ ትርጉምን ከዐውድ መገመትና \"Let\" ያላቸው ሐረጋዊ ግሶች"
+    },
+    "description": {
+      "en": "National-exam style: choose the best answer (A–D).",
+      "am": "የብሔራዊ ፈተና ዓይነት፦ ትክክለኛውን መልስ (A–D) ምረጡ።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "\"Because the teacher's explanation was **nebulous**, many students asked him to make himself clear.\" Nebulous means ...",
+          "am": "\"Because the teacher's explanation was **nebulous**, many students asked him to make himself clear.\" Nebulous means ..."
+        },
+        "options": [
+          {
+            "en": "very clear",
+            "am": "very clear"
+          },
+          {
+            "en": "very long",
+            "am": "very long"
+          },
+          {
+            "en": "unclear",
+            "am": "unclear"
+          },
+          {
+            "en": "funny",
+            "am": "funny"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Students asked him to be clear, so his explanation was not clear: nebulous = unclear, vague.",
+          "am": "ተማሪዎች ግልጽ እንዲያደርግ ጠየቁ፤ ስለዚህ nebulous = ግልጽ ያልሆነ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The Sudanese people prefer **austere** styles – their clothing and homes are plain.\" Austere means ...",
+          "am": "\"The Sudanese people prefer **austere** styles – their clothing and homes are plain.\" Austere means ..."
+        },
+        "options": [
+          {
+            "en": "colourful",
+            "am": "colourful"
+          },
+          {
+            "en": "simple and plain",
+            "am": "simple and plain"
+          },
+          {
+            "en": "expensive",
+            "am": "expensive"
+          },
+          {
+            "en": "modern",
+            "am": "modern"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "The dash introduces a restatement: \"plain\". Austere = simple, without decoration.",
+          "am": "ሰረዙ ተመሳሳይ ትርጉም ያስተዋውቃል፦ \"plain\"። Austere = ቀላል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Girma was not the first writer to use the **pseudonym** 'Forefinger.' Newspaper writers usually use false names.\" A pseudonym is ...",
+          "am": "\"Girma was not the first writer to use the **pseudonym** 'Forefinger.' Newspaper writers usually use false names.\" A pseudonym is ..."
+        },
+        "options": [
+          {
+            "en": "a real family name",
+            "am": "a real family name"
+          },
+          {
+            "en": "a false name used by a writer",
+            "am": "a false name used by a writer"
+          },
+          {
+            "en": "a newspaper",
+            "am": "a newspaper"
+          },
+          {
+            "en": "a short story",
+            "am": "a short story"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "The next sentence gives the clue: \"false names\". Pseudo- = false.",
+          "am": "ቀጣዩ ዓረፍተ ነገር ፍንጭ ይሰጣል፦ \"false names\"። Pseudo- = ሐሰተኛ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"A **franchise** is a business arrangement in which a person obtains rights from a larger company to sell a product or service.\" Which type of context clue is used?",
+          "am": "ምን ዓይነት የዐውድ ፍንጭ ተጠቅሟል?"
+        },
+        "options": [
+          {
+            "en": "Definition",
+            "am": "Definition"
+          },
+          {
+            "en": "Example",
+            "am": "Example"
+          },
+          {
+            "en": "Contrast",
+            "am": "Contrast"
+          },
+          {
+            "en": "Cause and effect",
+            "am": "Cause and effect"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "\"A franchise IS ...\" explains the word directly: a definition clue.",
+          "am": "\"A franchise IS ...\" ቃሉን በቀጥታ ያብራራል፦ የትርጉም ፍንጭ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Unlike his calm sister, Dawit is **hyperactive**; he cannot sit still for a minute.\" Hyperactive means ...",
+          "am": "\"Unlike his calm sister, Dawit is **hyperactive**; he cannot sit still for a minute.\" Hyperactive means ..."
+        },
+        "options": [
+          {
+            "en": "very calm",
+            "am": "very calm"
+          },
+          {
+            "en": "always moving, too active",
+            "am": "always moving, too active"
+          },
+          {
+            "en": "very sad",
+            "am": "very sad"
+          },
+          {
+            "en": "sleepy",
+            "am": "sleepy"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "\"Unlike his calm sister\" (contrast) + \"cannot sit still\" → too active.",
+          "am": "\"Unlike his calm sister\" (ተቃራኒ) + \"cannot sit still\" → ከመጠን በላይ ንቁ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"**Celestial** bodies such as the sun, the moon and the stars have interested people for centuries.\" Celestial means ...",
+          "am": "\"**Celestial** bodies such as the sun, the moon and the stars have interested people for centuries.\" Celestial means ..."
+        },
+        "options": [
+          {
+            "en": "of the earth's rocks",
+            "am": "of the earth's rocks"
+          },
+          {
+            "en": "of the sea",
+            "am": "of the sea"
+          },
+          {
+            "en": "of the human body",
+            "am": "of the human body"
+          },
+          {
+            "en": "of the sky",
+            "am": "of the sky"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "The examples (sun, moon, stars) are all in the sky: celestial = of the sky / heavens.",
+          "am": "ምሳሌዎቹ (ፀሐይ፣ ጨረቃ፣ ከዋክብት) በሰማይ ናቸው፦ celestial = የሰማይ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which signal word usually introduces a CONTRAST clue?",
+          "am": "ተቃራኒ ፍንጭን የሚያስተዋውቀው ቃል የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "such as",
+            "am": "such as"
+          },
+          {
+            "en": "that is",
+            "am": "that is"
+          },
+          {
+            "en": "however",
+            "am": "however"
+          },
+          {
+            "en": "means",
+            "am": "means"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "However, but, unlike, whereas show contrast. Such as = example; that is = restatement; means = definition.",
+          "am": "However፣ but፣ unlike ተቃራኒ ያሳያሉ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The rain shows no sign of **letting up**.\" Let up means ...",
+          "am": "\"The rain shows no sign of **letting up**.\" Let up means ..."
+        },
+        "options": [
+          {
+            "en": "start",
+            "am": "start"
+          },
+          {
+            "en": "go up",
+            "am": "go up"
+          },
+          {
+            "en": "fall heavily",
+            "am": "fall heavily"
+          },
+          {
+            "en": "stop or become weaker",
+            "am": "stop or become weaker"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Let up = stop or become less strong. The rain is not stopping.",
+          "am": "Let up = ማቆም ወይም መቀነስ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"I promised to meet him there, and I will not **let him down**.\" Let down means ...",
+          "am": "\"I promised to meet him there, and I will not **let him down**.\" Let down means ..."
+        },
+        "options": [
+          {
+            "en": "call",
+            "am": "call"
+          },
+          {
+            "en": "help",
+            "am": "help"
+          },
+          {
+            "en": "visit",
+            "am": "visit"
+          },
+          {
+            "en": "disappoint",
+            "am": "disappoint"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Not keeping a promise disappoints someone: let down = disappoint.",
+          "am": "ቃልን አለመጠበቅ ሰውን ያሳዝናል፦ let down = ማሳዘን።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"She never **let on** that she had a boyfriend.\" Let on means ...",
+          "am": "\"She never **let on** that she had a boyfriend.\" Let on means ..."
+        },
+        "options": [
+          {
+            "en": "told others / revealed",
+            "am": "told others / revealed"
+          },
+          {
+            "en": "forgot",
+            "am": "forgot"
+          },
+          {
+            "en": "refused",
+            "am": "refused"
+          },
+          {
+            "en": "complained",
+            "am": "complained"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Let on = reveal a secret or show that you know something.",
+          "am": "Let on = ምስጢር መናገር።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Despite our expectation, the police officer **let him off** without arresting him.\" Let off means ...",
+          "am": "\"Despite our expectation, the police officer **let him off** without arresting him.\" Let off means ..."
+        },
+        "options": [
+          {
+            "en": "punished him",
+            "am": "punished him"
+          },
+          {
+            "en": "followed him",
+            "am": "followed him"
+          },
+          {
+            "en": "did not punish him",
+            "am": "did not punish him"
+          },
+          {
+            "en": "let him into a car",
+            "am": "let him into a car"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "\"without arresting him\" → he was not punished.",
+          "am": "\"without arresting him\" → አልተቀጣም።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"He opened the window to _____ the fresh air.\"",
+          "am": "\"He opened the window to _____ the fresh air.\""
+        },
+        "options": [
+          {
+            "en": "let on",
+            "am": "let on"
+          },
+          {
+            "en": "let down",
+            "am": "let down"
+          },
+          {
+            "en": "let off",
+            "am": "let off"
+          },
+          {
+            "en": "let in",
+            "am": "let in"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Let in = allow to enter: the air comes in.",
+          "am": "Let in = እንዲገባ መፍቀድ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"They look like they are in a hurry. Let's move to the side and _____.\"",
+          "am": "\"They look like they are in a hurry. Let's move to the side and _____.\""
+        },
+        "options": [
+          {
+            "en": "let them on",
+            "am": "let them on"
+          },
+          {
+            "en": "let them down",
+            "am": "let them down"
+          },
+          {
+            "en": "let them by",
+            "am": "let them by"
+          },
+          {
+            "en": "let them up",
+            "am": "let them up"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Let by = allow someone to pass.",
+          "am": "Let by = እንዲያልፉ መፍቀድ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The students were _____ of the school early because of the heavy rain.\"",
+          "am": "\"The students were _____ of the school early because of the heavy rain.\""
+        },
+        "options": [
+          {
+            "en": "let on",
+            "am": "let on"
+          },
+          {
+            "en": "let up",
+            "am": "let up"
+          },
+          {
+            "en": "let out",
+            "am": "let out"
+          },
+          {
+            "en": "let by",
+            "am": "let by"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Let out = allowed to leave.",
+          "am": "Let out = እንዲወጡ ተፈቀደላቸው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Choose the correct sentence.",
+          "am": "ትክክለኛውን ዓረፍተ ነገር ምረጡ።"
+        },
+        "options": [
+          {
+            "en": "The judge let off him.",
+            "am": "The judge let off him."
+          },
+          {
+            "en": "The judge let him of.",
+            "am": "The judge let him of."
+          },
+          {
+            "en": "The judge let him off.",
+            "am": "The judge let him off."
+          },
+          {
+            "en": "The judge off let him.",
+            "am": "The judge off let him."
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "With a pronoun, the pronoun goes between the verb and the particle: let him off.",
+          "am": "ተውላጠ ስም በግሱና በparticle መሃል ይገባል፦ let him off።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"I need to let down this dress; it is too short.\" Here \"let down\" means ...",
+          "am": "\"I need to let down this dress; it is too short.\" Here \"let down\" means ..."
+        },
+        "options": [
+          {
+            "en": "disappoint",
+            "am": "disappoint"
+          },
+          {
+            "en": "throw away",
+            "am": "throw away"
+          },
+          {
+            "en": "make longer",
+            "am": "make longer"
+          },
+          {
+            "en": "wash",
+            "am": "wash"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "For clothes, let down = make longer (because it is too short).",
+          "am": "ለልብስ let down = ማስረዘም።"
+        },
+        "needs_calculation": false
+      }
+    ]
+  }
+}

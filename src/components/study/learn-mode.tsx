@@ -231,6 +231,7 @@ export function LearnMode({
             onTouchStart={touch ? onTouchStart : undefined}
             onTouchEnd={touch ? onTouchEnd : undefined}
             className="select-text"
+            data-speak-part={index}
           >
             <h2 className="flex items-center gap-3">
               <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent">
@@ -240,7 +241,7 @@ export function LearnMode({
                 <BiText value={{ en: part.title_en, am: part.title_am }} lang={lang} single />
               </span>
             </h2>
-            <div className="mt-6">
+            <div className="mt-6" data-speak-blocks>
               {part.blocks.map((b, j) => (
                 <NoteBlock key={j} block={b} lang={lang} />
               ))}

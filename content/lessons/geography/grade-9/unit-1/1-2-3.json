@@ -1,0 +1,729 @@
+{
+  "subject": "geography",
+  "grade": 9,
+  "unit": {
+    "number": 1,
+    "slug": "unit-1",
+    "label": {
+      "en": "Unit One",
+      "am": "ምዕራፍ አንድ"
+    },
+    "title": {
+      "en": "The Concept of Geography and Map-Reading",
+      "am": "የጂኦግራፊ ጽንሰ ሐሳብ እና ካርታ ንባብ"
+    },
+    "description": {
+      "en": "What geography is, how it became a science, its branches and scope, and how to read maps.",
+      "am": "ጂኦግራፊ ምን እንደሆነ፣ እንዴት ሳይንስ እንደሆነ፣ ቅርንጫፎቹና ወሰኑ፣ እንዲሁም ካርታ እንዴት እንደሚነበብ።"
+    }
+  },
+  "lesson": {
+    "code": "1.2.3",
+    "slug": "1-2-3",
+    "sort_order": 10,
+    "minutes": 8,
+    "section": {
+      "code": "1.2",
+      "title": {
+        "en": "Introduction to the Concept of Map-Reading",
+        "am": "የካርታ ንባብ ጽንሰ ሐሳብ መግቢያ"
+      }
+    },
+    "title": {
+      "en": "Classification of Maps",
+      "am": "የካርታዎች ምደባ"
+    },
+    "summary": {
+      "en": "Maps are classified by purpose (general-purpose vs specific-purpose/thematic) and by scale (large, medium and small scale). Includes the big exam trap: a bigger denominator means a smaller scale.",
+      "am": "ካርታዎች በዓላማ (አጠቃላይ ዓላማ እና ልዩ ዓላማ/ጭብጣዊ) እና በመለኪያ (ትልቅ፣ መካከለኛና ትንሽ መለኪያ) ይመደባሉ። ትልቁን የፈተና ወጥመድ ይዟል፦ ትልቅ ተከፋይ (denominator) ማለት ትንሽ መለኪያ ነው።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Two ways to classify",
+        "am": "ሁለት የመመደቢያ መንገዶች"
+      },
+      "icon": "layers",
+      "blocks": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "target",
+              "title": {
+                "en": "By purpose (function)",
+                "am": "በዓላማ (ተግባር)"
+              },
+              "text": {
+                "en": "How much information and detail a map gives.",
+                "am": "ካርታው ምን ያህል መረጃና ዝርዝር እንደሚሰጥ።"
+              }
+            },
+            {
+              "icon": "ruler",
+              "title": {
+                "en": "By scale",
+                "am": "በመለኪያ (Scale)"
+              },
+              "text": {
+                "en": "How much the mapped area has been reduced.",
+                "am": "የተሳለው ቦታ ምን ያህል እንደተቀነሰ።"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "General-purpose maps",
+        "am": "አጠቃላይ ዓላማ ያላቸው ካርታዎች"
+      },
+      "icon": "map",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "definition",
+          "title": {
+            "en": "General-purpose map",
+            "am": "አጠቃላይ ዓላማ ያለው ካርታ (General-purpose map)"
+          },
+          "text": {
+            "en": "A **general-purpose map** shows many kinds of information (natural AND human-made) at a lower level of detail.",
+            "am": "**አጠቃላይ ዓላማ ያለው ካርታ** ብዙ ዓይነት መረጃዎችን (ተፈጥሯዊና ሰው ሠራሽ) በዝቅተኛ ዝርዝር ያሳያል።"
+          }
+        },
+        {
+          "type": "example",
+          "title": {
+            "en": "Best example",
+            "am": "ምርጥ ምሳሌ"
+          },
+          "text": {
+            "en": "A **topographic map**: it shows relief, rivers, roads, towns and more.",
+            "am": "**የመልክዓ ምድር (Topographic) ካርታ**፦ ገጽታን፣ ወንዞችን፣ መንገዶችን፣ ከተሞችንና ሌሎችንም ያሳያል።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Specific-purpose (thematic) maps",
+        "am": "ልዩ ዓላማ ያላቸው (ጭብጣዊ) ካርታዎች"
+      },
+      "icon": "leaf",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "definition",
+          "title": {
+            "en": "Specific-purpose map",
+            "am": "ልዩ ዓላማ ያለው ካርታ (Specific-purpose map)"
+          },
+          "text": {
+            "en": "A **specific-purpose map** shows ONE topic in detail. It is also called a **thematic, topical or statistical map**.",
+            "am": "**ልዩ ዓላማ ያለው ካርታ** አንድን ርዕስ በዝርዝር ያሳያል። **ጭብጣዊ (Thematic)፣ ርዕሳዊ (Topical) ወይም ስታቲስቲካዊ ካርታ** ተብሎም ይጠራል።"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Examples: **soil maps, vegetation maps, climate maps, population maps**, urban development maps.",
+            "am": "ምሳሌዎች፦ **የአፈር፣ የዕፅዋት፣ የአየር ንብረት፣ የሕዝብ ካርታዎች**፣ የከተማ ልማት ካርታዎች።"
+          }
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Quick test",
+            "am": "ፈጣን ፈተና"
+          },
+          "text": {
+            "en": "**Many topics → general. One topic → thematic.**",
+            "am": "**ብዙ ርዕሶች → አጠቃላይ። አንድ ርዕስ → ጭብጣዊ።**"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "What is scale?",
+        "am": "መለኪያ ምንድን ነው?"
+      },
+      "icon": "ruler",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "definition",
+          "title": {
+            "en": "Scale",
+            "am": "መለኪያ (Scale)"
+          },
+          "text": {
+            "en": "**Scale** is a ratio that shows how much the mapped area has been reduced.",
+            "am": "**መለኪያ (Scale)** የተሳለው ቦታ ምን ያህል እንደተቀነሰ የሚያሳይ ጥምርታ ነው።"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "1 : 50,000 means 1 cm on the map = 50,000 cm (500 m) on the ground.",
+            "am": "1 : 50,000 ማለት በካርታው 1 ሴ.ሜ = በመሬት ላይ 50,000 ሴ.ሜ (500 ሜ) ነው።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Large, medium and small scale",
+        "am": "ትልቅ፣ መካከለኛና ትንሽ መለኪያ"
+      },
+      "icon": "scale",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Class",
+              "am": "ምድብ"
+            },
+            {
+              "en": "Scale",
+              "am": "መለኪያ"
+            },
+            {
+              "en": "Area & detail",
+              "am": "ስፋትና ዝርዝር"
+            },
+            {
+              "en": "Example",
+              "am": "ምሳሌ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Large-scale",
+                "am": "ትልቅ መለኪያ"
+              },
+              {
+                "en": "1:50,000 or larger (1:5,000, 1:10,000)",
+                "am": "1:50,000 ወይም ከዚያ የሚበልጥ (1:5,000፣ 1:10,000)"
+              },
+              {
+                "en": "Small area, most detail",
+                "am": "ትንሽ ቦታ፣ ብዙ ዝርዝር"
+              },
+              {
+                "en": "Map of Addis Ababa",
+                "am": "የአዲስ አበባ ካርታ"
+              }
+            ],
+            [
+              {
+                "en": "Medium-scale",
+                "am": "መካከለኛ መለኪያ"
+              },
+              {
+                "en": "1:50,000 – 1:250,000",
+                "am": "1:50,000 – 1:250,000"
+              },
+              {
+                "en": "Wider area, medium detail",
+                "am": "ሰፋ ያለ ቦታ፣ መካከለኛ ዝርዝር"
+              },
+              {
+                "en": "Zone or region map",
+                "am": "የዞን ወይም የክልል ካርታ"
+              }
+            ],
+            [
+              {
+                "en": "Small-scale",
+                "am": "ትንሽ መለኪያ"
+              },
+              {
+                "en": "1:250,000 or smaller (1:1,000,000)",
+                "am": "1:250,000 ወይም ከዚያ የሚያንስ (1:1,000,000)"
+              },
+              {
+                "en": "Widest area, least detail",
+                "am": "በጣም ሰፊ ቦታ፣ ትንሽ ዝርዝር"
+              },
+              {
+                "en": "Map of Ethiopia, Africa, world",
+                "am": "የኢትዮጵያ፣ የአፍሪካ፣ የዓለም ካርታ"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Large-scale maps show many **anthropogenic** (human-made) details: buildings, bends of roads, railways, highways. They are made for big cities.",
+            "am": "ትልቅ መለኪያ ያላቸው ካርታዎች ብዙ **ሰው ሠራሽ (Anthropogenic)** ዝርዝሮችን ያሳያሉ፦ ሕንጻዎች፣ የመንገድ ኩርባዎች፣ የባቡር ሐዲዶች፣ አውራ ጎዳናዎች። ለትላልቅ ከተሞች ይዘጋጃሉ።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The big exam trap",
+        "am": "ትልቁ የፈተና ወጥመድ"
+      },
+      "icon": "target",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "Bigger denominator = SMALLER scale",
+            "am": "ትልቅ ተከፋይ = ትንሽ መለኪያ"
+          },
+          "text": {
+            "en": "1:1,000,000 is a **smaller** scale than 1:50,000, even though 1,000,000 is a bigger number.",
+            "am": "1,000,000 ትልቅ ቁጥር ቢሆንም 1:1,000,000 ከ1:50,000 **ያነሰ** መለኪያ ነው።"
+          }
+        },
+        {
+          "type": "worked",
+          "title": {
+            "en": "Compare as fractions",
+            "am": "እንደ ክፍልፋይ አነጻጽሩ"
+          },
+          "problem": {
+            "en": "Which scale is larger: 1:50,000 or 1:250,000?",
+            "am": "የትኛው መለኪያ ይበልጣል፦ 1:50,000 ወይስ 1:250,000?"
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "Write each scale as a fraction: 1/50,000 and 1/250,000.",
+                "am": "እያንዳንዱን መለኪያ እንደ ክፍልፋይ ጻፉ፦ 1/50,000 እና 1/250,000።"
+              },
+              "why": {
+                "en": "A scale is a ratio, so it is a fraction.",
+                "am": "መለኪያ ጥምርታ ስለሆነ ክፍልፋይ ነው።"
+              }
+            },
+            {
+              "text": {
+                "en": "1/50,000 > 1/250,000",
+                "am": "1/50,000 > 1/250,000"
+              },
+              "why": {
+                "en": "The same top (1) divided into fewer parts is bigger.",
+                "am": "ተመሳሳይ ላይኛ ቁጥር (1) ለጥቂት ክፍሎች ሲካፈል ይበልጣል።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "1:50,000 is the larger scale (more detail, smaller area).",
+            "am": "1:50,000 ትልቁ መለኪያ ነው (ብዙ ዝርዝር፣ ትንሽ ቦታ)።"
+          }
+        },
+        {
+          "type": "keypoint",
+          "variant": "note",
+          "title": {
+            "en": "Class notes wording",
+            "am": "የክፍል ማስታወሻ አገላለጽ"
+          },
+          "text": {
+            "en": "Notes say \"small scale = less than 1:250,000\". This means the **fraction** is smaller (denominator 250,000 or more).",
+            "am": "ማስታወሻው «ትንሽ መለኪያ = ከ1:250,000 ያነሰ» ይላል። ይህ ማለት **ክፍልፋዩ** ያንሳል (ተከፋዩ 250,000 ወይም ከዚያ በላይ) ማለት ነው።"
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "General-purpose map",
+        "am": "አጠቃላይ ዓላማ ያለው ካርታ"
+      },
+      "definition": {
+        "en": "A map showing many kinds of information at lower detail, e.g. a topographic map.",
+        "am": "ብዙ ዓይነት መረጃዎችን በዝቅተኛ ዝርዝር የሚያሳይ ካርታ፤ ለምሳሌ የመልክዓ ምድር ካርታ።"
+      }
+    },
+    {
+      "term": {
+        "en": "Specific-purpose map",
+        "am": "ልዩ ዓላማ ያለው ካርታ"
+      },
+      "definition": {
+        "en": "A map showing one topic in detail; also called thematic, topical or statistical.",
+        "am": "አንድን ርዕስ በዝርዝር የሚያሳይ ካርታ፤ ጭብጣዊ፣ ርዕሳዊ ወይም ስታቲስቲካዊ ተብሎም ይጠራል።"
+      }
+    },
+    {
+      "term": {
+        "en": "topographic map",
+        "am": "የመልክዓ ምድር ካርታ"
+      },
+      "definition": {
+        "en": "A general-purpose map showing relief and both natural and human-made features.",
+        "am": "ገጽታንና ተፈጥሯዊና ሰው ሠራሽ ገጽታዎችን የሚያሳይ አጠቃላይ ዓላማ ያለው ካርታ።"
+      }
+    },
+    {
+      "term": {
+        "en": "Scale",
+        "am": "መለኪያ"
+      },
+      "definition": {
+        "en": "A ratio showing how much the mapped area has been reduced.",
+        "am": "የተሳለው ቦታ ምን ያህል እንደተቀነሰ የሚያሳይ ጥምርታ።"
+      }
+    },
+    {
+      "term": {
+        "en": "Anthropogenic",
+        "am": "ሰው ሠራሽ"
+      },
+      "definition": {
+        "en": "Made by people (roads, buildings, railways).",
+        "am": "በሰው የተሠራ (መንገዶች፣ ሕንጻዎች፣ የባቡር ሐዲዶች)።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "By purpose",
+        "am": "በዓላማ"
+      },
+      "points": [
+        {
+          "en": "General-purpose (topographic): many topics, less detail.",
+          "am": "አጠቃላይ (የመልክዓ ምድር)፦ ብዙ ርዕሶች፣ ትንሽ ዝርዝር።"
+        },
+        {
+          "en": "Specific-purpose = thematic/topical/statistical: one topic (soil, vegetation, climate).",
+          "am": "ልዩ ዓላማ = ጭብጣዊ/ርዕሳዊ/ስታቲስቲካዊ፦ አንድ ርዕስ (አፈር፣ ዕፅዋት፣ የአየር ንብረት)።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "By scale",
+        "am": "በመለኪያ"
+      },
+      "points": [
+        {
+          "en": "Large ≥ 1:50,000; medium 1:50,000–1:250,000; small ≤ 1:250,000.",
+          "am": "ትልቅ ≥ 1:50,000፤ መካከለኛ 1:50,000–1:250,000፤ ትንሽ ≤ 1:250,000።"
+        },
+        {
+          "en": "**Bigger denominator = smaller scale.**",
+          "am": "**ትልቅ ተከፋይ = ትንሽ መለኪያ።**"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Classification of Maps",
+      "am": "ፈተና፦ የካርታዎች ምደባ"
+    },
+    "description": {
+      "en": "10 questions, most in national-exam style.",
+      "am": "10 ጥያቄዎች፣ አብዛኞቹ በብሔራዊ ፈተና ዓይነት።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "A soil map is an example of a:",
+          "am": "የአፈር ካርታ የምን ምሳሌ ነው?"
+        },
+        "options": [
+          {
+            "en": "General-purpose map",
+            "am": "አጠቃላይ ዓላማ ያለው ካርታ"
+          },
+          {
+            "en": "Specific-purpose (thematic) map",
+            "am": "ልዩ ዓላማ ያለው (ጭብጣዊ) ካርታ"
+          },
+          {
+            "en": "Topographic map",
+            "am": "የመልክዓ ምድር ካርታ"
+          },
+          {
+            "en": "Large-scale map only",
+            "am": "ትልቅ መለኪያ ካርታ ብቻ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "It shows one topic (soil) in detail.",
+          "am": "አንድን ርዕስ (አፈር) በዝርዝር ያሳያል።"
+        }
+      },
+      {
+        "question": {
+          "en": "Which is the best example of a general-purpose map?",
+          "am": "የአጠቃላይ ዓላማ ካርታ ምርጥ ምሳሌ የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "Vegetation map",
+            "am": "የዕፅዋት ካርታ"
+          },
+          {
+            "en": "Climate map",
+            "am": "የአየር ንብረት ካርታ"
+          },
+          {
+            "en": "Topographic map",
+            "am": "የመልክዓ ምድር ካርታ"
+          },
+          {
+            "en": "Population map",
+            "am": "የሕዝብ ካርታ"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "A topographic map shows many natural and human-made features. The others show one topic.",
+          "am": "የመልክዓ ምድር ካርታ ብዙ ተፈጥሯዊና ሰው ሠራሽ ገጽታዎችን ያሳያል። ሌሎቹ አንድ ርዕስ ያሳያሉ።"
+        }
+      },
+      {
+        "question": {
+          "en": "Which of these is the LARGEST scale?",
+          "am": "ከሚከተሉት ትልቁ መለኪያ የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "1:1,000,000",
+            "am": "1:1,000,000"
+          },
+          {
+            "en": "1:250,000",
+            "am": "1:250,000"
+          },
+          {
+            "en": "1:50,000",
+            "am": "1:50,000"
+          },
+          {
+            "en": "1:5,000",
+            "am": "1:5,000"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "The smallest denominator gives the largest fraction: 1/5,000 is the biggest.",
+          "am": "ትንሹ ተከፋይ ትልቁን ክፍልፋይ ይሰጣል፦ 1/5,000 ትልቁ ነው።"
+        }
+      },
+      {
+        "question": {
+          "en": "A map of scale 1:1,000,000 is a:",
+          "am": "መለኪያው 1:1,000,000 የሆነ ካርታ፦"
+        },
+        "options": [
+          {
+            "en": "Large-scale map",
+            "am": "ትልቅ መለኪያ ካርታ"
+          },
+          {
+            "en": "Medium-scale map",
+            "am": "መካከለኛ መለኪያ ካርታ"
+          },
+          {
+            "en": "Small-scale map",
+            "am": "ትንሽ መለኪያ ካርታ"
+          },
+          {
+            "en": "Thematic map",
+            "am": "ጭብጣዊ ካርታ"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "1:1,000,000 is smaller than 1:250,000, so it is small-scale (wide area, little detail).",
+          "am": "1:1,000,000 ከ1:250,000 ያንሳል፤ ስለዚህ ትንሽ መለኪያ ነው (ሰፊ ቦታ፣ ጥቂት ዝርዝር)።"
+        }
+      },
+      {
+        "question": {
+          "en": "Which map shows buildings and bends of roads in a city in the most detail?",
+          "am": "በአንድ ከተማ ሕንጻዎችንና የመንገድ ኩርባዎችን በብዛት በዝርዝር የሚያሳየው ካርታ፦"
+        },
+        "options": [
+          {
+            "en": "Large-scale map",
+            "am": "ትልቅ መለኪያ ካርታ"
+          },
+          {
+            "en": "Medium-scale map",
+            "am": "መካከለኛ መለኪያ ካርታ"
+          },
+          {
+            "en": "Small-scale map",
+            "am": "ትንሽ መለኪያ ካርታ"
+          },
+          {
+            "en": "World map",
+            "am": "የዓለም ካርታ"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Large-scale maps cover small areas with great detail.",
+          "am": "ትልቅ መለኪያ ካርታዎች ትንሽ ቦታን በብዙ ዝርዝር ይሸፍናሉ።"
+        }
+      },
+      {
+        "question": {
+          "en": "A scale of 1:100,000 is classified as:",
+          "am": "1:100,000 መለኪያ የሚመደበው እንደ፦"
+        },
+        "options": [
+          {
+            "en": "Large-scale",
+            "am": "ትልቅ መለኪያ"
+          },
+          {
+            "en": "Medium-scale",
+            "am": "መካከለኛ መለኪያ"
+          },
+          {
+            "en": "Small-scale",
+            "am": "ትንሽ መለኪያ"
+          },
+          {
+            "en": "Not a scale",
+            "am": "መለኪያ አይደለም"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "It lies between 1:50,000 and 1:250,000.",
+          "am": "በ1:50,000 እና በ1:250,000 መካከል ነው።"
+        }
+      },
+      {
+        "question": {
+          "en": "Scale is best defined as:",
+          "am": "መለኪያ በተሻለ የሚተረጎመው፦"
+        },
+        "options": [
+          {
+            "en": "The title of a map",
+            "am": "የካርታው ርዕስ"
+          },
+          {
+            "en": "A ratio showing how much the mapped area has been reduced",
+            "am": "የተሳለው ቦታ ምን ያህል እንደተቀነሰ የሚያሳይ ጥምርታ"
+          },
+          {
+            "en": "The colour of a map",
+            "am": "የካርታው ቀለም"
+          },
+          {
+            "en": "The direction of north",
+            "am": "የሰሜን አቅጣጫ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Scale tells the degree of reduction.",
+          "am": "መለኪያ የመቀነሱን መጠን ይነግራል።"
+        }
+      },
+      {
+        "question": {
+          "en": "Another name for a specific-purpose map is:",
+          "am": "የልዩ ዓላማ ካርታ ሌላ ስም፦"
+        },
+        "options": [
+          {
+            "en": "Topographic map",
+            "am": "የመልክዓ ምድር ካርታ"
+          },
+          {
+            "en": "Thematic map",
+            "am": "ጭብጣዊ ካርታ"
+          },
+          {
+            "en": "General map",
+            "am": "አጠቃላይ ካርታ"
+          },
+          {
+            "en": "Sketch map",
+            "am": "ንድፍ ካርታ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Specific-purpose = thematic = topical = statistical.",
+          "am": "ልዩ ዓላማ = ጭብጣዊ = ርዕሳዊ = ስታቲስቲካዊ።"
+        }
+      },
+      {
+        "question": {
+          "en": "As the scale gets smaller, the area covered:",
+          "am": "መለኪያው እያነሰ ሲሄድ የሚሸፈነው ቦታ፦"
+        },
+        "options": [
+          {
+            "en": "Gets smaller and more detailed",
+            "am": "ያንሳል፣ ይበልጥ ዝርዝር ይሆናል"
+          },
+          {
+            "en": "Gets wider with less detail",
+            "am": "ይሰፋል፣ ዝርዝሩ ያንሳል"
+          },
+          {
+            "en": "Stays the same",
+            "am": "እንደዚያው ይቀራል"
+          },
+          {
+            "en": "Disappears",
+            "am": "ይጠፋል"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Small-scale maps cover the widest areas with the least detail.",
+          "am": "ትንሽ መለኪያ ካርታዎች በጣም ሰፊ ቦታን በትንሽ ዝርዝር ይሸፍናሉ።"
+        }
+      },
+      {
+        "question": {
+          "en": "A map of Africa on one page is most likely:",
+          "am": "የአፍሪካ ካርታ በአንድ ገጽ ላይ ከሆነ በብዛት፦"
+        },
+        "options": [
+          {
+            "en": "Large-scale",
+            "am": "ትልቅ መለኪያ"
+          },
+          {
+            "en": "Medium-scale",
+            "am": "መካከለኛ መለኪያ"
+          },
+          {
+            "en": "Small-scale",
+            "am": "ትንሽ መለኪያ"
+          },
+          {
+            "en": "A plan of a building",
+            "am": "የሕንጻ ፕላን"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "A whole continent needs a big reduction, so the scale is small.",
+          "am": "አንድ አህጉር ሙሉ ብዙ መቀነስ ስለሚፈልግ መለኪያው ትንሽ ነው።"
+        }
+      }
+    ]
+  }
+}

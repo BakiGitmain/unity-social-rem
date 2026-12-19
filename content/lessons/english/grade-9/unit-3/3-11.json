@@ -1,0 +1,1026 @@
+{
+  "subject": "english",
+  "grade": 9,
+  "unit": {
+    "number": 3,
+    "slug": "unit-3",
+    "label": {
+      "en": "Unit Three",
+      "am": "ምዕራፍ ሦስት"
+    },
+    "title": {
+      "en": "Traffic Accidents",
+      "am": "የትራፊክ አደጋዎች"
+    },
+    "description": {
+      "en": "Causes, consequences and solutions of road traffic accidents, with listening, reading, grammar, speaking and writing skills.",
+      "am": "የመንገድ ትራፊክ አደጋዎች መንስኤዎች፣ ውጤቶችና መፍትሔዎች፤ ከማዳመጥ፣ ንባብ፣ ሰዋስው፣ ንግግርና ጽሑፍ ክህሎቶች ጋር።"
+    }
+  },
+  "lesson": {
+    "code": "3.11",
+    "slug": "3-11",
+    "sort_order": 11,
+    "minutes": 11,
+    "section": {
+      "code": "3.11",
+      "title": {
+        "en": "Writing: Word Order, Paragraphs and Informal Letters",
+        "am": "ጽሑፍ፦ የቃላት ቅደም ተከተል፣ አንቀጽና መደበኛ ያልሆነ ደብዳቤ"
+      }
+    },
+    "title": {
+      "en": "Writing: Word Order, Paragraphs and Informal Letters",
+      "am": "ጽሑፍ፦ የቃላት ቅደም ተከተል፣ አንቀጽና መደበኛ ያልሆነ ደብዳቤ"
+    },
+    "summary": {
+      "en": "Rearrange jumbled words into correct sentences, build a paragraph (topic, supporting and concluding sentences) with linking words, and write an informal letter in the right format.",
+      "am": "የተዘበራረቁ ቃላትን ወደ ትክክለኛ ዓረፍተ ነገር ማስተካከል፣ አንቀጽ መገንባት (ርዕሰ፣ ደጋፊና መደምደሚያ ዓረፍተ ነገሮች) ከማያያዣ ቃላት ጋር፣ እና መደበኛ ያልሆነ ደብዳቤ በትክክለኛ ቅርጽ መጻፍ።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Rearranging words into sentences",
+        "am": "ቃላትን ወደ ዓረፍተ ነገር ማስተካከል"
+      },
+      "icon": "layers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "English sentences follow a fixed **word order**: Subject + Verb + Object + (Place) + (Time). Find the verb first, then ask \"who/what does it?\" to find the subject.",
+            "am": "የእንግሊዝኛ ዓረፍተ ነገር ቋሚ **የቃላት ቅደም ተከተል (word order)** አለው፦ ባለቤት + ግስ + ተሳቢ + (ቦታ) + (ጊዜ)። መጀመሪያ ግሱን ፈልጉ፤ ከዚያ \"ማን/ምን ያደርገዋል?\" ብላችሁ ባለቤቱን አግኙ።"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Subject",
+              "am": "Subject"
+            },
+            {
+              "en": "Verb",
+              "am": "Verb"
+            },
+            {
+              "en": "Object",
+              "am": "Object"
+            },
+            {
+              "en": "Place",
+              "am": "Place"
+            },
+            {
+              "en": "Time",
+              "am": "Time"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "The students",
+                "am": "The students"
+              },
+              {
+                "en": "write",
+                "am": "write"
+              },
+              {
+                "en": "their homework",
+                "am": "their homework"
+              },
+              {
+                "en": "in this room",
+                "am": "in this room"
+              },
+              {
+                "en": "every day.",
+                "am": "every day."
+              }
+            ],
+            [
+              {
+                "en": "Technology",
+                "am": "Technology"
+              },
+              {
+                "en": "has shown",
+                "am": "has shown"
+              },
+              {
+                "en": "great improvements",
+                "am": "great improvements"
+              },
+              {
+                "en": "–",
+                "am": "–"
+              },
+              {
+                "en": "in the 21st century.",
+                "am": "in the 21st century."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "en": "Module examples",
+            "am": "የሞጁል ምሳሌዎች"
+          },
+          "text": {
+            "en": "economic, the, of, major, development, governments, is, focus → **Economic development is the major focus of governments.**\ngreat, in, 21st, has, the, shown, improvements, technology, century → **Technology has shown great improvements in the 21st century.**\nof, people, awareness, growing, have, some, started, measures, as a result, taking → **As a result of growing awareness, some people have started taking measures.**",
+            "am": "economic, the, of, major, development, governments, is, focus → **Economic development is the major focus of governments.** (የኢኮኖሚ ልማት የመንግሥታት ዋና ትኩረት ነው።)\ngreat, in, 21st, has, the, shown, improvements, technology, century → **Technology has shown great improvements in the 21st century.**\nof, people, awareness, growing, have, some, started, measures, as a result, taking → **As a result of growing awareness, some people have started taking measures.**"
+          }
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Adjectives and adverbs",
+            "am": "ቅጽሎችና ተውሳኮች"
+          },
+          "text": {
+            "en": "Adjectives go **before** the noun (major focus, great improvements). Frequency adverbs (always, often, never) go before the main verb but after \"be\": \"She **always** comes on time.\" / \"He is **always** late.\"",
+            "am": "ቅጽሎች ከስሙ **በፊት** ይመጣሉ (major focus፣ great improvements)። የድግግሞሽ ተውሳኮች (always፣ often፣ never) ከዋናው ግስ በፊት ግን ከ\"be\" በኋላ፦ \"She **always** comes on time.\" / \"He is **always** late.\""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The parts of a paragraph",
+        "am": "የአንቀጽ ክፍሎች"
+      },
+      "icon": "file-text",
+      "blocks": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "target",
+              "title": {
+                "en": "Topic sentence",
+                "am": "ርዕሰ ዓረፍተ ነገር"
+              },
+              "text": {
+                "en": "Usually the FIRST sentence. It gives the main idea of the whole paragraph.",
+                "am": "ብዙ ጊዜ የመጀመሪያው ዓረፍተ ነገር ነው። የአንቀጹን ዋና ሐሳብ ይሰጣል።"
+              }
+            },
+            {
+              "icon": "list-checks",
+              "title": {
+                "en": "Supporting sentences",
+                "am": "ደጋፊ ዓረፍተ ነገሮች"
+              },
+              "text": {
+                "en": "Explain the main idea with reasons, facts and examples.",
+                "am": "ዋናውን ሐሳብ በምክንያት፣ በእውነታና በምሳሌ ያብራራሉ።"
+              }
+            },
+            {
+              "icon": "pen-line",
+              "title": {
+                "en": "Concluding sentence",
+                "am": "መደምደሚያ ዓረፍተ ነገር"
+              },
+              "text": {
+                "en": "The LAST sentence. It restates the main idea or gives a final thought.",
+                "am": "የመጨረሻው ዓረፍተ ነገር። ዋናውን ሐሳብ በሌላ አባባል ይደግማል ወይም የመጨረሻ ሐሳብ ይሰጣል።"
+              }
+            }
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "Unity and coherence",
+            "am": "አንድነትና ትስስር"
+          },
+          "text": {
+            "en": "**Unity:** every sentence is about the one main idea (no off-topic sentences). **Coherence:** the ideas follow a logical order and are joined by linking words.",
+            "am": "**አንድነት (unity)፦** ሁሉም ዓረፍተ ነገሮች ስለ አንዱ ዋና ሐሳብ ናቸው (ከርዕሱ የወጣ ዓረፍተ ነገር የለም)። **ትስስር (coherence)፦** ሐሳቦቹ በምክንያታዊ ቅደም ተከተል ይሄዳሉ፣ በማያያዣ ቃላትም ይገናኛሉ።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "A model paragraph with linking words",
+        "am": "ምሳሌ አንቀጽ ከማያያዣ ቃላት ጋር"
+      },
+      "icon": "pen-line",
+      "blocks": [
+        {
+          "type": "example",
+          "title": {
+            "en": "Causes and solutions of car accidents in Ethiopia",
+            "am": "በኢትዮጵያ የመኪና አደጋ መንስኤዎችና መፍትሔዎች"
+          },
+          "text": {
+            "en": "**(Topic)** Car accidents in Ethiopia have several causes, but they can be reduced. **First,** many drivers break traffic rules by speeding or driving after drinking. **In addition,** some vehicles are overloaded, and many roads are in poor condition. **However,** these problems have solutions. The government should enforce the law and maintain the roads. **Moreover,** awareness creation can teach both drivers and pedestrians to be careful. **(Concluding)** **In conclusion,** if everyone respects the rules, many lives will be saved.",
+            "am": "**(Topic)** Car accidents in Ethiopia have several causes, but they can be reduced. **First,** many drivers break traffic rules by speeding or driving after drinking. **In addition,** some vehicles are overloaded, and many roads are in poor condition. **However,** these problems have solutions. The government should enforce the law and maintain the roads. **Moreover,** awareness creation can teach both drivers and pedestrians to be careful. **(Concluding)** **In conclusion,** if everyone respects the rules, many lives will be saved.\n\n(ርዕሰ ዓረፍተ ነገሩ ዋና ሐሳቡን ይሰጣል፤ ደጋፊዎቹ መንስኤና መፍትሔ ያብራራሉ፤ መደምደሚያው ሐሳቡን ይዘጋል።)"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Purpose",
+              "am": "ዓላማ"
+            },
+            {
+              "en": "Linking words",
+              "am": "ማያያዣ ቃላት"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Order",
+                "am": "ቅደም ተከተል"
+              },
+              {
+                "en": "first, second, then, finally",
+                "am": "first, second, then, finally"
+              }
+            ],
+            [
+              {
+                "en": "Adding",
+                "am": "መጨመር"
+              },
+              {
+                "en": "in addition, moreover, furthermore, also",
+                "am": "in addition, moreover, furthermore, also"
+              }
+            ],
+            [
+              {
+                "en": "Contrast",
+                "am": "ተቃርኖ"
+              },
+              {
+                "en": "however, but, although, on the other hand",
+                "am": "however, but, although, on the other hand"
+              }
+            ],
+            [
+              {
+                "en": "Result",
+                "am": "ውጤት"
+              },
+              {
+                "en": "so, therefore, as a result, thus",
+                "am": "so, therefore, as a result, thus"
+              }
+            ],
+            [
+              {
+                "en": "Example",
+                "am": "ምሳሌ"
+              },
+              {
+                "en": "for example, for instance, such as",
+                "am": "for example, for instance, such as"
+              }
+            ],
+            [
+              {
+                "en": "Conclusion",
+                "am": "መደምደሚያ"
+              },
+              {
+                "en": "in conclusion, to sum up, in short",
+                "am": "in conclusion, to sum up, in short"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Informal letter: the format",
+        "am": "መደበኛ ያልሆነ ደብዳቤ፦ ቅርጹ"
+      },
+      "icon": "scroll-text",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "An **informal letter** is written to people close to you: friends, family and relatives. The tone is friendly and personal, but it still follows a general pattern.",
+            "am": "**መደበኛ ያልሆነ ደብዳቤ (informal letter)** ለቅርብ ሰዎች ይጻፋል፦ ለጓደኞች፣ ለቤተሰብና ለዘመዶች። ቃናው ወዳጃዊና ግላዊ ነው፤ ግን አሁንም አጠቃላይ ቅርጽ ይከተላል።"
+          }
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "en": "**Sender's address** (top right)",
+              "am": "**የላኪው አድራሻ** (ከላይ በቀኝ)"
+            },
+            {
+              "en": "**Date** (e.g. 25 April 2020), under the address",
+              "am": "**ቀን** (ለምሳሌ 25 April 2020)፣ ከአድራሻው በታች"
+            },
+            {
+              "en": "**Salutation** (Dear Mom, / Dear Abebe,)",
+              "am": "**ሰላምታ** (Dear Mom, / Dear Abebe,)"
+            },
+            {
+              "en": "**Body**: introduction (greeting, reason for writing) → main content → conclusion",
+              "am": "**ዋና ክፍል**፦ መግቢያ (ሰላምታ፣ የመጻፍ ምክንያት) → ዋና ይዘት → መደምደሚያ"
+            },
+            {
+              "en": "**Subscription** (closing): Yours, / With love, / Best wishes,",
+              "am": "**መዝጊያ**፦ Yours, / With love, / Best wishes,"
+            },
+            {
+              "en": "**Writer's name** (first name only)",
+              "am": "**የጸሐፊው ስም** (የመጀመሪያ ስም ብቻ)"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Feature",
+              "am": "ባሕርይ"
+            },
+            {
+              "en": "Informal letter",
+              "am": "መደበኛ ያልሆነ"
+            },
+            {
+              "en": "Formal letter",
+              "am": "መደበኛ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Reader",
+                "am": "አንባቢ"
+              },
+              {
+                "en": "friends, family",
+                "am": "ጓደኛ፣ ቤተሰብ"
+              },
+              {
+                "en": "officials, companies",
+                "am": "ባለሥልጣናት፣ ድርጅቶች"
+              }
+            ],
+            [
+              {
+                "en": "Salutation",
+                "am": "ሰላምታ"
+              },
+              {
+                "en": "Dear Kidist,",
+                "am": "Dear Kidist,"
+              },
+              {
+                "en": "Dear Sir/Madam,",
+                "am": "Dear Sir/Madam,"
+              }
+            ],
+            [
+              {
+                "en": "Language",
+                "am": "ቋንቋ"
+              },
+              {
+                "en": "contractions, friendly (I'm, don't)",
+                "am": "አጭር ቅርጾች፣ ወዳጃዊ"
+              },
+              {
+                "en": "full forms, polite (I am, do not)",
+                "am": "ሙሉ ቅርጾች፣ ጨዋ"
+              }
+            ],
+            [
+              {
+                "en": "Closing",
+                "am": "መዝጊያ"
+              },
+              {
+                "en": "With love, / Best wishes,",
+                "am": "With love, / Best wishes,"
+              },
+              {
+                "en": "Yours faithfully, / Yours sincerely,",
+                "am": "Yours faithfully, / Yours sincerely,"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "A model informal letter",
+        "am": "ምሳሌ መደበኛ ያልሆነ ደብዳቤ"
+      },
+      "icon": "pen-line",
+      "blocks": [
+        {
+          "type": "example",
+          "title": {
+            "en": "A letter to a friend after a car accident",
+            "am": "ከመኪና አደጋ በኋላ ለጓደኛ የተጻፈ ደብዳቤ"
+          },
+          "text": {
+            "en": "P.O. Box 120, Adama\n12 March 2025\n\nDear Dawit,\n\nI was very sorry to hear about your car accident last week. I hope you are feeling better now.\n\nMy mother told me that the doctors say you will recover soon. Please rest and follow their advice. We all miss you at school, and I will bring you the notes from our English and Maths lessons.\n\nGet well soon, my friend. I will visit you on Saturday.\n\nWith best wishes,\nKalkidan",
+            "am": "P.O. Box 120, Adama\n12 March 2025\n\nDear Dawit,\n\nI was very sorry to hear about your car accident last week. I hope you are feeling better now.\n\nMy mother told me that the doctors say you will recover soon. Please rest and follow their advice. We all miss you at school, and I will bring you the notes from our English and Maths lessons.\n\nGet well soon, my friend. I will visit you on Saturday.\n\nWith best wishes,\nKalkidan\n\n(ክፍሎቹ፦ አድራሻ፣ ቀን፣ ሰላምታ፣ መግቢያ፣ ዋና ይዘት፣ መደምደሚያ፣ መዝጊያ፣ ስም። ቃናው የሚያጽናና ነው።)"
+          }
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Consoling tone",
+            "am": "የማጽናኛ ቃና"
+          },
+          "text": {
+            "en": "Useful phrases: \"I was so sorry to hear about...\", \"I hope you get well soon.\", \"My thoughts are with you.\", \"Please accept my deepest sympathy.\" (for someone who lost a family member)",
+            "am": "ጠቃሚ አገላለጾች፦ \"I was so sorry to hear about...\"፣ \"I hope you get well soon.\"፣ \"My thoughts are with you.\"፣ \"Please accept my deepest sympathy.\" (የቤተሰብ አባል ላጣ ሰው)"
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "word order",
+        "am": "የቃላት ቅደም ተከተል"
+      },
+      "definition": {
+        "en": "The fixed order of words in a sentence: subject + verb + object + place + time.",
+        "am": "በዓረፍተ ነገር ውስጥ ያለ ቋሚ የቃላት ቅደም ተከተል፦ ባለቤት + ግስ + ተሳቢ + ቦታ + ጊዜ።"
+      }
+    },
+    {
+      "term": {
+        "en": "topic sentence",
+        "am": "ርዕሰ ዓረፍተ ነገር"
+      },
+      "definition": {
+        "en": "The sentence (usually first) that gives the main idea of a paragraph.",
+        "am": "የአንቀጹን ዋና ሐሳብ የሚሰጥ ዓረፍተ ነገር (ብዙ ጊዜ የመጀመሪያው)።"
+      }
+    },
+    {
+      "term": {
+        "en": "supporting sentences",
+        "am": "ደጋፊ ዓረፍተ ነገሮች"
+      },
+      "definition": {
+        "en": "Sentences that explain the main idea with reasons, facts and examples.",
+        "am": "ዋናውን ሐሳብ በምክንያት፣ በእውነታና በምሳሌ የሚያብራሩ ዓረፍተ ነገሮች።"
+      }
+    },
+    {
+      "term": {
+        "en": "concluding sentence",
+        "am": "መደምደሚያ ዓረፍተ ነገር"
+      },
+      "definition": {
+        "en": "The last sentence, which restates the main idea.",
+        "am": "ዋናውን ሐሳብ የሚደግም የመጨረሻው ዓረፍተ ነገር።"
+      }
+    },
+    {
+      "term": {
+        "en": "informal letter",
+        "am": "መደበኛ ያልሆነ ደብዳቤ"
+      },
+      "definition": {
+        "en": "A friendly, personal letter to friends or family.",
+        "am": "ለጓደኛ ወይም ለቤተሰብ የሚጻፍ ወዳጃዊ፣ ግላዊ ደብዳቤ።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "Word order",
+        "am": "የቃላት ቅደም ተከተል"
+      },
+      "points": [
+        {
+          "en": "Subject + Verb + Object + Place + Time. Find the verb first.",
+          "am": "ባለቤት + ግስ + ተሳቢ + ቦታ + ጊዜ። መጀመሪያ ግሱን ፈልጉ።"
+        },
+        {
+          "en": "Adjective before the noun; always/often/never before the main verb, after \"be\".",
+          "am": "ቅጽል ከስሙ በፊት፤ always/often/never ከዋናው ግስ በፊት፣ ከ\"be\" በኋላ።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Paragraph",
+        "am": "አንቀጽ"
+      },
+      "points": [
+        {
+          "en": "Topic sentence (main idea) → supporting sentences (reasons, facts, examples) → concluding sentence.",
+          "am": "ርዕሰ ዓረፍተ ነገር (ዋና ሐሳብ) → ደጋፊ ዓረፍተ ነገሮች → መደምደሚያ ዓረፍተ ነገር።"
+        },
+        {
+          "en": "Unity = one main idea; coherence = logical order + linking words.",
+          "am": "አንድነት = አንድ ዋና ሐሳብ፤ ትስስር = ምክንያታዊ ቅደም ተከተል + ማያያዣ ቃላት።"
+        },
+        {
+          "en": "Linking words: first, in addition, moreover, however, as a result, for example, in conclusion.",
+          "am": "ማያያዣ ቃላት፦ first፣ in addition፣ moreover፣ however፣ as a result፣ for example፣ in conclusion።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Informal letter",
+        "am": "መደበኛ ያልሆነ ደብዳቤ"
+      },
+      "points": [
+        {
+          "en": "Format: sender's address → date → salutation → body (intro, main content, conclusion) → subscription → name.",
+          "am": "ቅርጽ፦ የላኪ አድራሻ → ቀን → ሰላምታ → ዋና ክፍል (መግቢያ፣ ይዘት፣ መደምደሚያ) → መዝጊያ → ስም።"
+        },
+        {
+          "en": "Informal: Dear + first name, contractions, With love / Best wishes. Formal: Dear Sir/Madam, Yours faithfully.",
+          "am": "መደበኛ ያልሆነ፦ Dear + ስም፣ አጭር ቅርጾች፣ With love / Best wishes። መደበኛ፦ Dear Sir/Madam፣ Yours faithfully።"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Writing: Word Order, Paragraphs and Informal Letters",
+      "am": "ፈተና፦ ጽሑፍ፦ የቃላት ቅደም ተከተል፣ አንቀጽና መደበኛ ያልሆነ ደብዳቤ"
+    },
+    "description": {
+      "en": "National-exam style: choose the best answer (A–D).",
+      "am": "የብሔራዊ ፈተና ዓይነት፦ ትክክለኛውን መልስ (A–D) ምረጡ።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "Rearrange: \"economic / the / of / major / development / governments / is / focus\"",
+          "am": "ቃላቱን አስተካክሉ"
+        },
+        "options": [
+          {
+            "en": "The major focus is economic of governments development.",
+            "am": "The major focus is economic of governments development."
+          },
+          {
+            "en": "The focus of economic is development major governments.",
+            "am": "The focus of economic is development major governments."
+          },
+          {
+            "en": "Governments is the major focus of economic development.",
+            "am": "Governments is the major focus of economic development."
+          },
+          {
+            "en": "Economic development is the major focus of governments.",
+            "am": "Economic development is the major focus of governments."
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Subject (Economic development) + verb (is) + complement (the major focus of governments).",
+          "am": "ባለቤት (Economic development) + ግስ (is) + ማሟያ (the major focus of governments)።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Rearrange: \"great / in / 21st / has / the / shown / improvements / technology / century\"",
+          "am": "ቃላቱን አስተካክሉ"
+        },
+        "options": [
+          {
+            "en": "Technology has shown great improvements in the 21st century.",
+            "am": "Technology has shown great improvements in the 21st century."
+          },
+          {
+            "en": "The 21st century has shown technology great improvements in.",
+            "am": "The 21st century has shown technology great improvements in."
+          },
+          {
+            "en": "Great technology has shown in the 21st century improvements.",
+            "am": "Great technology has shown in the 21st century improvements."
+          },
+          {
+            "en": "Technology in the 21st has shown century great improvements.",
+            "am": "Technology in the 21st has shown century great improvements."
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "S (Technology) + V (has shown) + O (great improvements) + Time (in the 21st century).",
+          "am": "ባ (Technology) + ግ (has shown) + ተ (great improvements) + ጊዜ (in the 21st century)።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Choose the sentence with correct word order.",
+          "am": "ትክክለኛ የቃላት ቅደም ተከተል ያለውን ምረጡ።"
+        },
+        "options": [
+          {
+            "en": "She comes always on time.",
+            "am": "She comes always on time."
+          },
+          {
+            "en": "Always she on time comes.",
+            "am": "Always she on time comes."
+          },
+          {
+            "en": "She always comes on time.",
+            "am": "She always comes on time."
+          },
+          {
+            "en": "She on time always comes.",
+            "am": "She on time always comes."
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Frequency adverbs go before the main verb: always comes.",
+          "am": "የድግግሞሽ ተውሳክ ከዋናው ግስ በፊት፦ always comes።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Choose the correct order.",
+          "am": "ትክክለኛውን ቅደም ተከተል ምረጡ።"
+        },
+        "options": [
+          {
+            "en": "We visited Lalibela last year.",
+            "am": "We visited Lalibela last year."
+          },
+          {
+            "en": "We visited last year Lalibela.",
+            "am": "We visited last year Lalibela."
+          },
+          {
+            "en": "Last year visited we Lalibela.",
+            "am": "Last year visited we Lalibela."
+          },
+          {
+            "en": "We last year Lalibela visited.",
+            "am": "We last year Lalibela visited."
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Object (Lalibela) before time (last year).",
+          "am": "ተሳቢ (Lalibela) ከጊዜ (last year) በፊት።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which sentence gives the MAIN IDEA of a paragraph?",
+          "am": "የአንቀጹን ዋና ሐሳብ የሚሰጠው የትኛው ዓረፍተ ነገር ነው?"
+        },
+        "options": [
+          {
+            "en": "The supporting sentence",
+            "am": "The supporting sentence"
+          },
+          {
+            "en": "The example sentence",
+            "am": "The example sentence"
+          },
+          {
+            "en": "The topic sentence",
+            "am": "The topic sentence"
+          },
+          {
+            "en": "The last word",
+            "am": "The last word"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "The topic sentence states the main idea.",
+          "am": "ርዕሰ ዓረፍተ ነገሩ ዋና ሐሳቡን ይገልጻል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which is the best TOPIC sentence for a paragraph about the effects of road accidents on families?",
+          "am": "ስለ መንገድ አደጋ በቤተሰብ ላይ ስላለው ተጽዕኖ አንቀጽ ምርጡ ርዕሰ ዓረፍተ ነገር የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "My uncle has a blue car.",
+            "am": "My uncle has a blue car."
+          },
+          {
+            "en": "In conclusion, we must be careful.",
+            "am": "In conclusion, we must be careful."
+          },
+          {
+            "en": "Hospitals are open at night.",
+            "am": "Hospitals are open at night."
+          },
+          {
+            "en": "Road accidents cause serious problems for families.",
+            "am": "Road accidents cause serious problems for families."
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "It is general and covers the whole paragraph. The others are details or a conclusion.",
+          "am": "አጠቃላይ ነው፤ አንቀጹን በሙሉ ይሸፍናል። ሌሎቹ ዝርዝር ወይም መደምደሚያ ናቸው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Many drivers break the rules. _____, some vehicles are overloaded.\" (adding an idea)",
+          "am": "\"Many drivers break the rules. _____, some vehicles are overloaded.\" (adding an idea)"
+        },
+        "options": [
+          {
+            "en": "However",
+            "am": "However"
+          },
+          {
+            "en": "In addition",
+            "am": "In addition"
+          },
+          {
+            "en": "In conclusion",
+            "am": "In conclusion"
+          },
+          {
+            "en": "For example",
+            "am": "For example"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "We are adding another cause → In addition.",
+          "am": "ሌላ መንስኤ እየጨመርን ነው → In addition።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The roads are dangerous. _____, the government plans to repair them.\" (contrast with hope)",
+          "am": "\"The roads are dangerous. _____, the government plans to repair them.\" (contrast with hope)"
+        },
+        "options": [
+          {
+            "en": "Moreover",
+            "am": "Moreover"
+          },
+          {
+            "en": "For instance",
+            "am": "For instance"
+          },
+          {
+            "en": "However",
+            "am": "However"
+          },
+          {
+            "en": "First",
+            "am": "First"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "It shows a contrast (problem → solution): however.",
+          "am": "ተቃርኖ ያሳያል (ችግር → መፍትሔ)፦ however።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"He drove too fast. _____, he had an accident.\"",
+          "am": "\"He drove too fast. _____, he had an accident.\""
+        },
+        "options": [
+          {
+            "en": "Although",
+            "am": "Although"
+          },
+          {
+            "en": "For example",
+            "am": "For example"
+          },
+          {
+            "en": "As a result",
+            "am": "As a result"
+          },
+          {
+            "en": "On the other hand",
+            "am": "On the other hand"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Cause → result: as a result.",
+          "am": "ምክንያት → ውጤት፦ as a result።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "A sentence that does not talk about the main idea breaks the paragraph's ...",
+          "am": "ስለ ዋናው ሐሳብ የማይናገር ዓረፍተ ነገር የአንቀጹን ... ይጥሳል።"
+        },
+        "options": [
+          {
+            "en": "date",
+            "am": "date"
+          },
+          {
+            "en": "salutation",
+            "am": "salutation"
+          },
+          {
+            "en": "unity",
+            "am": "unity"
+          },
+          {
+            "en": "spelling",
+            "am": "spelling"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Unity = every sentence supports one main idea.",
+          "am": "አንድነት = ሁሉም ዓረፍተ ነገሮች አንድ ዋና ሐሳብ ይደግፋሉ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "In an informal letter, what comes right after the sender's address?",
+          "am": "በመደበኛ ያልሆነ ደብዳቤ ከላኪው አድራሻ ቀጥሎ ምን ይመጣል?"
+        },
+        "options": [
+          {
+            "en": "The salutation",
+            "am": "The salutation"
+          },
+          {
+            "en": "The date",
+            "am": "The date"
+          },
+          {
+            "en": "The body",
+            "am": "The body"
+          },
+          {
+            "en": "The writer's name",
+            "am": "The writer's name"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Format: address → date → salutation → body → subscription → name.",
+          "am": "ቅርጽ፦ አድራሻ → ቀን → ሰላምታ → ዋና ክፍል → መዝጊያ → ስም።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Dear Mom,\" is the ... of a letter.",
+          "am": "\"Dear Mom,\" is the ... of a letter."
+        },
+        "options": [
+          {
+            "en": "subscription",
+            "am": "subscription"
+          },
+          {
+            "en": "address",
+            "am": "address"
+          },
+          {
+            "en": "conclusion",
+            "am": "conclusion"
+          },
+          {
+            "en": "salutation",
+            "am": "salutation"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "The greeting at the start is the salutation.",
+          "am": "በመጀመሪያ ያለው ሰላምታ salutation ነው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which closing (subscription) is best for an informal letter to a friend?",
+          "am": "ለጓደኛ ለሚጻፍ ደብዳቤ ምርጡ መዝጊያ የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "Yours faithfully,",
+            "am": "Yours faithfully,"
+          },
+          {
+            "en": "To whom it may concern,",
+            "am": "To whom it may concern,"
+          },
+          {
+            "en": "Dear Sir,",
+            "am": "Dear Sir,"
+          },
+          {
+            "en": "With best wishes,",
+            "am": "With best wishes,"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "\"With best wishes\" is friendly. \"Yours faithfully\" is formal.",
+          "am": "\"With best wishes\" ወዳጃዊ ነው። \"Yours faithfully\" መደበኛ ነው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Who do we write informal letters to?",
+          "am": "መደበኛ ያልሆነ ደብዳቤ ለማን እንጽፋለን?"
+        },
+        "options": [
+          {
+            "en": "A bank manager",
+            "am": "A bank manager"
+          },
+          {
+            "en": "A government office",
+            "am": "A government office"
+          },
+          {
+            "en": "A newspaper editor about a complaint",
+            "am": "A newspaper editor about a complaint"
+          },
+          {
+            "en": "A close friend or relative",
+            "am": "A close friend or relative"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Informal letters go to close acquaintances: friends, family, relatives.",
+          "am": "መደበኛ ያልሆነ ደብዳቤ ለቅርብ ሰዎች ይጻፋል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which sentence is best for a letter to a friend who lost his father?",
+          "am": "አባቱን ላጣ ጓደኛ ለሚጻፍ ደብዳቤ ምርጡ ዓረፍተ ነገር የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "Please accept my deepest sympathy.",
+            "am": "Please accept my deepest sympathy."
+          },
+          {
+            "en": "Congratulations on your success!",
+            "am": "Congratulations on your success!"
+          },
+          {
+            "en": "I am writing to complain about the service.",
+            "am": "I am writing to complain about the service."
+          },
+          {
+            "en": "See you at the party!",
+            "am": "See you at the party!"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "A consoling tone is needed: \"Please accept my deepest sympathy.\"",
+          "am": "የማጽናኛ ቃና ያስፈልጋል፦ \"Please accept my deepest sympathy.\""
+        },
+        "needs_calculation": false
+      }
+    ]
+  }
+}

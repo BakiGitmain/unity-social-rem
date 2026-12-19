@@ -1,0 +1,1890 @@
+{
+  "subject": "english",
+  "grade": 9,
+  "unit": {
+    "number": 4,
+    "slug": "unit-4",
+    "label": {
+      "en": "Unit Four",
+      "am": "ምዕራፍ አራት"
+    },
+    "title": {
+      "en": "Artificial Intelligence",
+      "am": "ሰው ሠራሽ አስተውሎት (Artificial Intelligence)"
+    },
+    "description": {
+      "en": "Pronunciation, so and neither, apologizing, a reading on new technologies and jobs, collocations, phrasal verbs and the past passive.",
+      "am": "አነባበብ፣ so እና neither፣ ይቅርታ መጠየቅ፣ ስለ አዳዲስ ቴክኖሎጂዎችና ሥራ ንባብ፣ ተጓዳኝ ቃላት፣ ሐረጋዊ ግሶችና ያለፈ ጊዜ ተገብሮ።"
+    }
+  },
+  "lesson": {
+    "code": "4.4",
+    "slug": "4-4",
+    "sort_order": 4,
+    "minutes": 14,
+    "section": {
+      "code": "4.4",
+      "title": {
+        "en": "Grammar: The Past Passive and Conditionals (Zero and First)",
+        "am": "ሰዋስው፦ ያለፈ ጊዜ ተገብሮና ሁኔታዊ ዓረፍተ ነገሮች (ዜሮና አንደኛ)"
+      }
+    },
+    "title": {
+      "en": "Grammar: The Past Passive and Conditionals (Zero and First)",
+      "am": "ሰዋስው፦ ያለፈ ጊዜ ተገብሮና ሁኔታዊ ዓረፍተ ነገሮች (ዜሮና አንደኛ)"
+    },
+    "summary": {
+      "en": "Change sentences to the passive in the simple past, past continuous and past perfect, review every passive tense in one table, and use zero and first conditional if-sentences.",
+      "am": "ዓረፍተ ነገሮችን በያለፈ ቀላል፣ በያለፈ ቀጣይና በያለፈ ፍጹም ጊዜ ወደ ተገብሮ መቀየር፣ ሁሉንም የተገብሮ ጊዜያት በአንድ ሰንጠረዥ መከለስ፣ እና ዜሮና አንደኛ ሁኔታዊ (if) ዓረፍተ ነገሮችን መጠቀም።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Simple past passive: was / were + V3",
+        "am": "ያለፈ ቀላል ተገብሮ፦ was / were + V3"
+      },
+      "icon": "history",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Active: Subject + **V2** + Object. Passive: Object + **was / were + V3** + (by + agent). Use **was** for one thing (and I/he/she/it), **were** for many (and you/we/they).",
+            "am": "ገቢር፦ ባለቤት + **V2** + ተሳቢ። ተገብሮ፦ ተሳቢ + **was / were + V3** + (by + ፈጻሚ)። ለአንድ ነገር (እና I/he/she/it) **was**፣ ለብዙ (እና you/we/they) **were** ተጠቀሙ።"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Active",
+              "am": "ገቢር"
+            },
+            {
+              "en": "Passive",
+              "am": "ተገብሮ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Shakespeare wrote King Lear.",
+                "am": "Shakespeare wrote King Lear."
+              },
+              {
+                "en": "King Lear was written by Shakespeare.",
+                "am": "King Lear was written by Shakespeare."
+              }
+            ],
+            [
+              {
+                "en": "They cancelled the match because of the rain.",
+                "am": "They cancelled the match because of the rain."
+              },
+              {
+                "en": "The match was cancelled because of the rain.",
+                "am": "The match was cancelled because of the rain."
+              }
+            ],
+            [
+              {
+                "en": "They didn't pay me much for that job.",
+                "am": "They didn't pay me much for that job."
+              },
+              {
+                "en": "I was not paid much (by them).",
+                "am": "I was not paid much (by them)."
+              }
+            ],
+            [
+              {
+                "en": "She broke a table.",
+                "am": "She broke a table."
+              },
+              {
+                "en": "The table was broken by her.",
+                "am": "The table was broken by her."
+              }
+            ],
+            [
+              {
+                "en": "Who invented the telephone?",
+                "am": "Who invented the telephone?"
+              },
+              {
+                "en": "Who was the telephone invented by? / By whom was the telephone invented?",
+                "am": "Who was the telephone invented by? / By whom was the telephone invented?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "note",
+          "title": {
+            "en": "Negatives and questions",
+            "am": "አሉታዊና ጥያቄ"
+          },
+          "text": {
+            "en": "Negative: **was/were not + V3** (\"This song was not written by John Lennon\"). Question: **Was/Were + subject + V3?** (\"Was the phone answered by a young girl?\", \"When was tennis invented?\"). **did** disappears.",
+            "am": "አሉታዊ፦ **was/were not + V3** (\"This song was not written by John Lennon\")። ጥያቄ፦ **Was/Were + ባለቤት + V3?** (\"Was the phone answered by a young girl?\"፣ \"When was tennis invented?\")። **did** ይጠፋል።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Past continuous passive: was / were + being + V3",
+        "am": "ያለፈ ቀጣይ ተገብሮ፦ was / were + being + V3"
+      },
+      "icon": "hourglass",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Active",
+              "am": "ገቢር"
+            },
+            {
+              "en": "Passive",
+              "am": "ተገብሮ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "My parents were watching that movie.",
+                "am": "My parents were watching that movie."
+              },
+              {
+                "en": "That movie was being watched by my parents.",
+                "am": "That movie was being watched by my parents."
+              }
+            ],
+            [
+              {
+                "en": "Jon was editing my video yesterday.",
+                "am": "Jon was editing my video yesterday."
+              },
+              {
+                "en": "My video was being edited by Jon yesterday.",
+                "am": "My video was being edited by Jon yesterday."
+              }
+            ],
+            [
+              {
+                "en": "Were you calling me last night?",
+                "am": "Were you calling me last night?"
+              },
+              {
+                "en": "Was I being called by you last night?",
+                "am": "Was I being called by you last night?"
+              }
+            ],
+            [
+              {
+                "en": "They were not helping her.",
+                "am": "They were not helping her."
+              },
+              {
+                "en": "She was not being helped (by them).",
+                "am": "She was not being helped (by them)."
+              }
+            ],
+            [
+              {
+                "en": "Mox was hitting me with a bat.",
+                "am": "Mox was hitting me with a bat."
+              },
+              {
+                "en": "I was being hit with a bat by Mox.",
+                "am": "I was being hit with a bat by Mox."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Don't forget BEING",
+            "am": "BEINGን አትርሱ"
+          },
+          "text": {
+            "en": "Without **being** the tense changes: \"The house **was painted**\" (finished, simple past) vs \"The house **was being painted**\" (in progress, past continuous).",
+            "am": "**being** ከሌለ ጊዜው ይቀየራል፦ \"The house **was painted**\" (ተጠናቋል፣ ያለፈ ቀላል) እና \"The house **was being painted**\" (በሂደት ላይ፣ ያለፈ ቀጣይ)።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Past perfect passive: had been + V3",
+        "am": "ያለፈ ፍጹም ተገብሮ፦ had been + V3"
+      },
+      "icon": "calendar-clock",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Active: Subject + **had + V3** + Object. Passive: Object + **had been + V3** + (by + agent). \"Had\" is the same for singular and plural.",
+            "am": "ገቢር፦ ባለቤት + **had + V3** + ተሳቢ። ተገብሮ፦ ተሳቢ + **had been + V3** + (by + ፈጻሚ)። \"Had\" ለነጠላም ለብዙም አንድ ነው።"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Active",
+              "am": "ገቢር"
+            },
+            {
+              "en": "Passive",
+              "am": "ተገብሮ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "He had written many letters.",
+                "am": "He had written many letters."
+              },
+              {
+                "en": "Many letters had been written by him.",
+                "am": "Many letters had been written by him."
+              }
+            ],
+            [
+              {
+                "en": "The students had submitted the assignment.",
+                "am": "The students had submitted the assignment."
+              },
+              {
+                "en": "The assignment had been submitted by the students.",
+                "am": "The assignment had been submitted by the students."
+              }
+            ],
+            [
+              {
+                "en": "The man had seen a lion.",
+                "am": "The man had seen a lion."
+              },
+              {
+                "en": "A lion had been seen by the man.",
+                "am": "A lion had been seen by the man."
+              }
+            ],
+            [
+              {
+                "en": "Several people had seen the accident.",
+                "am": "Several people had seen the accident."
+              },
+              {
+                "en": "The accident had been seen by several people.",
+                "am": "The accident had been seen by several people."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "Use",
+            "am": "አጠቃቀም"
+          },
+          "text": {
+            "en": "The past perfect shows an action finished BEFORE another past action: \"When the police arrived, the thief **had already been caught**.\"",
+            "am": "ያለፈ ፍጹም ከሌላ ያለፈ ድርጊት በፊት የተጠናቀቀ ድርጊትን ያሳያል፦ \"When the police arrived, the thief **had already been caught**.\""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "All passive tenses in one table",
+        "am": "ሁሉም የተገብሮ ጊዜያት በአንድ ሰንጠረዥ"
+      },
+      "icon": "list-checks",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Tense",
+              "am": "ጊዜ"
+            },
+            {
+              "en": "Passive form",
+              "am": "የተገብሮ ቅርጽ"
+            },
+            {
+              "en": "Example",
+              "am": "ምሳሌ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Simple present",
+                "am": "አሁን ቀላል"
+              },
+              {
+                "en": "am/is/are + V3",
+                "am": "am/is/are + V3"
+              },
+              {
+                "en": "The room is cleaned.",
+                "am": "The room is cleaned."
+              }
+            ],
+            [
+              {
+                "en": "Present continuous",
+                "am": "አሁን ቀጣይ"
+              },
+              {
+                "en": "am/is/are + being + V3",
+                "am": "am/is/are + being + V3"
+              },
+              {
+                "en": "The room is being cleaned.",
+                "am": "The room is being cleaned."
+              }
+            ],
+            [
+              {
+                "en": "Present perfect",
+                "am": "አሁን ፍጹም"
+              },
+              {
+                "en": "has/have + been + V3",
+                "am": "has/have + been + V3"
+              },
+              {
+                "en": "The room has been cleaned.",
+                "am": "The room has been cleaned."
+              }
+            ],
+            [
+              {
+                "en": "Simple past",
+                "am": "ያለፈ ቀላል"
+              },
+              {
+                "en": "was/were + V3",
+                "am": "was/were + V3"
+              },
+              {
+                "en": "The room was cleaned.",
+                "am": "The room was cleaned."
+              }
+            ],
+            [
+              {
+                "en": "Past continuous",
+                "am": "ያለፈ ቀጣይ"
+              },
+              {
+                "en": "was/were + being + V3",
+                "am": "was/were + being + V3"
+              },
+              {
+                "en": "The room was being cleaned.",
+                "am": "The room was being cleaned."
+              }
+            ],
+            [
+              {
+                "en": "Past perfect",
+                "am": "ያለፈ ፍጹም"
+              },
+              {
+                "en": "had + been + V3",
+                "am": "had + been + V3"
+              },
+              {
+                "en": "The room had been cleaned.",
+                "am": "The room had been cleaned."
+              }
+            ],
+            [
+              {
+                "en": "Simple future",
+                "am": "ወደፊት ቀላል"
+              },
+              {
+                "en": "will + be + V3",
+                "am": "will + be + V3"
+              },
+              {
+                "en": "The room will be cleaned.",
+                "am": "The room will be cleaned."
+              }
+            ],
+            [
+              {
+                "en": "Modals",
+                "am": "ሞዳሎች"
+              },
+              {
+                "en": "can/must/should + be + V3",
+                "am": "can/must/should + be + V3"
+              },
+              {
+                "en": "The room must be cleaned.",
+                "am": "The room must be cleaned."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "How to spot the tense",
+            "am": "ጊዜውን እንዴት መለየት"
+          },
+          "text": {
+            "en": "Look at the helping verbs before V3: **being** → continuous; **been** → perfect; **be** → future/modal; only **is/was** → simple.",
+            "am": "ከV3 በፊት ያሉትን አጋዥ ግሶች ተመልከቱ፦ **being** → ቀጣይ፤ **been** → ፍጹም፤ **be** → ወደፊት/ሞዳል፤ **is/was** ብቻ → ቀላል።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Zero conditional: general truths",
+        "am": "ዜሮ ሁኔታዊ፦ አጠቃላይ እውነቶች"
+      },
+      "icon": "flask-conical",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "definition",
+          "title": {
+            "en": "Zero conditional",
+            "am": "ዜሮ ሁኔታዊ (Zero conditional)"
+          },
+          "text": {
+            "en": "The **zero conditional** talks about things that are ALWAYS true (scientific facts, general truths). Form: **If + present simple, present simple.** \"If\" can be replaced by \"when\" with the same meaning.",
+            "am": "**ዜሮ ሁኔታዊ (zero conditional)** ሁልጊዜ እውነት ስለሆኑ ነገሮች (ሳይንሳዊ እውነታዎች፣ አጠቃላይ እውነቶች) ይናገራል። ቅርጽ፦ **If + present simple, present simple።** \"If\"ን በ\"when\" መተካት ይቻላል፤ ትርጉሙ አይቀየርም።"
+          }
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "en": "If you heat water to 100 degrees, it boils.",
+              "am": "If you heat water to 100 degrees, it boils. (ውሃን እስከ 100 ዲግሪ ካሞቃችሁት ይፈላል።)"
+            },
+            {
+              "en": "If the temperature drops to 0°C, water turns into ice.",
+              "am": "If the temperature drops to 0°C, water turns into ice. (ሙቀቱ ወደ 0°C ሲወርድ ውሃ በረዶ ይሆናል።)"
+            },
+            {
+              "en": "Plants die if they don't get water.",
+              "am": "Plants die if they don't get water. (ተክሎች ውሃ ካላገኙ ይሞታሉ።)"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Comma rule",
+            "am": "የኮማ ሕግ"
+          },
+          "text": {
+            "en": "Start with the if-clause → use a **comma**: \"If you heat ice, it melts.\" Start with the main clause → **no comma**: \"Ice melts if you heat it.\"",
+            "am": "በif-ክፍል ከጀመራችሁ → **ኮማ** ተጠቀሙ፦ \"If you heat ice, it melts.\" በዋናው ክፍል ከጀመራችሁ → **ኮማ የለም**፦ \"Ice melts if you heat it.\""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "First conditional: real possibilities",
+        "am": "አንደኛ ሁኔታዊ፦ እውነተኛ ዕድሎች"
+      },
+      "icon": "target",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "definition",
+          "title": {
+            "en": "First conditional",
+            "am": "አንደኛ ሁኔታዊ (First conditional)"
+          },
+          "text": {
+            "en": "The **first conditional** talks about things that are POSSIBLE in the present or future. Form: **If + present simple, will + V1.** \"If you study hard, you will pass the test.\"",
+            "am": "**አንደኛ ሁኔታዊ (first conditional)** አሁን ወይም ወደፊት ሊሆኑ ስለሚችሉ ነገሮች ይናገራል። ቅርጽ፦ **If + present simple, will + V1።** \"If you study hard, you will pass the test.\""
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "If-clause (present simple)",
+              "am": "If-ክፍል"
+            },
+            {
+              "en": "Main clause (will + V1)",
+              "am": "ዋና ክፍል"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "If it rains tomorrow,",
+                "am": "If it rains tomorrow,"
+              },
+              {
+                "en": "we will stay at home.",
+                "am": "we will stay at home."
+              }
+            ],
+            [
+              {
+                "en": "If drivers respect the rules,",
+                "am": "If drivers respect the rules,"
+              },
+              {
+                "en": "fewer people will die.",
+                "am": "fewer people will die."
+              }
+            ],
+            [
+              {
+                "en": "If you don't hurry,",
+                "am": "If you don't hurry,"
+              },
+              {
+                "en": "you will miss the bus.",
+                "am": "you will miss the bus."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "Two common mistakes",
+            "am": "ሁለት የተለመዱ ስሕተቶች"
+          },
+          "text": {
+            "en": "1) NO **will** in the if-clause: \"If it **rains**\" (NOT \"If it will rain\"). 2) **unless** = if ... not: \"Unless you study, you will fail\" = \"If you don't study, you will fail.\"",
+            "am": "1) በif-ክፍሉ **will** የለም፦ \"If it **rains**\" (\"If it will rain\" አይደለም)። 2) **unless** = if ... not፦ \"Unless you study, you will fail\" = \"If you don't study, you will fail.\""
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "simple past passive",
+        "am": "ያለፈ ቀላል ተገብሮ"
+      },
+      "definition": {
+        "en": "was/were + V3 (The match was cancelled).",
+        "am": "was/were + V3 (The match was cancelled)።"
+      }
+    },
+    {
+      "term": {
+        "en": "past continuous passive",
+        "am": "ያለፈ ቀጣይ ተገብሮ"
+      },
+      "definition": {
+        "en": "was/were + being + V3 (The movie was being watched).",
+        "am": "was/were + being + V3 (The movie was being watched)።"
+      }
+    },
+    {
+      "term": {
+        "en": "past perfect passive",
+        "am": "ያለፈ ፍጹም ተገብሮ"
+      },
+      "definition": {
+        "en": "had been + V3 (Many letters had been written).",
+        "am": "had been + V3 (Many letters had been written)።"
+      }
+    },
+    {
+      "term": {
+        "en": "zero conditional",
+        "am": "ዜሮ ሁኔታዊ"
+      },
+      "definition": {
+        "en": "If + present, present: for things that are always true.",
+        "am": "If + አሁን፣ አሁን፦ ሁልጊዜ እውነት ለሆኑ ነገሮች።"
+      }
+    },
+    {
+      "term": {
+        "en": "first conditional",
+        "am": "አንደኛ ሁኔታዊ"
+      },
+      "definition": {
+        "en": "If + present, will + V1: for real future possibilities.",
+        "am": "If + አሁን፣ will + V1፦ ለእውነተኛ የወደፊት ዕድሎች።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "Past passive",
+        "am": "ያለፈ ጊዜ ተገብሮ"
+      },
+      "points": [
+        {
+          "en": "Simple past: was/were + V3 (King Lear was written by Shakespeare).",
+          "am": "ያለፈ ቀላል፦ was/were + V3 (King Lear was written by Shakespeare)።"
+        },
+        {
+          "en": "Past continuous: was/were + being + V3 (The movie was being watched).",
+          "am": "ያለፈ ቀጣይ፦ was/were + being + V3 (The movie was being watched)።"
+        },
+        {
+          "en": "Past perfect: had been + V3 (Many letters had been written by him).",
+          "am": "ያለፈ ፍጹም፦ had been + V3 (Many letters had been written by him)።"
+        },
+        {
+          "en": "Negative: was not / had not been + V3; question: Was/Were + subject + V3? (did disappears).",
+          "am": "አሉታዊ፦ was not / had not been + V3፤ ጥያቄ፦ Was/Were + ባለቤት + V3? (did ይጠፋል)።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Spot the tense",
+        "am": "ጊዜውን መለየት"
+      },
+      "points": [
+        {
+          "en": "being → continuous; been → perfect; be → future/modal; is/was only → simple.",
+          "am": "being → ቀጣይ፤ been → ፍጹም፤ be → ወደፊት/ሞዳል፤ is/was ብቻ → ቀላል።"
+        },
+        {
+          "en": "Modal passive: can/must/should + be + V3.",
+          "am": "የሞዳል ተገብሮ፦ can/must/should + be + V3።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Conditionals",
+        "am": "ሁኔታዊ ዓረፍተ ነገሮች"
+      },
+      "points": [
+        {
+          "en": "Zero: If + present, present (facts): If you heat water to 100°C, it boils.",
+          "am": "ዜሮ፦ If + አሁን፣ አሁን (እውነታዎች)፦ If you heat water to 100°C, it boils።"
+        },
+        {
+          "en": "First: If + present, will + V1 (possible): If you study hard, you will pass.",
+          "am": "አንደኛ፦ If + አሁን፣ will + V1 (ሊሆን የሚችል)፦ If you study hard, you will pass።"
+        },
+        {
+          "en": "No will after if; unless = if not; comma only when the if-clause comes first.",
+          "am": "ከif በኋላ will የለም፤ unless = if not፤ if-ክፍሉ ሲቀድም ብቻ ኮማ።"
+        }
+      ]
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw1",
+      "type": "choice",
+      "question": {
+        "en": "Choose the correct passive form: \"My car ______ (repair) last week.\"",
+        "am": "ትክክለኛውን የተገብሮ ቅርጽ ምረጡ፦ \"My car ______ (repair) last week.\""
+      },
+      "tip": {
+        "en": "Past simple passive = was/were + V3. Singular → was, plural → were.",
+        "am": "ያለፈ ቀላል ተገብሮ = was/were + V3። ነጠላ → was፣ ብዙ → were።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "is repaired",
+                "am": "is repaired"
+              },
+              {
+                "en": "was repaired",
+                "am": "was repaired"
+              },
+              {
+                "en": "was repair",
+                "am": "was repair"
+              },
+              {
+                "en": "were repaired",
+                "am": "were repaired"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Past time, singular → was repaired.",
+              "am": "ያለፈ ጊዜ፣ ነጠላ → was repaired።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "was repaired",
+          "am": "was repaired"
+        }
+      }
+    },
+    {
+      "id": "hw2",
+      "type": "choice",
+      "question": {
+        "en": "Choose the correct passive form: \"This song ______ (not write) by John Lennon.\"",
+        "am": "ትክክለኛውን የተገብሮ ቅርጽ ምረጡ፦ \"This song ______ (not write) by John Lennon.\""
+      },
+      "tip": {
+        "en": "Past simple passive = was/were + V3. Singular → was, plural → were.",
+        "am": "ያለፈ ቀላል ተገብሮ = was/were + V3። ነጠላ → was፣ ብዙ → were።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "was not written",
+                "am": "was not written"
+              },
+              {
+                "en": "did not written",
+                "am": "did not written"
+              },
+              {
+                "en": "was not wrote",
+                "am": "was not wrote"
+              },
+              {
+                "en": "were not written",
+                "am": "were not written"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Negative past passive → was not written.",
+              "am": "አሉታዊ → was not written።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "was not written",
+          "am": "was not written"
+        }
+      }
+    },
+    {
+      "id": "hw3",
+      "type": "choice",
+      "question": {
+        "en": "Choose the correct passive form: \"______ (the phone / answer) by a young girl?\"",
+        "am": "ትክክለኛውን የተገብሮ ቅርጽ ምረጡ፦ \"______ (the phone / answer) by a young girl?\""
+      },
+      "tip": {
+        "en": "Past simple passive = was/were + V3. Singular → was, plural → were.",
+        "am": "ያለፈ ቀላል ተገብሮ = was/were + V3። ነጠላ → was፣ ብዙ → were።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "Did the phone answered",
+                "am": "Did the phone answered"
+              },
+              {
+                "en": "Was the phone answered",
+                "am": "Was the phone answered"
+              },
+              {
+                "en": "Was the phone answer",
+                "am": "Was the phone answer"
+              },
+              {
+                "en": "Were the phone answered",
+                "am": "Were the phone answered"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Question → Was + subject + V3.",
+              "am": "ጥያቄ → Was + ባለቤት + V3።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "Was the phone answered",
+          "am": "Was the phone answered"
+        }
+      }
+    },
+    {
+      "id": "hw4",
+      "type": "choice",
+      "question": {
+        "en": "Choose the correct passive form: \"When ______ (tennis / invent)?\"",
+        "am": "ትክክለኛውን የተገብሮ ቅርጽ ምረጡ፦ \"When ______ (tennis / invent)?\""
+      },
+      "tip": {
+        "en": "Past simple passive = was/were + V3. Singular → was, plural → were.",
+        "am": "ያለፈ ቀላል ተገብሮ = was/were + V3። ነጠላ → was፣ ብዙ → were።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "did tennis invented",
+                "am": "did tennis invented"
+              },
+              {
+                "en": "was tennis invented",
+                "am": "was tennis invented"
+              },
+              {
+                "en": "was invented tennis",
+                "am": "was invented tennis"
+              },
+              {
+                "en": "tennis was invented",
+                "am": "tennis was invented"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Wh-question → When was tennis invented?",
+              "am": "Wh-ጥያቄ → When was tennis invented?"
+            }
+          }
+        ],
+        "answer": {
+          "en": "was tennis invented",
+          "am": "was tennis invented"
+        }
+      }
+    },
+    {
+      "id": "hw5",
+      "type": "choice",
+      "question": {
+        "en": "Choose the correct passive form: \"The original building ______ (pull) down in 1965.\"",
+        "am": "ትክክለኛውን የተገብሮ ቅርጽ ምረጡ፦ \"The original building ______ (pull) down in 1965.\""
+      },
+      "tip": {
+        "en": "Past simple passive = was/were + V3. Singular → was, plural → were.",
+        "am": "ያለፈ ቀላል ተገብሮ = was/were + V3። ነጠላ → was፣ ብዙ → were።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "was pulled",
+                "am": "was pulled"
+              },
+              {
+                "en": "pulled",
+                "am": "pulled"
+              },
+              {
+                "en": "was pull",
+                "am": "was pull"
+              },
+              {
+                "en": "is pulled",
+                "am": "is pulled"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Past, singular → was pulled down.",
+              "am": "ያለፈ፣ ነጠላ → was pulled down።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "was pulled",
+          "am": "was pulled"
+        }
+      }
+    },
+    {
+      "id": "hw6",
+      "type": "choice",
+      "question": {
+        "en": "Choose the correct passive form: \"Where ______ (this pot / make)?\"",
+        "am": "ትክክለኛውን የተገብሮ ቅርጽ ምረጡ፦ \"Where ______ (this pot / make)?\""
+      },
+      "tip": {
+        "en": "Past simple passive = was/were + V3. Singular → was, plural → were.",
+        "am": "ያለፈ ቀላል ተገብሮ = was/were + V3። ነጠላ → was፣ ብዙ → were።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "was this pot made",
+                "am": "was this pot made"
+              },
+              {
+                "en": "did this pot make",
+                "am": "did this pot make"
+              },
+              {
+                "en": "was made this pot",
+                "am": "was made this pot"
+              },
+              {
+                "en": "this pot was made",
+                "am": "this pot was made"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Where + was + subject + V3.",
+              "am": "Where + was + ባለቤት + V3።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "was this pot made",
+          "am": "was this pot made"
+        }
+      }
+    },
+    {
+      "id": "hw7",
+      "type": "choice",
+      "question": {
+        "en": "Change into the passive: \"They were not helping her.\"",
+        "am": "ወደ ተገብሮ ቀይሩ፦ \"They were not helping her.\""
+      },
+      "tip": {
+        "en": "Keep the tense: past simple → was/were + V3; past continuous → was/were being + V3; past perfect → had been + V3.",
+        "am": "ጊዜውን ጠብቁ፦ ያለፈ ቀላል → was/were + V3፤ ያለፈ ቀጣይ → was/were being + V3፤ ያለፈ ፍጹም → had been + V3።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "She was not helped by them.",
+                "am": "She was not helped by them."
+              },
+              {
+                "en": "She was not being helped by them.",
+                "am": "She was not being helped by them."
+              },
+              {
+                "en": "She had not been helped by them.",
+                "am": "She had not been helped by them."
+              },
+              {
+                "en": "She were not being helped by them.",
+                "am": "She were not being helped by them."
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Past continuous → was not being + V3; she → was.",
+              "am": "ያለፈ ቀጣይ → was not being + V3።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "She was not being helped by them.",
+          "am": "She was not being helped by them."
+        }
+      }
+    },
+    {
+      "id": "hw8",
+      "type": "choice",
+      "question": {
+        "en": "Change into the passive: \"Was he calling me last night?\"",
+        "am": "ወደ ተገብሮ ቀይሩ፦ \"Was he calling me last night?\""
+      },
+      "tip": {
+        "en": "Keep the tense: past simple → was/were + V3; past continuous → was/were being + V3; past perfect → had been + V3.",
+        "am": "ጊዜውን ጠብቁ፦ ያለፈ ቀላል → was/were + V3፤ ያለፈ ቀጣይ → was/were being + V3፤ ያለፈ ፍጹም → had been + V3።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "Was I being called by him last night?",
+                "am": "Was I being called by him last night?"
+              },
+              {
+                "en": "Was I called by him last night?",
+                "am": "Was I called by him last night?"
+              },
+              {
+                "en": "Were I being called by him last night?",
+                "am": "Were I being called by him last night?"
+              },
+              {
+                "en": "Did I being called by him last night?",
+                "am": "Did I being called by him last night?"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Question in past continuous → Was + I + being + V3.",
+              "am": "ያለፈ ቀጣይ ጥያቄ → Was + I + being + V3።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "Was I being called by him last night?",
+          "am": "Was I being called by him last night?"
+        }
+      }
+    },
+    {
+      "id": "hw9",
+      "type": "choice",
+      "question": {
+        "en": "Change into the passive: \"Thomas Edison invented the electric light bulb.\"",
+        "am": "ወደ ተገብሮ ቀይሩ፦ \"Thomas Edison invented the electric light bulb.\""
+      },
+      "tip": {
+        "en": "Keep the tense: past simple → was/were + V3; past continuous → was/were being + V3; past perfect → had been + V3.",
+        "am": "ጊዜውን ጠብቁ፦ ያለፈ ቀላል → was/were + V3፤ ያለፈ ቀጣይ → was/were being + V3፤ ያለፈ ፍጹም → had been + V3።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "The electric light bulb is invented by Thomas Edison.",
+                "am": "The electric light bulb is invented by Thomas Edison."
+              },
+              {
+                "en": "The electric light bulb was invented by Thomas Edison.",
+                "am": "The electric light bulb was invented by Thomas Edison."
+              },
+              {
+                "en": "The electric light bulb was being invented by Thomas Edison.",
+                "am": "The electric light bulb was being invented by Thomas Edison."
+              },
+              {
+                "en": "The electric light bulb had invented by Thomas Edison.",
+                "am": "The electric light bulb had invented by Thomas Edison."
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Simple past → was + V3.",
+              "am": "ያለፈ ቀላል → was + V3።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "The electric light bulb was invented by Thomas Edison.",
+          "am": "The electric light bulb was invented by Thomas Edison."
+        }
+      }
+    },
+    {
+      "id": "hw10",
+      "type": "choice",
+      "question": {
+        "en": "Change into the passive: \"Someone painted the office last week.\"",
+        "am": "ወደ ተገብሮ ቀይሩ፦ \"Someone painted the office last week.\""
+      },
+      "tip": {
+        "en": "Keep the tense: past simple → was/were + V3; past continuous → was/were being + V3; past perfect → had been + V3.",
+        "am": "ጊዜውን ጠብቁ፦ ያለፈ ቀላል → was/were + V3፤ ያለፈ ቀጣይ → was/were being + V3፤ ያለፈ ፍጹም → had been + V3።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "The office was painted last week.",
+                "am": "The office was painted last week."
+              },
+              {
+                "en": "The office was painted by someone last week by.",
+                "am": "The office was painted by someone last week by."
+              },
+              {
+                "en": "The office is painted last week.",
+                "am": "The office is painted last week."
+              },
+              {
+                "en": "The office painted last week.",
+                "am": "The office painted last week."
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Simple past → was painted; \"someone\" is dropped (unknown agent).",
+              "am": "ያለፈ ቀላል → was painted፤ \"someone\" ይቀራል።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "The office was painted last week.",
+          "am": "The office was painted last week."
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Grammar: The Past Passive and Conditionals (Zero and First)",
+      "am": "ፈተና፦ ሰዋስው፦ ያለፈ ጊዜ ተገብሮና ሁኔታዊ ዓረፍተ ነገሮች (ዜሮና አንደኛ)"
+    },
+    "description": {
+      "en": "National-exam style: choose the best answer (A–D).",
+      "am": "የብሔራዊ ፈተና ዓይነት፦ ትክክለኛውን መልስ (A–D) ምረጡ።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "Active: \"Shakespeare wrote King Lear.\" Passive: ...",
+          "am": "Active: \"Shakespeare wrote King Lear.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "King Lear is written by Shakespeare.",
+            "am": "King Lear is written by Shakespeare."
+          },
+          {
+            "en": "King Lear was written by Shakespeare.",
+            "am": "King Lear was written by Shakespeare."
+          },
+          {
+            "en": "King Lear was wrote by Shakespeare.",
+            "am": "King Lear was wrote by Shakespeare."
+          },
+          {
+            "en": "King Lear had written by Shakespeare.",
+            "am": "King Lear had written by Shakespeare."
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Simple past → was + V3 (written).",
+          "am": "ያለፈ ቀላል → was + V3 (written)።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The match _____ because of the rain.\"",
+          "am": "\"The match _____ because of the rain.\""
+        },
+        "options": [
+          {
+            "en": "cancelled",
+            "am": "cancelled"
+          },
+          {
+            "en": "was cancelled",
+            "am": "was cancelled"
+          },
+          {
+            "en": "were cancelled",
+            "am": "were cancelled"
+          },
+          {
+            "en": "is cancel",
+            "am": "is cancel"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "The match received the action; past; singular → was cancelled.",
+          "am": "ጨዋታው ድርጊቱን ተቀብሏል → was cancelled።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"They didn't pay me much for that job.\" Passive: ...",
+          "am": "Active: \"They didn't pay me much for that job.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "I didn't paid much for that job.",
+            "am": "I didn't paid much for that job."
+          },
+          {
+            "en": "I wasn't paid much for that job.",
+            "am": "I wasn't paid much for that job."
+          },
+          {
+            "en": "Me was not paid much for that job.",
+            "am": "Me was not paid much for that job."
+          },
+          {
+            "en": "I weren't paid much for that job.",
+            "am": "I weren't paid much for that job."
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Negative simple past passive: was not + V3; me → I.",
+          "am": "አሉታዊ፦ was not + V3፤ me → I።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"These houses _____ in 1950.\"",
+          "am": "\"These houses _____ in 1950.\""
+        },
+        "options": [
+          {
+            "en": "was built",
+            "am": "was built"
+          },
+          {
+            "en": "were built",
+            "am": "were built"
+          },
+          {
+            "en": "built",
+            "am": "built"
+          },
+          {
+            "en": "were build",
+            "am": "were build"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Plural (houses) → were + V3.",
+          "am": "ብዙ ቁጥር (houses) → were + V3።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"My parents were watching that movie.\" Passive: ...",
+          "am": "Active: \"My parents were watching that movie.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "That movie was being watched by my parents.",
+            "am": "That movie was being watched by my parents."
+          },
+          {
+            "en": "That movie was watched by my parents.",
+            "am": "That movie was watched by my parents."
+          },
+          {
+            "en": "That movie had been watched by my parents.",
+            "am": "That movie had been watched by my parents."
+          },
+          {
+            "en": "That movie were being watched by my parents.",
+            "am": "That movie were being watched by my parents."
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Past continuous → was being + V3.",
+          "am": "ያለፈ ቀጣይ → was being + V3።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"Jon was editing my video yesterday.\" Passive: ...",
+          "am": "Active: \"Jon was editing my video yesterday.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "My video was edited by Jon yesterday.",
+            "am": "My video was edited by Jon yesterday."
+          },
+          {
+            "en": "My video had been edited by Jon yesterday.",
+            "am": "My video had been edited by Jon yesterday."
+          },
+          {
+            "en": "My video is being edited by Jon yesterday.",
+            "am": "My video is being edited by Jon yesterday."
+          },
+          {
+            "en": "My video was being edited by Jon yesterday.",
+            "am": "My video was being edited by Jon yesterday."
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Keep the continuous: was being edited.",
+          "am": "ቀጣዩን ጠብቁ፦ was being edited።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"He had written many letters.\" Passive: ...",
+          "am": "Active: \"He had written many letters.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "Many letters had been written by him.",
+            "am": "Many letters had been written by him."
+          },
+          {
+            "en": "Many letters were written by him.",
+            "am": "Many letters were written by him."
+          },
+          {
+            "en": "Many letters had written by him.",
+            "am": "Many letters had written by him."
+          },
+          {
+            "en": "Many letters have been written by him.",
+            "am": "Many letters have been written by him."
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Past perfect → had been + V3.",
+          "am": "ያለፈ ፍጹም → had been + V3።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"When we arrived, the food _____ already _____.\"",
+          "am": "\"When we arrived, the food _____ already _____.\""
+        },
+        "options": [
+          {
+            "en": "had / been eaten",
+            "am": "had / been eaten"
+          },
+          {
+            "en": "has / been eaten",
+            "am": "has / been eaten"
+          },
+          {
+            "en": "was / being eaten",
+            "am": "was / being eaten"
+          },
+          {
+            "en": "had / eaten",
+            "am": "had / eaten"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Finished before another past action → past perfect passive: had already been eaten.",
+          "am": "ከሌላ ያለፈ ድርጊት በፊት የተጠናቀቀ → had already been eaten።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The bridge was being built when the flood came.\" The tense of the passive is ...",
+          "am": "የተገብሮው ጊዜ ..."
+        },
+        "options": [
+          {
+            "en": "simple past",
+            "am": "simple past"
+          },
+          {
+            "en": "present perfect",
+            "am": "present perfect"
+          },
+          {
+            "en": "past perfect",
+            "am": "past perfect"
+          },
+          {
+            "en": "past continuous",
+            "am": "past continuous"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "was + being + V3 = past continuous passive.",
+          "am": "was + being + V3 = ያለፈ ቀጣይ ተገብሮ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The results _____ tomorrow.\"",
+          "am": "\"The results _____ tomorrow.\""
+        },
+        "options": [
+          {
+            "en": "will announce",
+            "am": "will announce"
+          },
+          {
+            "en": "are announced yesterday",
+            "am": "are announced yesterday"
+          },
+          {
+            "en": "will be announced",
+            "am": "will be announced"
+          },
+          {
+            "en": "will being announced",
+            "am": "will being announced"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Future passive: will be + V3.",
+          "am": "የወደፊት ተገብሮ፦ will be + V3።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Mobile phones must _____ off during the exam.\"",
+          "am": "\"Mobile phones must _____ off during the exam.\""
+        },
+        "options": [
+          {
+            "en": "be switched",
+            "am": "be switched"
+          },
+          {
+            "en": "switch",
+            "am": "switch"
+          },
+          {
+            "en": "been switched",
+            "am": "been switched"
+          },
+          {
+            "en": "switched",
+            "am": "switched"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Modal passive: must + be + V3.",
+          "am": "የሞዳል ተገብሮ፦ must + be + V3።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which sentence is in the PASSIVE voice?",
+          "am": "በተገብሮ ያለው ዓረፍተ ነገር የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "The police caught the thief.",
+            "am": "The police caught the thief."
+          },
+          {
+            "en": "The thief was caught by the police.",
+            "am": "The thief was caught by the police."
+          },
+          {
+            "en": "The thief ran away.",
+            "am": "The thief ran away."
+          },
+          {
+            "en": "The police were running.",
+            "am": "The police were running."
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "was + V3 (caught) + by → passive.",
+          "am": "was + V3 + by → ተገብሮ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Zero conditional: \"If you heat ice, it _____.\"",
+          "am": "Zero conditional: \"If you heat ice, it _____.\""
+        },
+        "options": [
+          {
+            "en": "melts",
+            "am": "melts"
+          },
+          {
+            "en": "will melt",
+            "am": "will melt"
+          },
+          {
+            "en": "melted",
+            "am": "melted"
+          },
+          {
+            "en": "would melt",
+            "am": "would melt"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "General truth → If + present, present: it melts.",
+          "am": "አጠቃላይ እውነት → If + አሁን፣ አሁን፦ it melts።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"If you study hard, you _____ the test.\"",
+          "am": "\"If you study hard, you _____ the test.\""
+        },
+        "options": [
+          {
+            "en": "pass",
+            "am": "pass"
+          },
+          {
+            "en": "will pass",
+            "am": "will pass"
+          },
+          {
+            "en": "passed",
+            "am": "passed"
+          },
+          {
+            "en": "would passed",
+            "am": "would passed"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "First conditional → will + V1.",
+          "am": "አንደኛ ሁኔታዊ → will + V1።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Choose the correct sentence.",
+          "am": "ትክክለኛውን ዓረፍተ ነገር ምረጡ።"
+        },
+        "options": [
+          {
+            "en": "If it will rain, we will stay home.",
+            "am": "If it will rain, we will stay home."
+          },
+          {
+            "en": "If it rained, we will stay home.",
+            "am": "If it rained, we will stay home."
+          },
+          {
+            "en": "If it rains, we stayed home.",
+            "am": "If it rains, we stayed home."
+          },
+          {
+            "en": "If it rains, we will stay home.",
+            "am": "If it rains, we will stay home."
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "No \"will\" in the if-clause: If it rains, ... will ...",
+          "am": "በif-ክፍሉ will የለም።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"_____ you hurry, you will miss the bus.\"",
+          "am": "\"_____ you hurry, you will miss the bus.\""
+        },
+        "options": [
+          {
+            "en": "Unless",
+            "am": "Unless"
+          },
+          {
+            "en": "If",
+            "am": "If"
+          },
+          {
+            "en": "When",
+            "am": "When"
+          },
+          {
+            "en": "Because",
+            "am": "Because"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Unless = if not: if you don't hurry, you will miss the bus.",
+          "am": "Unless = if not።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which sentence is a ZERO conditional?",
+          "am": "ዜሮ ሁኔታዊ የሆነው የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "If I see him, I will tell him.",
+            "am": "If I see him, I will tell him."
+          },
+          {
+            "en": "If she calls, I will answer.",
+            "am": "If she calls, I will answer."
+          },
+          {
+            "en": "If you come, we will go together.",
+            "am": "If you come, we will go together."
+          },
+          {
+            "en": "If the temperature drops to 0°C, water turns into ice.",
+            "am": "If the temperature drops to 0°C, water turns into ice."
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "It is a scientific fact with present + present.",
+          "am": "አሁን + አሁን ያለው ሳይንሳዊ እውነታ ነው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Where is the comma correct?",
+          "am": "ኮማው የት ትክክል ነው?"
+        },
+        "options": [
+          {
+            "en": "Water boils, if you heat it to 100°C.",
+            "am": "Water boils, if you heat it to 100°C."
+          },
+          {
+            "en": "If you heat water, to 100°C it boils.",
+            "am": "If you heat water, to 100°C it boils."
+          },
+          {
+            "en": "If, you heat water to 100°C it boils.",
+            "am": "If, you heat water to 100°C it boils."
+          },
+          {
+            "en": "If you heat water to 100°C, it boils.",
+            "am": "If you heat water to 100°C, it boils."
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Comma after the if-clause when it comes first.",
+          "am": "if-ክፍሉ ሲቀድም ከእሱ በኋላ ኮማ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"If drivers _____ the rules, fewer people will die on the roads.\"",
+          "am": "\"If drivers _____ the rules, fewer people will die on the roads.\""
+        },
+        "options": [
+          {
+            "en": "respecting",
+            "am": "respecting"
+          },
+          {
+            "en": "will respect",
+            "am": "will respect"
+          },
+          {
+            "en": "respected",
+            "am": "respected"
+          },
+          {
+            "en": "respect",
+            "am": "respect"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "If-clause of the first conditional → present simple: respect.",
+          "am": "የአንደኛ ሁኔታዊ if-ክፍል → present simple፦ respect።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"Several people had seen the accident.\" Passive: ...",
+          "am": "Active: \"Several people had seen the accident.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "The accident had been seen by several people.",
+            "am": "The accident had been seen by several people."
+          },
+          {
+            "en": "The accident was seen by several people.",
+            "am": "The accident was seen by several people."
+          },
+          {
+            "en": "The accident has been seen by several people.",
+            "am": "The accident has been seen by several people."
+          },
+          {
+            "en": "The accident had seen by several people.",
+            "am": "The accident had seen by several people."
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Past perfect → had been + V3.",
+          "am": "ያለፈ ፍጹም → had been + V3።"
+        },
+        "needs_calculation": false
+      }
+    ]
+  }
+}

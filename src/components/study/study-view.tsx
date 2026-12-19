@@ -19,6 +19,7 @@ import { BiText } from "@/components/study/text";
 import { GlossaryProvider } from "@/components/study/glossary";
 import { LearnMode } from "@/components/study/learn-mode";
 import { Tutor } from "@/components/tutor/tutor";
+import { ReadAloud } from "@/components/study/read-aloud";
 import { useSiteSettings } from "@/components/site-settings";
 
 // Homework (answer tools, scratchpad, calculator) is only downloaded when its tab is opened.
@@ -132,6 +133,8 @@ export function StudyView({
   // Rem (AI tutor): only on the notes and Main Topics, never in the quiz or on the finished screen.
   const tutorHidden = tab === "quiz" || tab === "homework" || quizRunning || (tab === "notes" && mode === "learn" && learnFinished);
   const tutorView = tab === "topics" ? "topics" : mode === "learn" ? "learn" : "all";
+  // Read aloud: on the notes and Main Topics (same places as Rem), with something to read.
+  const readAloudShown = !tutorHidden && (tab === "topics" ? mainTopics.length > 0 : sections.length > 0);
 
   const openTab = (to: Tab) => {
     setTab(to);
@@ -241,7 +244,10 @@ export function StudyView({
             )}
           </AnimatePresence>
           <div className="flex items-center gap-2">
-            <span className={`hidden text-xs text-faint lg:inline ${amUi}`}>{t(locale, "notesLanguage")}</span>
+            {readAloudShown && (
+              <ReadAloud view={tutorView} part={tutorPart} sections={sections} topics={mainTopics} lang={lang} locale={locale} />
+            )}
+            <span className={`hidden text-xs text-faint lg:ml-1 lg:inline ${amUi}`}>{t(locale, "notesLanguage")}</span>
             <LanguageToggle lang={lang} onChange={setLang} />
           </div>
         </div>
@@ -394,7 +400,7 @@ export function ReadAll({
     <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_220px]">
       <div className="min-w-0">
         {sections.map((s, i) => (
-          <section key={s.id} id={`part-${i + 1}`} className="mx-auto max-w-[65ch] scroll-mt-40 border-b border-line pb-10 not-first:pt-10 last:border-b-0">
+          <section key={s.id} id={`part-${i + 1}`} data-speak-part={i} className="mx-auto max-w-[65ch] scroll-mt-40 border-b border-line pb-10 not-first:pt-10 last:border-b-0">
             <h2 className="flex items-center gap-3">
               <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent">
                 <SectionIcon name={s.icon} />
@@ -403,7 +409,7 @@ export function ReadAll({
                 <BiText value={{ en: s.title_en, am: s.title_am }} lang={lang} single />
               </span>
             </h2>
-            <div className="mt-6">
+            <div className="mt-6" data-speak-blocks>
               {s.blocks.map((b, j) => (
                 <NoteBlock key={j} block={b} lang={lang} />
               ))}

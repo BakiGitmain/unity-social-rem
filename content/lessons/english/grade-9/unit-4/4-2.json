@@ -1,0 +1,1373 @@
+{
+  "subject": "english",
+  "grade": 9,
+  "unit": {
+    "number": 4,
+    "slug": "unit-4",
+    "label": {
+      "en": "Unit Four",
+      "am": "ምዕራፍ አራት"
+    },
+    "title": {
+      "en": "Artificial Intelligence",
+      "am": "ሰው ሠራሽ አስተውሎት (Artificial Intelligence)"
+    },
+    "description": {
+      "en": "Pronunciation, so and neither, apologizing, a reading on new technologies and jobs, collocations, phrasal verbs and the past passive.",
+      "am": "አነባበብ፣ so እና neither፣ ይቅርታ መጠየቅ፣ ስለ አዳዲስ ቴክኖሎጂዎችና ሥራ ንባብ፣ ተጓዳኝ ቃላት፣ ሐረጋዊ ግሶችና ያለፈ ጊዜ ተገብሮ።"
+    }
+  },
+  "lesson": {
+    "code": "4.2",
+    "slug": "4-2",
+    "sort_order": 2,
+    "minutes": 14,
+    "section": {
+      "code": "4.2",
+      "title": {
+        "en": "Reading: The Impact of New Technologies on the Labour Market",
+        "am": "ንባብ፦ አዳዲስ ቴክኖሎጂዎች በሥራ ገበያ ላይ ያላቸው ተጽዕኖ"
+      }
+    },
+    "title": {
+      "en": "Reading: The Impact of New Technologies on the Labour Market",
+      "am": "ንባብ፦ አዳዲስ ቴክኖሎጂዎች በሥራ ገበያ ላይ ያላቸው ተጽዕኖ"
+    },
+    "summary": {
+      "en": "Read the module text about AI, robots and jobs; practise main ideas, details, inference, reference words (they, others, it) and words in context (prospects, sustained, disruptions, polarization, induced, allocation, inclusive).",
+      "am": "ስለ AI፣ ሮቦቶችና ሥራ የሚያወራውን ጽሑፍ ማንበብ፤ ዋና ሐሳብ፣ ዝርዝር፣ ግምት፣ አመልካች ቃላት (they፣ others፣ it) እና የቃላት ትርጉም በዐውድ መለማመድ።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Reading skills for this text",
+        "am": "ለዚህ ጽሑፍ የንባብ ክህሎቶች"
+      },
+      "icon": "scan-search",
+      "blocks": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "target",
+              "title": {
+                "en": "Main idea",
+                "am": "ዋና ሐሳብ"
+              },
+              "text": {
+                "en": "What the whole paragraph is about, usually in the first sentence.",
+                "am": "አንቀጹ በሙሉ ስለምን እንደሆነ፤ ብዙ ጊዜ በመጀመሪያው ዓረፍተ ነገር።"
+              }
+            },
+            {
+              "icon": "lightbulb",
+              "title": {
+                "en": "Inference",
+                "am": "ግምት (Inference)"
+              },
+              "text": {
+                "en": "**Inference** means understanding what the writer suggests but does not say directly.",
+                "am": "**ግምት (inference)** ጸሐፊው በቀጥታ ሳይናገር የሚጠቁመውን መረዳት ነው።"
+              }
+            },
+            {
+              "icon": "route",
+              "title": {
+                "en": "Referencing",
+                "am": "ማመላከት (Referencing)"
+              },
+              "text": {
+                "en": "Pronouns like **they, it, others, this** point back to a noun used before. This is called **reference**.",
+                "am": "እንደ **they፣ it፣ others፣ this** ያሉ ተውላጠ ስሞች ቀደም ብሎ ወደተጠቀሰ ስም ይመለሳሉ። ይህ **reference** ይባላል።"
+              }
+            },
+            {
+              "icon": "eye",
+              "title": {
+                "en": "Writer's view",
+                "am": "የጸሐፊው አመለካከት"
+              },
+              "text": {
+                "en": "Is the writer positive, negative or neutral? Look for one-sided or balanced ideas.",
+                "am": "ጸሐፊው አዎንታዊ፣ አሉታዊ ወይስ ገለልተኛ ነው? አንድ ወገን ወይም ሚዛናዊ ሐሳቦችን ፈልጉ።"
+              }
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Connectors guide you",
+            "am": "ማያያዣዎች ይመሩዋችኋል"
+          },
+          "text": {
+            "en": "This text often starts paragraphs with **However**. It means the next idea is DIFFERENT from the one before: danger → benefit → problems → concerns.",
+            "am": "ይህ ጽሑፍ አንቀጾችን ብዙ ጊዜ በ**However** ይጀምራል። ቀጣዩ ሐሳብ ከቀደመው የተለየ መሆኑን ያሳያል፦ አደጋ → ጥቅም → ችግሮች → ስጋቶች።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The text: paragraphs 1–2",
+        "am": "ጽሑፉ፦ አንቀጽ 1–2"
+      },
+      "icon": "factory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 1.** New technologies, such as automation, artificial intelligence and industrial robots, are often seen as a real danger for existing jobs and also for future job-creation **prospects**. There is a perception that **they** will make work redundant and lead to massive job destruction.",
+            "am": "**አንቀጽ 1.** New technologies, such as automation, artificial intelligence and industrial robots, are often seen as a real danger for existing jobs and also for future job-creation **prospects**. There is a perception that **they** will make work redundant and lead to massive job destruction.\n\n(ማጠቃለያ፦ አውቶሜሽን፣ AI እና ሮቦቶች ለአሁኑ ሥራዎችና ለወደፊት የሥራ ዕድሎች አደጋ ተደርገው ይታያሉ፤ ሥራን አላስፈላጊ አድርገው ብዙ ሥራ ያጠፋሉ የሚል ግንዛቤ አለ።)"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 2.** However, **others** believe that automation, like previous technological waves, will increase the demand for labor in other sectors and create new jobs that did not exist in the past, and therefore lead to higher wages and improvements in the standards of living. It is important to note that technological advances have historically increased productivity, generated **sustained** increases in living standards and created more jobs than they have destroyed.",
+            "am": "**አንቀጽ 2.** However, **others** believe that automation, like previous technological waves, will increase the demand for labor in other sectors and create new jobs that did not exist in the past, and therefore lead to higher wages and improvements in the standards of living. It is important to note that technological advances have historically increased productivity, generated **sustained** increases in living standards and created more jobs than they have destroyed.\n\n(ማጠቃለያ፦ ሌሎች ግን አውቶሜሽን እንደ ቀደሙት የቴክኖሎጂ ማዕበሎች በሌሎች ዘርፎች የሰው ኃይል ፍላጎትን ይጨምራል፣ አዳዲስ ሥራዎችን ይፈጥራል፣ ደመወዝና የኑሮ ደረጃን ያሻሽላል ብለው ያምናሉ። በታሪክ ቴክኖሎጂ ካጠፋው በላይ ሥራ ፈጥሯል።)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The text: paragraphs 3–4",
+        "am": "ጽሑፉ፦ አንቀጽ 3–4"
+      },
+      "icon": "layers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 3.** However, this progress has sometimes been accompanied, especially during the transition period, by several **disruptions**, particularly in the labour market. Indeed, technology has brought about profound structural economic change, creating new jobs and sectors, while destroying and modifying **others**, with major consequences for certain categories of the population, especially low-skilled workers. Ongoing technological advances offer new prospects for higher productivity and economic growth.",
+            "am": "**አንቀጽ 3.** However, this progress has sometimes been accompanied, especially during the transition period, by several **disruptions**, particularly in the labour market. Indeed, technology has brought about profound structural economic change, creating new jobs and sectors, while destroying and modifying **others**, with major consequences for certain categories of the population, especially low-skilled workers. Ongoing technological advances offer new prospects for higher productivity and economic growth.\n\n(ማጠቃለያ፦ ይህ እድገት በሽግግሩ ወቅት በሥራ ገበያ ላይ መስተጓጎል አምጥቷል፤ አዳዲስ ሥራዎችን ሲፈጥር ሌሎችን አጥፍቷል ወይም ቀይሯል፤ በተለይ ዝቅተኛ ክህሎት ያላቸውን ሠራተኞች ጎድቷል።)"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 4.** However, **they** are also accompanied by growing concerns about their future impact on the workforce, especially in the current context of high and rising levels of inequality and **polarization** in the labour market. It should be noted that we have experienced in the past both an increase in incomes and a stable labor share because of other technological changes that have generated new tasks for labour and, thus, offset the job losses **induced** by automation.",
+            "am": "**አንቀጽ 4.** However, **they** are also accompanied by growing concerns about their future impact on the workforce, especially in the current context of high and rising levels of inequality and **polarization** in the labour market. It should be noted that we have experienced in the past both an increase in incomes and a stable labor share because of other technological changes that have generated new tasks for labour and, thus, offset the job losses **induced** by automation.\n\n(ማጠቃለያ፦ ቴክኖሎጂው በሥራ ኃይሉ ላይ ስላለው የወደፊት ተጽዕኖ ስጋት አለ፤ በተለይ እኩልነት ማጣትና ክፍፍል እየጨመረ ባለበት ጊዜ። ቀደም ሲል ግን አዳዲስ ተግባራት በአውቶሜሽን የጠፉትን ሥራዎች አካክሰዋል።)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The text: paragraph 5",
+        "am": "ጽሑፉ፦ አንቀጽ 5"
+      },
+      "icon": "landmark",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 5.** The future of work will certainly depend on how artificial intelligence (AI), robots, and automation impact the **allocation** of tasks to labour and capital. **It** will also depend on the preparation and measures taken by governments, in particular, for effectively supporting the population during this transition, to ensure that new technologies are **inclusive** and beneficial to all social categories of society.",
+            "am": "**አንቀጽ 5.** The future of work will certainly depend on how artificial intelligence (AI), robots, and automation impact the **allocation** of tasks to labour and capital. **It** will also depend on the preparation and measures taken by governments, in particular, for effectively supporting the population during this transition, to ensure that new technologies are **inclusive** and beneficial to all social categories of society.\n\n(ማጠቃለያ፦ የሥራ የወደፊት ዕጣ AI፣ ሮቦቶችና አውቶሜሽን ተግባራትን ለሰው ኃይልና ለካፒታል እንዴት እንደሚያከፋፍሉ፣ እንዲሁም መንግሥታት ሕዝቡን ለመደገፍ በሚወስዷቸው እርምጃዎች ላይ ይመሠረታል፤ ቴክኖሎጂ ሁሉን አቀፍ መሆን አለበት።)"
+          }
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "The future of work depends on two things",
+            "am": "የሥራ የወደፊት ዕጣ በሁለት ነገሮች ላይ ይመሠረታል"
+          },
+          "text": {
+            "en": "1) how AI, robots and automation affect the **allocation** of tasks to labour and capital; 2) the preparation and measures taken by governments to support people during the transition.",
+            "am": "1) AI፣ ሮቦቶችና አውቶሜሽን ተግባራትን ለሰው ኃይልና ለካፒታል በማከፋፈል (**allocation**) ላይ የሚያመጡት ተጽዕኖ፤ 2) በሽግግሩ ወቅት ሕዝቡን ለመደገፍ መንግሥታት የሚያደርጉት ዝግጅትና እርምጃ።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Words in context",
+        "am": "ቃላት በዐውድ"
+      },
+      "icon": "book-text",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Word",
+              "am": "ቃል"
+            },
+            {
+              "en": "Meaning in the text",
+              "am": "በጽሑፉ ውስጥ ትርጉም"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "prospects (P1)",
+                "am": "prospects (P1)"
+              },
+              {
+                "en": "chances or possibilities for the future",
+                "am": "የወደፊት ዕድሎች"
+              }
+            ],
+            [
+              {
+                "en": "sustained (P2)",
+                "am": "sustained (P2)"
+              },
+              {
+                "en": "continuing for a long time",
+                "am": "ለረጅም ጊዜ የቀጠለ"
+              }
+            ],
+            [
+              {
+                "en": "disruptions (P3)",
+                "am": "disruptions (P3)"
+              },
+              {
+                "en": "problems that stop something working normally",
+                "am": "መደበኛ ሥራን የሚያስተጓጉሉ ችግሮች"
+              }
+            ],
+            [
+              {
+                "en": "polarization (P4)",
+                "am": "polarization (P4)"
+              },
+              {
+                "en": "division into two opposite groups (e.g. high-skilled vs low-skilled)",
+                "am": "ወደ ሁለት ተቃራኒ ቡድኖች መከፋፈል"
+              }
+            ],
+            [
+              {
+                "en": "induced (P4)",
+                "am": "induced (P4)"
+              },
+              {
+                "en": "caused, brought about",
+                "am": "የተፈጠረ፣ የመጣ"
+              }
+            ],
+            [
+              {
+                "en": "allocation (P5)",
+                "am": "allocation (P5)"
+              },
+              {
+                "en": "sharing out, distribution",
+                "am": "ማከፋፈል"
+              }
+            ],
+            [
+              {
+                "en": "inclusive (P5)",
+                "am": "inclusive (P5)"
+              },
+              {
+                "en": "including everyone, leaving no group out",
+                "am": "ሁሉን አቀፍ"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Also useful",
+            "am": "ተጨማሪ ጠቃሚ ቃላት"
+          },
+          "text": {
+            "en": "**redundant** = no longer needed. **automation** = machines doing work that people did. **low-skilled workers** = workers without special training.",
+            "am": "**redundant** = ከእንግዲህ የማያስፈልግ። **automation** = ሰዎች የሚሠሩትን ሥራ ማሽኖች መሥራት። **low-skilled workers** = ልዩ ሥልጠና የሌላቸው ሠራተኞች።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Reference, main ideas and the writer's view",
+        "am": "ማመላከት፣ ዋና ሐሳቦችና የጸሐፊው አመለካከት"
+      },
+      "icon": "list-checks",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Word",
+              "am": "ቃል"
+            },
+            {
+              "en": "Refers to",
+              "am": "የሚያመለክተው"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "they (P1)",
+                "am": "they (P1)"
+              },
+              {
+                "en": "new technologies (automation, AI, robots)",
+                "am": "አዳዲስ ቴክኖሎጂዎች"
+              }
+            ],
+            [
+              {
+                "en": "others (P2)",
+                "am": "others (P2)"
+              },
+              {
+                "en": "other people (who have a different opinion)",
+                "am": "ሌሎች ሰዎች (የተለየ አስተያየት ያላቸው)"
+              }
+            ],
+            [
+              {
+                "en": "others (P3)",
+                "am": "others (P3)"
+              },
+              {
+                "en": "other jobs and sectors",
+                "am": "ሌሎች ሥራዎችና ዘርፎች"
+              }
+            ],
+            [
+              {
+                "en": "they (P4)",
+                "am": "they (P4)"
+              },
+              {
+                "en": "ongoing technological advances",
+                "am": "ቀጣይ የቴክኖሎጂ እድገቶች"
+              }
+            ],
+            [
+              {
+                "en": "It (P5)",
+                "am": "It (P5)"
+              },
+              {
+                "en": "the future of work",
+                "am": "የሥራ የወደፊት ዕጣ"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "View and text type",
+            "am": "አመለካከትና የጽሑፍ ዓይነት"
+          },
+          "text": {
+            "en": "The writer gives BOTH sides (dangers and benefits), so the view is **neutral**. The text explains a topic with facts, so it is **expository**. Main idea of the whole text: new technologies can destroy some jobs but also create new ones; governments must make the change fair for everyone.",
+            "am": "ጸሐፊው ሁለቱንም ወገኖች (አደጋና ጥቅም) ያቀርባል፤ ስለዚህ አመለካከቱ **ገለልተኛ (neutral)** ነው። ጽሑፉ ርዕሱን በእውነታ ያብራራል፤ ስለዚህ **ገላጭ (expository)** ነው። የጽሑፉ ዋና ሐሳብ፦ አዳዲስ ቴክኖሎጂዎች አንዳንድ ሥራዎችን ሊያጠፉ ቢችሉም አዳዲሶችንም ይፈጥራሉ፤ መንግሥታት ለውጡን ለሁሉም ፍትሐዊ ማድረግ አለባቸው።"
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "prospects",
+        "am": "የወደፊት ዕድሎች"
+      },
+      "definition": {
+        "en": "Chances or possibilities for the future.",
+        "am": "የወደፊት ዕድሎች ወይም ዕድሎች።"
+      }
+    },
+    {
+      "term": {
+        "en": "sustained",
+        "am": "ቀጣይ"
+      },
+      "definition": {
+        "en": "Continuing for a long time.",
+        "am": "ለረጅም ጊዜ የሚቀጥል።"
+      }
+    },
+    {
+      "term": {
+        "en": "disruptions",
+        "am": "መስተጓጎሎች"
+      },
+      "definition": {
+        "en": "Problems that stop something from working normally.",
+        "am": "አንድ ነገር በመደበኛ እንዳይሠራ የሚያደርጉ ችግሮች።"
+      }
+    },
+    {
+      "term": {
+        "en": "polarization",
+        "am": "ክፍፍል"
+      },
+      "definition": {
+        "en": "Division into two opposite groups.",
+        "am": "ወደ ሁለት ተቃራኒ ቡድኖች መከፋፈል።"
+      }
+    },
+    {
+      "term": {
+        "en": "allocation",
+        "am": "ማከፋፈል"
+      },
+      "definition": {
+        "en": "The sharing out or distribution of something.",
+        "am": "አንድን ነገር ማከፋፈል ወይም መመደብ።"
+      }
+    },
+    {
+      "term": {
+        "en": "inclusive",
+        "am": "ሁሉን አቀፍ"
+      },
+      "definition": {
+        "en": "Including everyone; leaving no group out.",
+        "am": "ሁሉንም የሚያካትት፤ ማንንም የማይተው።"
+      }
+    },
+    {
+      "term": {
+        "en": "inference",
+        "am": "ግምት"
+      },
+      "definition": {
+        "en": "Understanding what the writer suggests but does not say directly.",
+        "am": "ጸሐፊው በቀጥታ ሳይናገር የሚጠቁመውን መረዳት።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "What the text says",
+        "am": "ጽሑፉ የሚለው"
+      },
+      "points": [
+        {
+          "en": "P1: AI, robots and automation are seen as a danger to jobs.",
+          "am": "አ1፦ AI፣ ሮቦቶችና አውቶሜሽን ለሥራ አደጋ ተደርገው ይታያሉ።"
+        },
+        {
+          "en": "P2: Others believe they will create new jobs, higher wages and better living standards; history shows more jobs created than destroyed.",
+          "am": "አ2፦ ሌሎች አዳዲስ ሥራ፣ ከፍተኛ ደመወዝና የተሻለ ኑሮ ያመጣሉ ብለው ያምናሉ፤ ታሪክ ካጠፋው በላይ ሥራ እንደተፈጠረ ያሳያል።"
+        },
+        {
+          "en": "P3: Change brings disruptions, especially for low-skilled workers.",
+          "am": "አ3፦ ለውጡ መስተጓጎል ያመጣል፤ በተለይ ለዝቅተኛ ክህሎት ሠራተኞች።"
+        },
+        {
+          "en": "P4: Concerns about inequality and polarization; new tasks offset job losses in the past.",
+          "am": "አ4፦ ስለ እኩልነት ማጣትና ክፍፍል ስጋት፤ ቀደም ሲል አዳዲስ ተግባራት የጠፉ ሥራዎችን አካክሰዋል።"
+        },
+        {
+          "en": "P5: The future of work depends on task allocation and government measures; technology must be inclusive.",
+          "am": "አ5፦ የሥራ የወደፊት ዕጣ በተግባር ክፍፍልና በመንግሥት እርምጃ ላይ ይመሠረታል፤ ቴክኖሎጂ ሁሉን አቀፍ መሆን አለበት።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Exam points",
+        "am": "የፈተና ነጥቦች"
+      },
+      "points": [
+        {
+          "en": "Reference: they (P1) = new technologies; others (P2) = other people; others (P3) = other jobs and sectors; they (P4) = technological advances; It (P5) = the future of work.",
+          "am": "ማመላከት፦ they (አ1) = አዳዲስ ቴክኖሎጂዎች፤ others (አ2) = ሌሎች ሰዎች፤ others (አ3) = ሌሎች ሥራዎችና ዘርፎች፤ they (አ4) = የቴክኖሎጂ እድገቶች፤ It (አ5) = የሥራ የወደፊት ዕጣ።"
+        },
+        {
+          "en": "Connector used most: However (shows contrast). Writer's view: neutral. Text type: expository.",
+          "am": "በብዛት የተጠቀመው ማያያዣ፦ However (ተቃርኖ)። የጸሐፊው አመለካከት፦ ገለልተኛ። የጽሑፍ ዓይነት፦ ገላጭ።"
+        },
+        {
+          "en": "prospects = future chances; sustained = continued; disruptions = problems; polarization = division; induced = caused; allocation = distribution; inclusive = for everyone.",
+          "am": "prospects = የወደፊት ዕድሎች፤ sustained = ቀጣይ፤ disruptions = መስተጓጎሎች፤ polarization = ክፍፍል፤ induced = የተፈጠረ፤ allocation = ማከፋፈል፤ inclusive = ሁሉን አቀፍ።"
+        }
+      ]
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw1",
+      "type": "choice",
+      "question": {
+        "en": "What does \"they\" (paragraph 1) refer to?",
+        "am": "\"they\" (አንቀጽ 1) የሚያመለክተው ምንን ነው?"
+      },
+      "tip": {
+        "en": "Read the sentence before. A pronoun points back to a noun with the same number (singular/plural).",
+        "am": "ከፊቱ ያለውን ዓረፍተ ነገር አንብቡ። ተውላጠ ስም ተመሳሳይ ቁጥር (ነጠላ/ብዙ) ወዳለው ስም ይመለሳል።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "existing jobs",
+                "am": "existing jobs"
+              },
+              {
+                "en": "new technologies (automation, AI, robots)",
+                "am": "new technologies (automation, AI, robots)"
+              },
+              {
+                "en": "workers",
+                "am": "workers"
+              },
+              {
+                "en": "prospects",
+                "am": "prospects"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "\"They will make work redundant\": the technologies, not the jobs, make work redundant.",
+              "am": "\"They will make work redundant\"፦ ቴክኖሎጂዎቹ ናቸው።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "new technologies (automation, AI, robots)",
+          "am": "new technologies (automation, AI, robots)"
+        }
+      }
+    },
+    {
+      "id": "hw2",
+      "type": "choice",
+      "question": {
+        "en": "What does \"others\" (paragraph 2) refer to?",
+        "am": "\"others\" (አንቀጽ 2) የሚያመለክተው ምንን ነው?"
+      },
+      "tip": {
+        "en": "Read the sentence before. A pronoun points back to a noun with the same number (singular/plural).",
+        "am": "ከፊቱ ያለውን ዓረፍተ ነገር አንብቡ። ተውላጠ ስም ተመሳሳይ ቁጥር (ነጠላ/ብዙ) ወዳለው ስም ይመለሳል።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "other people who think differently",
+                "am": "other people who think differently"
+              },
+              {
+                "en": "other machines",
+                "am": "other machines"
+              },
+              {
+                "en": "other jobs",
+                "am": "other jobs"
+              },
+              {
+                "en": "other countries",
+                "am": "other countries"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "\"Others believe...\": only people believe, so others = other people.",
+              "am": "\"Others believe...\"፦ የሚያምኑት ሰዎች ናቸው።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "other people who think differently",
+          "am": "other people who think differently"
+        }
+      }
+    },
+    {
+      "id": "hw3",
+      "type": "choice",
+      "question": {
+        "en": "What does \"others\" (paragraph 3) refer to?",
+        "am": "\"others\" (አንቀጽ 3) የሚያመለክተው ምንን ነው?"
+      },
+      "tip": {
+        "en": "Read the sentence before. A pronoun points back to a noun with the same number (singular/plural).",
+        "am": "ከፊቱ ያለውን ዓረፍተ ነገር አንብቡ። ተውላጠ ስም ተመሳሳይ ቁጥር (ነጠላ/ብዙ) ወዳለው ስም ይመለሳል።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "other workers",
+                "am": "other workers"
+              },
+              {
+                "en": "other jobs and sectors",
+                "am": "other jobs and sectors"
+              },
+              {
+                "en": "other governments",
+                "am": "other governments"
+              },
+              {
+                "en": "other technologies",
+                "am": "other technologies"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "\"creating new jobs and sectors, while destroying and modifying others\" = other jobs and sectors.",
+              "am": "\"creating new jobs and sectors, while destroying ... others\" = ሌሎች ሥራዎችና ዘርፎች።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "other jobs and sectors",
+          "am": "other jobs and sectors"
+        }
+      }
+    },
+    {
+      "id": "hw4",
+      "type": "choice",
+      "question": {
+        "en": "What does \"they\" (paragraph 4) refer to?",
+        "am": "\"they\" (አንቀጽ 4) የሚያመለክተው ምንን ነው?"
+      },
+      "tip": {
+        "en": "Read the sentence before. A pronoun points back to a noun with the same number (singular/plural).",
+        "am": "ከፊቱ ያለውን ዓረፍተ ነገር አንብቡ። ተውላጠ ስም ተመሳሳይ ቁጥር (ነጠላ/ብዙ) ወዳለው ስም ይመለሳል።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "low-skilled workers",
+                "am": "low-skilled workers"
+              },
+              {
+                "en": "ongoing technological advances",
+                "am": "ongoing technological advances"
+              },
+              {
+                "en": "governments",
+                "am": "governments"
+              },
+              {
+                "en": "incomes",
+                "am": "incomes"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "The last sentence of P3 is about \"ongoing technological advances\"; P4 continues: they are accompanied by concerns.",
+              "am": "የአ3 የመጨረሻ ዓረፍተ ነገር ስለ \"ongoing technological advances\" ነው።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "ongoing technological advances",
+          "am": "ongoing technological advances"
+        }
+      }
+    },
+    {
+      "id": "hw5",
+      "type": "choice",
+      "question": {
+        "en": "What does \"It\" (paragraph 5) refer to?",
+        "am": "\"It\" (አንቀጽ 5) የሚያመለክተው ምንን ነው?"
+      },
+      "tip": {
+        "en": "Read the sentence before. A pronoun points back to a noun with the same number (singular/plural).",
+        "am": "ከፊቱ ያለውን ዓረፍተ ነገር አንብቡ። ተውላጠ ስም ተመሳሳይ ቁጥር (ነጠላ/ብዙ) ወዳለው ስም ይመለሳል።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "artificial intelligence",
+                "am": "artificial intelligence"
+              },
+              {
+                "en": "the future of work",
+                "am": "the future of work"
+              },
+              {
+                "en": "capital",
+                "am": "capital"
+              },
+              {
+                "en": "the population",
+                "am": "the population"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "\"The future of work will depend on... It will also depend on...\" → It = the future of work.",
+              "am": "\"The future of work will depend on... It will also depend on...\" → It = የሥራ የወደፊት ዕጣ።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "the future of work",
+          "am": "the future of work"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Reading: The Impact of New Technologies on the Labour Market",
+      "am": "ፈተና፦ ንባብ፦ አዳዲስ ቴክኖሎጂዎች በሥራ ገበያ ላይ ያላቸው ተጽዕኖ"
+    },
+    "description": {
+      "en": "National-exam style: choose the best answer (A–D).",
+      "am": "የብሔራዊ ፈተና ዓይነት፦ ትክክለኛውን መልስ (A–D) ምረጡ።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "Paragraph 1: \"New technologies, such as automation, artificial intelligence and industrial robots, are often seen as a real danger for existing jobs...\"\nWhat is the main idea of paragraph 1?",
+          "am": "የአንቀጽ 1 ዋና ሐሳብ ምንድን ነው?"
+        },
+        "options": [
+          {
+            "en": "Many people see new technologies as a danger to jobs.",
+            "am": "Many people see new technologies as a danger to jobs."
+          },
+          {
+            "en": "Robots are cheap.",
+            "am": "Robots are cheap."
+          },
+          {
+            "en": "AI creates higher wages.",
+            "am": "AI creates higher wages."
+          },
+          {
+            "en": "Governments support workers.",
+            "am": "Governments support workers."
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "The paragraph says technologies are seen as a danger for jobs and may destroy many jobs.",
+          "am": "አንቀጹ ቴክኖሎጂዎች ለሥራ አደጋ ተደርገው እንደሚታዩ ይናገራል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"...a real danger for existing jobs and also for future job-creation **prospects**.\" Prospects means ...",
+          "am": "\"...a real danger for existing jobs and also for future job-creation **prospects**.\" Prospects means ..."
+        },
+        "options": [
+          {
+            "en": "past events",
+            "am": "past events"
+          },
+          {
+            "en": "salaries",
+            "am": "salaries"
+          },
+          {
+            "en": "factories",
+            "am": "factories"
+          },
+          {
+            "en": "chances for the future",
+            "am": "chances for the future"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Future job-creation prospects = future chances of creating jobs.",
+          "am": "Prospects = የወደፊት ዕድሎች።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"There is a perception that they will make work **redundant**.\" Redundant means ...",
+          "am": "\"There is a perception that they will make work **redundant**.\" Redundant means ..."
+        },
+        "options": [
+          {
+            "en": "no longer needed",
+            "am": "no longer needed"
+          },
+          {
+            "en": "more interesting",
+            "am": "more interesting"
+          },
+          {
+            "en": "better paid",
+            "am": "better paid"
+          },
+          {
+            "en": "very hard",
+            "am": "very hard"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "If machines do the work, human work is not needed: redundant.",
+          "am": "ማሽኖች ሥራውን ከሠሩ የሰው ሥራ አያስፈልግም፦ redundant።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "According to paragraph 2, what do \"others\" believe automation will do?",
+          "am": "በአንቀጽ 2 \"others\" አውቶሜሽን ምን ያደርጋል ብለው ያምናሉ?"
+        },
+        "options": [
+          {
+            "en": "Destroy all jobs",
+            "am": "Destroy all jobs"
+          },
+          {
+            "en": "Increase demand for labour in other sectors and create new jobs",
+            "am": "Increase demand for labour in other sectors and create new jobs"
+          },
+          {
+            "en": "Stop economic growth",
+            "am": "Stop economic growth"
+          },
+          {
+            "en": "Reduce wages",
+            "am": "Reduce wages"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "\"...will increase the demand for labor in other sectors and create new jobs...\"",
+          "am": "\"...increase the demand for labor ... and create new jobs\"።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "According to paragraph 2, historically technological advances have ...",
+          "am": "በአንቀጽ 2 መሠረት በታሪክ የቴክኖሎጂ እድገቶች ..."
+        },
+        "options": [
+          {
+            "en": "destroyed more jobs than they created",
+            "am": "destroyed more jobs than they created"
+          },
+          {
+            "en": "created more jobs than they destroyed",
+            "am": "created more jobs than they destroyed"
+          },
+          {
+            "en": "had no effect on jobs",
+            "am": "had no effect on jobs"
+          },
+          {
+            "en": "reduced productivity",
+            "am": "reduced productivity"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "\"...created more jobs than they have destroyed.\"",
+          "am": "\"created more jobs than they have destroyed\"።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"...generated **sustained** increases in living standards.\" Sustained means ...",
+          "am": "\"...generated **sustained** increases in living standards.\" Sustained means ..."
+        },
+        "options": [
+          {
+            "en": "continuing for a long time",
+            "am": "continuing for a long time"
+          },
+          {
+            "en": "short",
+            "am": "short"
+          },
+          {
+            "en": "sudden",
+            "am": "sudden"
+          },
+          {
+            "en": "small",
+            "am": "small"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Sustained = kept going over a long period.",
+          "am": "Sustained = ለረጅም ጊዜ የቀጠለ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Paragraph 3: \"...this progress has sometimes been accompanied ... by several **disruptions**, particularly in the labour market.\" Disruptions means ...",
+          "am": "Paragraph 3: \"...this progress has sometimes been accompanied ... by several **disruptions**, particularly in the labour market.\" Disruptions means ..."
+        },
+        "options": [
+          {
+            "en": "improvements",
+            "am": "improvements"
+          },
+          {
+            "en": "holidays",
+            "am": "holidays"
+          },
+          {
+            "en": "new machines",
+            "am": "new machines"
+          },
+          {
+            "en": "problems that interrupt normal working",
+            "am": "problems that interrupt normal working"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Disruptions = problems that stop things from working normally.",
+          "am": "Disruptions = መደበኛ ሥራን የሚያስተጓጉሉ ችግሮች።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which group is MOST affected by technological change, according to paragraph 3?",
+          "am": "በአንቀጽ 3 መሠረት በቴክኖሎጂ ለውጥ በጣም የሚጎዳው ቡድን የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "Governments",
+            "am": "Governments"
+          },
+          {
+            "en": "Low-skilled workers",
+            "am": "Low-skilled workers"
+          },
+          {
+            "en": "Robot makers",
+            "am": "Robot makers"
+          },
+          {
+            "en": "Rich people",
+            "am": "Rich people"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "\"...major consequences for certain categories of the population, especially low-skilled workers.\"",
+          "am": "\"especially low-skilled workers\"።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"...high and rising levels of inequality and **polarization** in the labour market.\" Polarization means ...",
+          "am": "\"...high and rising levels of inequality and **polarization** in the labour market.\" Polarization means ..."
+        },
+        "options": [
+          {
+            "en": "cooperation",
+            "am": "cooperation"
+          },
+          {
+            "en": "division into two opposite groups",
+            "am": "division into two opposite groups"
+          },
+          {
+            "en": "cold weather",
+            "am": "cold weather"
+          },
+          {
+            "en": "growth of jobs",
+            "am": "growth of jobs"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Polarization = separation into two extremes (e.g. high-skilled, well-paid vs low-skilled, poorly paid).",
+          "am": "Polarization = ወደ ሁለት ጽንፎች መከፋፈል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"...offset the job losses **induced** by automation.\" Induced means ...",
+          "am": "\"...offset the job losses **induced** by automation.\" Induced means ..."
+        },
+        "options": [
+          {
+            "en": "stopped",
+            "am": "stopped"
+          },
+          {
+            "en": "counted",
+            "am": "counted"
+          },
+          {
+            "en": "caused",
+            "am": "caused"
+          },
+          {
+            "en": "hidden",
+            "am": "hidden"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Job losses induced by automation = job losses caused by automation.",
+          "am": "Induced = የተፈጠረ / የመጣ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "What can we INFER from paragraph 4?",
+          "am": "ከአንቀጽ 4 ምን መገመት እንችላለን?"
+        },
+        "options": [
+          {
+            "en": "New tasks can balance the jobs that automation removes.",
+            "am": "New tasks can balance the jobs that automation removes."
+          },
+          {
+            "en": "Automation never causes job losses.",
+            "am": "Automation never causes job losses."
+          },
+          {
+            "en": "Incomes always fall with technology.",
+            "am": "Incomes always fall with technology."
+          },
+          {
+            "en": "Labour is no longer needed.",
+            "am": "Labour is no longer needed."
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "The writer says new tasks \"offset the job losses induced by automation\": new tasks balanced the losses.",
+          "am": "ጸሐፊው አዳዲስ ተግባራት የጠፉትን ሥራዎች እንዳካከሱ ይናገራል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "According to paragraph 5, the future of work depends on ...",
+          "am": "በአንቀጽ 5 መሠረት የሥራ የወደፊት ዕጣ የሚመሠረተው ..."
+        },
+        "options": [
+          {
+            "en": "only the number of robots",
+            "am": "only the number of robots"
+          },
+          {
+            "en": "only workers' wages",
+            "am": "only workers' wages"
+          },
+          {
+            "en": "how AI affects the allocation of tasks AND the measures taken by governments",
+            "am": "how AI affects the allocation of tasks AND the measures taken by governments"
+          },
+          {
+            "en": "the price of computers",
+            "am": "the price of computers"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Two things: task allocation by AI/robots/automation, and government preparation and measures.",
+          "am": "ሁለት ነገሮች፦ የተግባር ክፍፍልና የመንግሥት እርምጃ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"...to ensure that new technologies are **inclusive** and beneficial to all social categories.\" Inclusive means ...",
+          "am": "\"...to ensure that new technologies are **inclusive** and beneficial to all social categories.\" Inclusive means ..."
+        },
+        "options": [
+          {
+            "en": "expensive",
+            "am": "expensive"
+          },
+          {
+            "en": "dangerous",
+            "am": "dangerous"
+          },
+          {
+            "en": "including everyone",
+            "am": "including everyone"
+          },
+          {
+            "en": "old-fashioned",
+            "am": "old-fashioned"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Inclusive = for all groups; no one is left out.",
+          "am": "Inclusive = ሁሉን አቀፍ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"It will also depend on the preparation and measures taken by governments.\" (paragraph 5) \"It\" refers to ...",
+          "am": "\"It will also depend on the preparation and measures taken by governments.\" (paragraph 5) \"It\" refers to ..."
+        },
+        "options": [
+          {
+            "en": "the allocation",
+            "am": "the allocation"
+          },
+          {
+            "en": "capital",
+            "am": "capital"
+          },
+          {
+            "en": "artificial intelligence",
+            "am": "artificial intelligence"
+          },
+          {
+            "en": "the future of work",
+            "am": "the future of work"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "The sentence before: \"The future of work will certainly depend on...\" → It = the future of work.",
+          "am": "ከፊቱ ያለው ዓረፍተ ነገር፦ \"The future of work will depend on...\"።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which connector is used most often to link the paragraphs?",
+          "am": "አንቀጾቹን ለማያያዝ በብዛት የተጠቀመው ማያያዣ የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "Therefore",
+            "am": "Therefore"
+          },
+          {
+            "en": "However",
+            "am": "However"
+          },
+          {
+            "en": "Finally",
+            "am": "Finally"
+          },
+          {
+            "en": "For example",
+            "am": "For example"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Paragraphs 2, 3 and 4 all begin with \"However\".",
+          "am": "አንቀጽ 2፣ 3 እና 4 በ\"However\" ይጀምራሉ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "The writer of this text has ...",
+          "am": "የዚህ ጽሑፍ ጸሐፊ ..."
+        },
+        "options": [
+          {
+            "en": "a positive view of technologies like robotics",
+            "am": "a positive view of technologies like robotics"
+          },
+          {
+            "en": "a negative view of these technologies",
+            "am": "a negative view of these technologies"
+          },
+          {
+            "en": "no view of jobs at all",
+            "am": "no view of jobs at all"
+          },
+          {
+            "en": "a neutral view",
+            "am": "a neutral view"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "The writer presents both dangers and benefits without taking a side: neutral.",
+          "am": "ጸሐፊው ሁለቱንም ወገኖች ያለ አድልዎ ያቀርባል፦ ገለልተኛ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "What type of writing is this text?",
+          "am": "ይህ ምን ዓይነት ጽሑፍ ነው?"
+        },
+        "options": [
+          {
+            "en": "Narrative",
+            "am": "Narrative"
+          },
+          {
+            "en": "Descriptive",
+            "am": "Descriptive"
+          },
+          {
+            "en": "Argumentative",
+            "am": "Argumentative"
+          },
+          {
+            "en": "Expository",
+            "am": "Expository"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "It explains a topic with facts and ideas from both sides: expository.",
+          "am": "ርዕሱን በእውነታና በሁለቱም ወገን ሐሳብ ያብራራል፦ ገላጭ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The writer believes that automation will increase the demand for labour in other sectors.\" Is this true?",
+          "am": "ይህ እውነት ነው?"
+        },
+        "options": [
+          {
+            "en": "False: the writer reports that OTHERS believe it",
+            "am": "False: the writer reports that OTHERS believe it"
+          },
+          {
+            "en": "True: it is the writer's own opinion",
+            "am": "True: it is the writer's own opinion"
+          },
+          {
+            "en": "True: the writer says it in paragraph 5",
+            "am": "True: the writer says it in paragraph 5"
+          },
+          {
+            "en": "The text does not mention labour",
+            "am": "The text does not mention labour"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Paragraph 2 says \"others believe\"; the writer only reports this view.",
+          "am": "አንቀጽ 2 \"others believe\" ይላል፤ ጸሐፊው ይህን አስተያየት ብቻ ይዘግባል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "The best title for the text is ...",
+          "am": "ለጽሑፉ ምርጡ ርዕስ ..."
+        },
+        "options": [
+          {
+            "en": "How to Build a Robot",
+            "am": "How to Build a Robot"
+          },
+          {
+            "en": "The History of Farming",
+            "am": "The History of Farming"
+          },
+          {
+            "en": "Technology and the Future of Jobs",
+            "am": "Technology and the Future of Jobs"
+          },
+          {
+            "en": "Why Robots Are Evil",
+            "am": "Why Robots Are Evil"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "The text is about how new technologies affect jobs and the labour market.",
+          "am": "ጽሑፉ አዳዲስ ቴክኖሎጂዎች በሥራ ላይ ስላላቸው ተጽዕኖ ነው።"
+        },
+        "needs_calculation": false
+      }
+    ]
+  }
+}

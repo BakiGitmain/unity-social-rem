@@ -431,3 +431,28 @@ th .katex {
     transition: none;
   }
 }
+
+/* Read aloud: the block being read gets a soft tint (box-shadow pads it without moving the layout). */
+.speak-now {
+  background: color-mix(in srgb, var(--accent) 9%, transparent);
+  box-shadow: 0 0 0 8px color-mix(in srgb, var(--accent) 9%, transparent);
+  border-radius: 0.6rem;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.speak-bar {
+  height: 100%;
+  animation: speak-bar 0.9s ease-in-out infinite;
+  transform-origin: bottom;
+}
+.speak-bar.paused {
+  animation-play-state: paused;
+  transform: scaleY(0.35);
+}
+@keyframes speak-bar {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .speak-now { transition: none; }
+  .speak-bar { animation: none; transform: scaleY(0.6); }
+}

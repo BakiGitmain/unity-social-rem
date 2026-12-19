@@ -1,0 +1,1385 @@
+{
+  "subject": "english",
+  "grade": 9,
+  "unit": {
+    "number": 3,
+    "slug": "unit-3",
+    "label": {
+      "en": "Unit Three",
+      "am": "ምዕራፍ ሦስት"
+    },
+    "title": {
+      "en": "Traffic Accidents",
+      "am": "የትራፊክ አደጋዎች"
+    },
+    "description": {
+      "en": "Causes, consequences and solutions of road traffic accidents, with listening, reading, grammar, speaking and writing skills.",
+      "am": "የመንገድ ትራፊክ አደጋዎች መንስኤዎች፣ ውጤቶችና መፍትሔዎች፤ ከማዳመጥ፣ ንባብ፣ ሰዋስው፣ ንግግርና ጽሑፍ ክህሎቶች ጋር።"
+    }
+  },
+  "lesson": {
+    "code": "3.7",
+    "slug": "3-7",
+    "sort_order": 7,
+    "minutes": 14,
+    "section": {
+      "code": "3.7",
+      "title": {
+        "en": "Reading: Socio-Economic Impacts of Road Traffic Accidents",
+        "am": "ንባብ፦ የመንገድ ትራፊክ አደጋዎች ማኅበራዊና ኢኮኖሚያዊ ተጽዕኖዎች"
+      }
+    },
+    "title": {
+      "en": "Reading: Socio-Economic Impacts of Road Traffic Accidents",
+      "am": "ንባብ፦ የመንገድ ትራፊክ አደጋዎች ማኅበራዊና ኢኮኖሚያዊ ተጽዕኖዎች"
+    },
+    "summary": {
+      "en": "Read the module text on how road accidents harm people, families and economies (world, Africa, Ethiopia), find main ideas and details, and practise exam reading questions.",
+      "am": "የመንገድ አደጋ ሰዎችን፣ ቤተሰቦችንና ኢኮኖሚን (ዓለም፣ አፍሪካ፣ ኢትዮጵያ) እንዴት እንደሚጎዳ የሚያሳየውን ጽሑፍ ማንበብ፣ ዋና ሐሳብና ዝርዝሮችን መለየት፣ የፈተና የንባብ ጥያቄዎችን መለማመድ።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "How to answer reading questions",
+        "am": "የንባብ ጥያቄዎችን እንዴት መመለስ"
+      },
+      "icon": "scan-search",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "In the national exam, a passage comes with questions on details, main ideas, word meaning, reference words and the writer's purpose. Use the right skill for each one.",
+            "am": "በብሔራዊ ፈተና አንድ ምንባብ ስለ ዝርዝሮች፣ ዋና ሐሳብ፣ የቃላት ትርጉም፣ አመልካች ቃላትና የጸሐፊው ዓላማ ከሚጠይቁ ጥያቄዎች ጋር ይመጣል። ለእያንዳንዱ ተገቢውን ክህሎት ተጠቀሙ።"
+          }
+        },
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "eye",
+              "title": {
+                "en": "Skimming",
+                "am": "በፍጥነት ማንበብ (Skimming)"
+              },
+              "text": {
+                "en": "Read quickly (title, first and last sentences) to get the **main idea**.",
+                "am": "**ዋና ሐሳቡን (main idea)** ለማግኘት በፍጥነት አንብቡ (ርዕስ፣ የመጀመሪያና የመጨረሻ ዓረፍተ ነገሮች)።"
+              }
+            },
+            {
+              "icon": "search",
+              "title": {
+                "en": "Scanning",
+                "am": "መቃኘት (Scanning)"
+              },
+              "text": {
+                "en": "Look quickly for one fact: a number, a name, a year (e.g. \"4984.3\").",
+                "am": "አንድ እውነታ ብቻ በፍጥነት ፈልጉ፦ ቁጥር፣ ስም፣ ዓመት (ለምሳሌ \"4984.3\")።"
+              }
+            },
+            {
+              "icon": "list-checks",
+              "title": {
+                "en": "Supporting details",
+                "am": "ደጋፊ ዝርዝሮች"
+              },
+              "text": {
+                "en": "Facts, numbers and examples that prove the main idea.",
+                "am": "ዋናውን ሐሳብ የሚያረጋግጡ እውነታዎች፣ ቁጥሮችና ምሳሌዎች።"
+              }
+            },
+            {
+              "icon": "target",
+              "title": {
+                "en": "Read the questions first",
+                "am": "መጀመሪያ ጥያቄዎቹን አንብቡ"
+              },
+              "text": {
+                "en": "Then you know what to look for while reading.",
+                "am": "ከዚያ በምታነቡበት ጊዜ ምን መፈለግ እንዳለባችሁ ታውቃላችሁ።"
+              }
+            }
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "True / False rule",
+            "am": "የእውነት / ሐሰት ሕግ"
+          },
+          "text": {
+            "en": "Answer from the **text only**, not from what you already know. Words like \"only\", \"all\", \"never\" often make a statement false.",
+            "am": "መልሱን ከ**ጽሑፉ ብቻ** ስጡ፤ ከምታውቁት አይደለም። እንደ \"only\"፣ \"all\"፣ \"never\" ያሉ ቃላት ብዙ ጊዜ ዓረፍተ ነገሩን ሐሰት ያደርጋሉ።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The text: paragraphs 1–2 (the world)",
+        "am": "ጽሑፉ፦ አንቀጽ 1–2 (ዓለም)"
+      },
+      "icon": "globe",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 1.** Nowadays, road traffic accident is both a public health and development issue and has attracted the attention of governments, organizations of civil society, businesses and community leaders alike throughout the world. According to the World Health Organization (hereafter WHO) report, every year more than 1.25 million people die on the world's roads and about 50 million people are injured or disabled as a result of road traffic crashes. Principally, injured people have occupied 30 to 70 percent of orthopedic beds in hospitals of developing countries. If business continues as usual, according to WHO, \"road traffic injuries are estimated to be the ninth leading cause of death across all age groups globally, and is predicted to be the seventh leading contributor to the global burden of disease and injury by 2030.\"",
+            "am": "**አንቀጽ 1.** Nowadays, road traffic accident is both a public health and development issue and has attracted the attention of governments, organizations of civil society, businesses and community leaders alike throughout the world. According to the World Health Organization (hereafter WHO) report, every year more than 1.25 million people die on the world's roads and about 50 million people are injured or disabled as a result of road traffic crashes. Principally, injured people have occupied 30 to 70 percent of orthopedic beds in hospitals of developing countries. If business continues as usual, according to WHO, \"road traffic injuries are estimated to be the ninth leading cause of death across all age groups globally, and is predicted to be the seventh leading contributor to the global burden of disease and injury by 2030.\"\n\n(ማጠቃለያ፦ የመንገድ አደጋ የጤናና የልማት ጉዳይ ነው። በየዓመቱ ከ1.25 ሚሊዮን በላይ ሰዎች ይሞታሉ፣ 50 ሚሊዮን ይጎዳሉ። ተጎጂዎች በታዳጊ አገሮች ሆስፒታሎች 30–70% የአጥንት ሕክምና አልጋዎችን ይይዛሉ። በ2030 ሰባተኛው የበሽታና የጉዳት ምክንያት ይሆናል ተብሎ ይገመታል።)"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 2.** While low and middle income countries account for 54% of the world's registered vehicles, every year about 90% of road traffic deaths occur in these countries, showing an asymmetrical relationship between the numbers of deaths and the level of motorization. Particularly, road traffic crashes are the worst in low and middle income countries and they are responsible for about 5% loss of GDP, which is more than double that of the development assistance that they receive.",
+            "am": "**አንቀጽ 2.** While low and middle income countries account for 54% of the world's registered vehicles, every year about 90% of road traffic deaths occur in these countries, showing an asymmetrical relationship between the numbers of deaths and the level of motorization. Particularly, road traffic crashes are the worst in low and middle income countries and they are responsible for about 5% loss of GDP, which is more than double that of the development assistance that they receive.\n\n(ማጠቃለያ፦ ዝቅተኛና መካከለኛ ገቢ ያላቸው አገሮች 54% ተሽከርካሪዎች ቢኖራቸውም 90% ሞት የሚደርሰው በእነርሱ ነው። ይህ አደጋ ከሚያገኙት የልማት ድጋፍ በእጥፍ የሚበልጥ 5% የአገር ውስጥ ምርት (GDP) ያሳጣቸዋል።)"
+          }
+        },
+        {
+          "type": "keypoint",
+          "variant": "note",
+          "title": {
+            "en": "Key words",
+            "am": "ቁልፍ ቃላት"
+          },
+          "text": {
+            "en": "**orthopedic** = about bones and injuries to bones. **asymmetrical** = not equal, not balanced (few vehicles but many deaths). **GDP** = the total value of what a country produces in a year.",
+            "am": "**orthopedic** = ስለ አጥንትና የአጥንት ጉዳት። **asymmetrical** = እኩል ያልሆነ፣ ያልተመጣጠነ (ጥቂት ተሽከርካሪ ግን ብዙ ሞት)። **GDP** = አንድ አገር በዓመት የሚያመርተው ጠቅላላ ዋጋ።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The text: paragraph 3 (Africa)",
+        "am": "ጽሑፉ፦ አንቀጽ 3 (አፍሪካ)"
+      },
+      "icon": "earth",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 3.** As far as the African Region is concerned, the continent has the highest road fatality rates of the entire world's regions; that is 26.6 per 100,000 population compared to 17.5 per 100,000 population as a global rate. The Region owns only 2% of the world's vehicles, but it contributes 16% to the worldwide deaths. The region will continue to have the highest road traffic death rates due to high rate of urbanization and motorization despite poor infrastructural development and road safety.",
+            "am": "**አንቀጽ 3.** As far as the African Region is concerned, the continent has the highest road fatality rates of the entire world's regions; that is 26.6 per 100,000 population compared to 17.5 per 100,000 population as a global rate. The Region owns only 2% of the world's vehicles, but it contributes 16% to the worldwide deaths. The region will continue to have the highest road traffic death rates due to high rate of urbanization and motorization despite poor infrastructural development and road safety.\n\n(ማጠቃለያ፦ አፍሪካ ከዓለም ከፍተኛው የአደጋ ሞት መጠን አላት፦ ከ100,000 ሰዎች 26.6 (የዓለም አማካይ 17.5)። የዓለምን 2% ተሽከርካሪ ብቻ ይዛ 16% ሞቱን ታበረክታለች።)"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Fact",
+              "am": "እውነታ"
+            },
+            {
+              "en": "Africa",
+              "am": "አፍሪካ"
+            },
+            {
+              "en": "World",
+              "am": "ዓለም"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Deaths per 100,000 people",
+                "am": "ሞት ከ100,000 ሰዎች"
+              },
+              {
+                "en": "26.6",
+                "am": "26.6"
+              },
+              {
+                "en": "17.5",
+                "am": "17.5"
+              }
+            ],
+            [
+              {
+                "en": "Share of vehicles",
+                "am": "የተሽከርካሪ ድርሻ"
+              },
+              {
+                "en": "2%",
+                "am": "2%"
+              },
+              {
+                "en": "100%",
+                "am": "100%"
+              }
+            ],
+            [
+              {
+                "en": "Share of road deaths",
+                "am": "የሞት ድርሻ"
+              },
+              {
+                "en": "16%",
+                "am": "16%"
+              },
+              {
+                "en": "100%",
+                "am": "100%"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Notice",
+            "am": "አስተውሉ"
+          },
+          "text": {
+            "en": "The **fatality rate** is the number of deaths compared with the population (or with the number of vehicles).",
+            "am": "**fatality rate (የሞት መጠን)** የሞቱ ሰዎች ብዛት ከሕዝቡ (ወይም ከተሽከርካሪዎቹ ብዛት) ጋር ሲነጻጸር ነው።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The text: paragraphs 4–5 (Ethiopia)",
+        "am": "ጽሑፉ፦ አንቀጽ 4–5 (ኢትዮጵያ)"
+      },
+      "icon": "map-pin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 4.** In Ethiopia, the number of deaths due to traffic accidents is reported to be amongst the highest in the world. According to the WHO, in 2013 the road crash fatality rate in Ethiopia was 4984.3 deaths per 100,000 vehicles per year, compared to 574 across sub-Saharan African countries. The number of people killed by road traffic accident was equivalent to those who died due to malaria (which is the 9th cause of death) throughout the country. Besides, the number of people injured or killed in one crash in Ethiopia is about 30 times higher than that of the US. In general, the scale and the severity of the problem are increasing from time to time, and adversely affecting the economy of the country in general and the livelihood of individuals in particular.",
+            "am": "**አንቀጽ 4.** In Ethiopia, the number of deaths due to traffic accidents is reported to be amongst the highest in the world. According to the WHO, in 2013 the road crash fatality rate in Ethiopia was 4984.3 deaths per 100,000 vehicles per year, compared to 574 across sub-Saharan African countries. The number of people killed by road traffic accident was equivalent to those who died due to malaria (which is the 9th cause of death) throughout the country. Besides, the number of people injured or killed in one crash in Ethiopia is about 30 times higher than that of the US. In general, the scale and the severity of the problem are increasing from time to time, and adversely affecting the economy of the country in general and the livelihood of individuals in particular.\n\n(ማጠቃለያ፦ በኢትዮጵያ የአደጋ ሞት ከዓለም ከፍተኛዎቹ አንዱ ነው። በ2013 ከ100,000 ተሽከርካሪ 4984.3 ሞት ነበር (ከሰሃራ በታች አፍሪካ 574)። ሞቱ በወባ ከሚሞቱት (9ኛ ምክንያት) ጋር እኩል ነው። በአንድ አደጋ የሚሞቱ/የሚጎዱ ሰዎች ከአሜሪካ 30 እጥፍ ይበልጣሉ።)"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 5.** Road traffic deaths and injuries have therefore been the key public health and development challenges of the country. It will continue affecting the livelihood of the community and the economy of the country adversely unless effective measures are taken to control the problem.",
+            "am": "**አንቀጽ 5.** Road traffic deaths and injuries have therefore been the key public health and development challenges of the country. It will continue affecting the livelihood of the community and the economy of the country adversely unless effective measures are taken to control the problem.\n\n(ማጠቃለያ፦ የመንገድ ሞትና ጉዳት የአገሪቱ ዋና የጤናና የልማት ፈተና ነው፤ ውጤታማ እርምጃ ካልተወሰደ መቀጠሉ አይቀርም።)"
+          }
+        },
+        {
+          "type": "keypoint",
+          "variant": "note",
+          "title": {
+            "en": "Key words",
+            "am": "ቁልፍ ቃላት"
+          },
+          "text": {
+            "en": "**livelihood** = the way a person earns money to live. **adversely** = in a harmful, negative way. **unless** = if ... not.",
+            "am": "**livelihood** = ሰው ለመኖር ገቢ የሚያገኝበት መንገድ (መተዳደሪያ)። **adversely** = በጎጂ፣ በአሉታዊ መንገድ። **unless** = ... ካልሆነ።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "The text: paragraphs 6–7 (families and the economy)",
+        "am": "ጽሑፉ፦ አንቀጽ 6–7 (ቤተሰብና ኢኮኖሚ)"
+      },
+      "icon": "coins",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 6.** Road traffic accidents not only adversely affect the livelihood of individuals but also their family members, as it can lead households into poverty via the enduring effects of the episodes: the costs of medical care, treatment and loss of the family's income generators. Road traffic accidents have also a gigantic impact on the national economy by consuming the already inadequate resources, damaging invaluable property, and killing and disabling the productive age group of the community.",
+            "am": "**አንቀጽ 6.** Road traffic accidents not only adversely affect the livelihood of individuals but also their family members, as it can lead households into poverty via the enduring effects of the episodes: the costs of medical care, treatment and loss of the family's income generators. Road traffic accidents have also a gigantic impact on the national economy by consuming the already inadequate resources, damaging invaluable property, and killing and disabling the productive age group of the community.\n\n(ማጠቃለያ፦ አደጋ ግለሰቡን ብቻ ሳይሆን ቤተሰቡንም ይጎዳል፦ የሕክምና ወጪና ገቢ አምጪውን ማጣት ቤተሰብን ወደ ድህነት ይመራል። የአገርን ኢኮኖሚም ይጎዳል፦ ሀብትን ይበላል፣ ንብረት ያወድማል፣ አምራቹን የዕድሜ ክፍል ይገድላል ወይም አካል ጉዳተኛ ያደርጋል።)"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "**Paragraph 7.** In general, the severity of the problem is becoming shockingly horrific and reaching a catastrophic level, showing that sufficient work has not been done to control and/or reduce the alarming rate of the accident. This also implies that timely, accurate, and relevant data need to be collected and analyzed periodically so as to examine the trends, scope, and severity of the problem and come up with reasonable solutions.",
+            "am": "**አንቀጽ 7.** In general, the severity of the problem is becoming shockingly horrific and reaching a catastrophic level, showing that sufficient work has not been done to control and/or reduce the alarming rate of the accident. This also implies that timely, accurate, and relevant data need to be collected and analyzed periodically so as to examine the trends, scope, and severity of the problem and come up with reasonable solutions.\n\n(ማጠቃለያ፦ ችግሩ አስደንጋጭ ደረጃ ደርሷል፤ በቂ ሥራ አልተሠራም። ስለዚህ ወቅታዊ፣ ትክክለኛና ተገቢ መረጃ ተሰብስቦ መተንተንና መፍትሔ መፈለግ ያስፈልጋል።)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Main ideas, purpose and organization",
+        "am": "ዋና ሐሳቦች፣ ዓላማና አደረጃጀት"
+      },
+      "icon": "list-checks",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Paragraph",
+              "am": "አንቀጽ"
+            },
+            {
+              "en": "Main idea",
+              "am": "ዋና ሐሳብ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "1",
+                "am": "1"
+              },
+              {
+                "en": "Road accidents are a world public health and development issue.",
+                "am": "የመንገድ አደጋ የዓለም የጤናና የልማት ጉዳይ ነው።"
+              }
+            ],
+            [
+              {
+                "en": "2",
+                "am": "2"
+              },
+              {
+                "en": "Poorer countries have fewer vehicles but most of the deaths.",
+                "am": "ድሃ አገሮች ጥቂት ተሽከርካሪ ግን አብዛኛውን ሞት አላቸው።"
+              }
+            ],
+            [
+              {
+                "en": "3",
+                "am": "3"
+              },
+              {
+                "en": "Africa has the highest road death rate.",
+                "am": "አፍሪካ ከፍተኛው የአደጋ ሞት መጠን አላት።"
+              }
+            ],
+            [
+              {
+                "en": "4–5",
+                "am": "4–5"
+              },
+              {
+                "en": "Ethiopia's death rate is among the highest and keeps growing.",
+                "am": "የኢትዮጵያ የሞት መጠን ከከፍተኛዎቹ ነው፤ እየጨመረም ነው።"
+              }
+            ],
+            [
+              {
+                "en": "6",
+                "am": "6"
+              },
+              {
+                "en": "Accidents harm families and the national economy.",
+                "am": "አደጋ ቤተሰብንና የአገርን ኢኮኖሚ ይጎዳል።"
+              }
+            ],
+            [
+              {
+                "en": "7",
+                "am": "7"
+              },
+              {
+                "en": "The problem is catastrophic; data and solutions are needed.",
+                "am": "ችግሩ አሳሳቢ ነው፤ መረጃና መፍትሔ ያስፈልጋል።"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "Purpose and organization",
+            "am": "ዓላማና አደረጃጀት"
+          },
+          "text": {
+            "en": "**Purpose:** to inform (give facts). **Organization:** from general to specific: world → Africa → Ethiopia → families → conclusion. **Text type:** expository (it explains with facts).",
+            "am": "**ዓላማ፦** ማሳወቅ (እውነታ መስጠት)። **አደረጃጀት፦** ከአጠቃላይ ወደ ዝርዝር፦ ዓለም → አፍሪካ → ኢትዮጵያ → ቤተሰብ → መደምደሚያ። **የጽሑፍ ዓይነት፦** ገላጭ (expository)፣ በእውነታ ያብራራል።"
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "orthopedic",
+        "am": "የአጥንት ሕክምና"
+      },
+      "definition": {
+        "en": "Related to bones and the treatment of bone injuries.",
+        "am": "ከአጥንትና ከአጥንት ጉዳት ሕክምና ጋር የተያያዘ።"
+      }
+    },
+    {
+      "term": {
+        "en": "asymmetrical",
+        "am": "ያልተመጣጠነ"
+      },
+      "definition": {
+        "en": "Not equal or balanced on both sides.",
+        "am": "በሁለቱም በኩል እኩል ወይም ሚዛናዊ ያልሆነ።"
+      }
+    },
+    {
+      "term": {
+        "en": "GDP",
+        "am": "ጠቅላላ የአገር ውስጥ ምርት"
+      },
+      "definition": {
+        "en": "Gross Domestic Product: the total value of goods and services a country produces in a year.",
+        "am": "አንድ አገር በዓመት የሚያመርታቸው ዕቃዎችና አገልግሎቶች ጠቅላላ ዋጋ።"
+      }
+    },
+    {
+      "term": {
+        "en": "fatality rate",
+        "am": "የሞት መጠን"
+      },
+      "definition": {
+        "en": "The number of deaths compared with a population or number of vehicles.",
+        "am": "የሞቱ ሰዎች ብዛት ከሕዝብ ወይም ከተሽከርካሪ ብዛት ጋር ሲነጻጸር።"
+      }
+    },
+    {
+      "term": {
+        "en": "livelihood",
+        "am": "መተዳደሪያ"
+      },
+      "definition": {
+        "en": "The way a person earns money to live.",
+        "am": "ሰው ለመኖር ገቢ የሚያገኝበት መንገድ።"
+      }
+    },
+    {
+      "term": {
+        "en": "adversely",
+        "am": "በአሉታዊ መንገድ"
+      },
+      "definition": {
+        "en": "In a harmful or negative way.",
+        "am": "በጎጂ ወይም በአሉታዊ መንገድ።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "Key facts",
+        "am": "ቁልፍ እውነታዎች"
+      },
+      "points": [
+        {
+          "en": "World: 1.25 million deaths and 50 million injured every year; 30–70% of orthopedic beds in developing countries.",
+          "am": "ዓለም፦ በየዓመቱ 1.25 ሚሊዮን ሞትና 50 ሚሊዮን ጉዳት፤ በታዳጊ አገሮች 30–70% የአጥንት ሕክምና አልጋዎች።"
+        },
+        {
+          "en": "Low/middle income countries: 54% of vehicles but 90% of deaths; lose about 5% of GDP.",
+          "am": "ዝቅተኛ/መካከለኛ ገቢ አገሮች፦ 54% ተሽከርካሪ ግን 90% ሞት፤ 5% GDP ያጣሉ።"
+        },
+        {
+          "en": "Africa: 26.6 deaths per 100,000 people (world 17.5); 2% of vehicles, 16% of deaths.",
+          "am": "አፍሪካ፦ ከ100,000 ሰዎች 26.6 ሞት (ዓለም 17.5)፤ 2% ተሽከርካሪ፣ 16% ሞት።"
+        },
+        {
+          "en": "Ethiopia 2013: 4984.3 deaths per 100,000 vehicles (sub-Saharan Africa 574); equal to malaria deaths; 30× more victims per crash than the US.",
+          "am": "ኢትዮጵያ 2013፦ ከ100,000 ተሽከርካሪ 4984.3 ሞት (ከሰሃራ በታች 574)፤ ከወባ ሞት ጋር እኩል፤ በአንድ አደጋ ከአሜሪካ 30 እጥፍ ተጎጂ።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Effects",
+        "am": "ውጤቶች"
+      },
+      "points": [
+        {
+          "en": "Families: medical costs and loss of income generators lead households into poverty.",
+          "am": "ቤተሰብ፦ የሕክምና ወጪና ገቢ አምጪን ማጣት ወደ ድህነት ይመራል።"
+        },
+        {
+          "en": "Economy: uses scarce resources, damages property, kills and disables the productive age group.",
+          "am": "ኢኮኖሚ፦ ውስን ሀብትን ይበላል፣ ንብረት ያወድማል፣ አምራቹን ዕድሜ ክፍል ይጎዳል።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Reading skills",
+        "am": "የንባብ ክህሎቶች"
+      },
+      "points": [
+        {
+          "en": "Skimming = main idea; scanning = one detail (number, name).",
+          "am": "Skimming = ዋና ሐሳብ፤ scanning = አንድ ዝርዝር (ቁጥር፣ ስም)።"
+        },
+        {
+          "en": "Purpose: to inform. Organization: general to specific. Type: expository.",
+          "am": "ዓላማ፦ ማሳወቅ። አደረጃጀት፦ ከአጠቃላይ ወደ ዝርዝር። ዓይነት፦ ገላጭ (expository)።"
+        },
+        {
+          "en": "True/False: use only the text; watch for \"only\", \"all\", \"never\".",
+          "am": "እውነት/ሐሰት፦ ጽሑፉን ብቻ ተጠቀሙ፤ \"only\"፣ \"all\"፣ \"never\" ተጠንቀቁ።"
+        }
+      ]
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw1",
+      "type": "choice",
+      "question": {
+        "en": "True or False (from the text): \"Road traffic accident negatively affects only individuals.\"",
+        "am": "እውነት ወይስ ሐሰት (ከጽሑፉ)፦ \"Road traffic accident negatively affects only individuals.\""
+      },
+      "tip": {
+        "en": "Look at paragraph 6: who else is affected?",
+        "am": "አንቀጽ 6ን ተመልከቱ፦ ሌላ ማን ይጎዳል?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "True",
+                "am": "True"
+              },
+              {
+                "en": "False",
+                "am": "False"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Paragraph 6 says accidents affect individuals AND their family members and the national economy, so \"only individuals\" is false.",
+              "am": "አንቀጽ 6 አደጋ ግለሰቦችን፣ ቤተሰባቸውንና የአገርን ኢኮኖሚ እንደሚጎዳ ይናገራል፤ ስለዚህ \"only individuals\" ሐሰት ነው።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "False",
+          "am": "False"
+        }
+      }
+    },
+    {
+      "id": "hw2",
+      "type": "choice",
+      "question": {
+        "en": "True or False: \"In Ethiopia, road traffic accident is one of the leading causes of death.\"",
+        "am": "እውነት ወይስ ሐሰት፦ \"In Ethiopia, road traffic accident is one of the leading causes of death.\""
+      },
+      "tip": {
+        "en": "Paragraph 4 compares it with malaria.",
+        "am": "አንቀጽ 4 ከወባ ጋር ያነጻጽረዋል።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "True",
+                "am": "True"
+              },
+              {
+                "en": "False",
+                "am": "False"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Deaths from accidents equal deaths from malaria (the 9th cause), and the rate is among the highest in the world. True.",
+              "am": "የአደጋ ሞት ከወባ ሞት (9ኛ ምክንያት) ጋር እኩል ነው፤ መጠኑም ከዓለም ከፍተኛዎቹ ነው። እውነት።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "True",
+          "am": "True"
+        }
+      }
+    },
+    {
+      "id": "hw3",
+      "type": "choice",
+      "question": {
+        "en": "True or False: \"The fatality rate of road traffic accidents in Ethiopia is the lowest in the Sub-Saharan Africa region.\"",
+        "am": "እውነት ወይስ ሐሰት፦ \"The fatality rate of road traffic accidents in Ethiopia is the lowest in the Sub-Saharan Africa region.\""
+      },
+      "tip": {
+        "en": "Compare 4984.3 with 574.",
+        "am": "4984.3ን ከ574 ጋር አነጻጽሩ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "True",
+                "am": "True"
+              },
+              {
+                "en": "False",
+                "am": "False"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Ethiopia had 4984.3 deaths per 100,000 vehicles, far more than the sub-Saharan average of 574. False.",
+              "am": "ኢትዮጵያ ከ100,000 ተሽከርካሪ 4984.3 ሞት ነበራት፤ ከሰሃራ በታች አማካይ 574 እጅግ ይበልጣል። ሐሰት።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "False",
+          "am": "False"
+        }
+      }
+    },
+    {
+      "id": "hw4",
+      "type": "choice",
+      "question": {
+        "en": "True or False: \"The beds occupied by orthopedic cases in low and middle income countries are not that significant.\"",
+        "am": "እውነት ወይስ ሐሰት፦ \"The beds occupied by orthopedic cases ... are not that significant.\""
+      },
+      "tip": {
+        "en": "Paragraph 1 gives a percentage.",
+        "am": "አንቀጽ 1 መቶኛ ይሰጣል።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "True",
+                "am": "True"
+              },
+              {
+                "en": "False",
+                "am": "False"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Injured people fill 30 to 70 percent of orthopedic beds: that is very significant. False.",
+              "am": "ተጎጂዎች 30–70% የአጥንት ሕክምና አልጋዎችን ይይዛሉ፤ ይህ በጣም ከፍተኛ ነው። ሐሰት።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "False",
+          "am": "False"
+        }
+      }
+    },
+    {
+      "id": "hw5",
+      "type": "choice",
+      "question": {
+        "en": "True or False: \"In low and middle income countries, the number of vehicles and rate of death are related disproportionately.\"",
+        "am": "እውነት ወይስ ሐሰት፦ \"In low and middle income countries, the number of vehicles and rate of death are related disproportionately.\""
+      },
+      "tip": {
+        "en": "54% of vehicles but 90% of deaths: is that balanced?",
+        "am": "54% ተሽከርካሪ ግን 90% ሞት፦ ይህ ሚዛናዊ ነው?"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "True",
+                "am": "True"
+              },
+              {
+                "en": "False",
+                "am": "False"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "54% of vehicles but 90% of deaths is an asymmetrical (disproportionate) relationship. True.",
+              "am": "54% ተሽከርካሪ ግን 90% ሞት ያልተመጣጠነ ግንኙነት ነው። እውነት።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "True",
+          "am": "True"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Reading: Socio-Economic Impacts of Road Traffic Accidents",
+      "am": "ፈተና፦ ንባብ፦ የመንገድ ትራፊክ አደጋዎች ማኅበራዊና ኢኮኖሚያዊ ተጽዕኖዎች"
+    },
+    "description": {
+      "en": "National-exam style: choose the best answer (A–D).",
+      "am": "የብሔራዊ ፈተና ዓይነት፦ ትክክለኛውን መልስ (A–D) ምረጡ።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "Paragraph 1: \"...every year more than 1.25 million people die on the world's roads and about 50 million people are injured or disabled...\"\nAccording to WHO, how many people are injured or disabled every year?",
+          "am": "በዓለም ጤና ድርጅት መሠረት በየዓመቱ ስንት ሰዎች ይጎዳሉ ወይም አካል ጉዳተኛ ይሆናሉ?"
+        },
+        "options": [
+          {
+            "en": "1.25 million",
+            "am": "1.25 million"
+          },
+          {
+            "en": "90 million",
+            "am": "90 million"
+          },
+          {
+            "en": "30 to 70 million",
+            "am": "30 to 70 million"
+          },
+          {
+            "en": "About 50 million",
+            "am": "About 50 million"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "The text says \"about 50 million people are injured or disabled\". 1.25 million is the number of deaths.",
+          "am": "ጽሑፉ \"about 50 million\" ይላል። 1.25 ሚሊዮን የሞቱት ቁጥር ነው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "What is the main idea of paragraph 1?",
+          "am": "የአንቀጽ 1 ዋና ሐሳብ ምንድን ነው?"
+        },
+        "options": [
+          {
+            "en": "Hospitals in developing countries have few beds.",
+            "am": "Hospitals in developing countries have few beds."
+          },
+          {
+            "en": "Malaria is the ninth cause of death.",
+            "am": "Malaria is the ninth cause of death."
+          },
+          {
+            "en": "WHO builds roads in poor countries.",
+            "am": "WHO builds roads in poor countries."
+          },
+          {
+            "en": "Road traffic accidents are a global public health and development issue.",
+            "am": "Road traffic accidents are a global public health and development issue."
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "The first sentence is the topic sentence: road accidents are a public health and development issue worldwide. The numbers support it.",
+          "am": "የመጀመሪያው ዓረፍተ ነገር ርዕሰ ዓረፍተ ነገር ነው፤ ቁጥሮቹ ይደግፉታል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "By 2030, road traffic injuries are predicted to be ...",
+          "am": "በ2030 የመንገድ ጉዳት ... እንደሚሆን ይገመታል።"
+        },
+        "options": [
+          {
+            "en": "the first cause of death",
+            "am": "the first cause of death"
+          },
+          {
+            "en": "the ninth leading cause of death",
+            "am": "the ninth leading cause of death"
+          },
+          {
+            "en": "less important than today",
+            "am": "less important than today"
+          },
+          {
+            "en": "the seventh leading contributor to the global burden of disease and injury",
+            "am": "the seventh leading contributor to the global burden of disease and injury"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "WHO predicts it will be \"the seventh leading contributor ... by 2030\". Ninth is its rank now.",
+          "am": "በ2030 \"seventh leading contributor\" ይሆናል ተብሏል። ዘጠነኛ የአሁኑ ደረጃው ነው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Paragraph 2: \"...showing an asymmetrical relationship between the numbers of deaths and the level of motorization.\"\nThe word \"asymmetrical\" is closest in meaning to ...",
+          "am": "\"asymmetrical\" የሚለው ቃል ቅርብ ትርጉሙ ..."
+        },
+        "options": [
+          {
+            "en": "equal",
+            "am": "equal"
+          },
+          {
+            "en": "increasing slowly",
+            "am": "increasing slowly"
+          },
+          {
+            "en": "unknown",
+            "am": "unknown"
+          },
+          {
+            "en": "unbalanced",
+            "am": "unbalanced"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "54% of vehicles but 90% of deaths is not balanced, so asymmetrical = unbalanced, unequal.",
+          "am": "54% ተሽከርካሪ ግን 90% ሞት ሚዛናዊ አይደለም፤ ስለዚህ asymmetrical = ያልተመጣጠነ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Low and middle income countries lose about 5% of their GDP to road crashes. According to paragraph 2, this loss is ...",
+          "am": "ዝቅተኛና መካከለኛ ገቢ አገሮች የሚያጡት 5% GDP በአንቀጽ 2 መሠረት ..."
+        },
+        "options": [
+          {
+            "en": "more than double the development aid they receive",
+            "am": "more than double the development aid they receive"
+          },
+          {
+            "en": "equal to the aid they receive",
+            "am": "equal to the aid they receive"
+          },
+          {
+            "en": "less than the aid they receive",
+            "am": "less than the aid they receive"
+          },
+          {
+            "en": "paid back by WHO",
+            "am": "paid back by WHO"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "The text: \"5% loss of GDP, which is more than double that of the development assistance that they receive.\"",
+          "am": "ጽሑፉ፦ \"more than double that of the development assistance\" ይላል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Paragraph 3: Africa owns only ___ of the world's vehicles but contributes ___ of road deaths.",
+          "am": "አፍሪካ የዓለምን ___ ተሽከርካሪ ይዛ ___ ሞት ታበረክታለች።"
+        },
+        "options": [
+          {
+            "en": "16% / 2%",
+            "am": "16% / 2%"
+          },
+          {
+            "en": "17.5% / 26.6%",
+            "am": "17.5% / 26.6%"
+          },
+          {
+            "en": "54% / 90%",
+            "am": "54% / 90%"
+          },
+          {
+            "en": "2% / 16%",
+            "am": "2% / 16%"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Africa: 2% of vehicles, 16% of deaths.",
+          "am": "አፍሪካ፦ 2% ተሽከርካሪ፣ 16% ሞት።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "According to paragraph 3, why will Africa continue to have the highest death rates?",
+          "am": "በአንቀጽ 3 መሠረት አፍሪካ ለምን ከፍተኛ የሞት መጠን ይቀጥላል?"
+        },
+        "options": [
+          {
+            "en": "Because it has the most vehicles in the world",
+            "am": "Because it has the most vehicles in the world"
+          },
+          {
+            "en": "Because drivers are well trained",
+            "am": "Because drivers are well trained"
+          },
+          {
+            "en": "Because of fast urbanization and motorization with poor infrastructure and road safety",
+            "am": "Because of fast urbanization and motorization with poor infrastructure and road safety"
+          },
+          {
+            "en": "Because WHO stopped helping",
+            "am": "Because WHO stopped helping"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "The text says: due to a high rate of urbanization and motorization despite poor infrastructural development and road safety.",
+          "am": "ጽሑፉ፦ በፈጣን ከተሜነትና የተሽከርካሪ መስፋፋት፣ ከደካማ መሠረተ ልማትና የመንገድ ደኅንነት ጋር ይላል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "In 2013 Ethiopia's road crash fatality rate was 4984.3 deaths per 100,000 vehicles. Across sub-Saharan Africa it was ...",
+          "am": "በ2013 የሰሃራ በታች አፍሪካ መጠን ስንት ነበር?"
+        },
+        "options": [
+          {
+            "en": "17.5",
+            "am": "17.5"
+          },
+          {
+            "en": "26.6",
+            "am": "26.6"
+          },
+          {
+            "en": "4984.3",
+            "am": "4984.3"
+          },
+          {
+            "en": "574",
+            "am": "574"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Scanning the paragraph: \"compared to 574 across sub-Saharan African countries\".",
+          "am": "አንቀጹን ስንቃኝ፦ \"compared to 574\"።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Paragraph 4: \"The number of people killed by road traffic accident was equivalent to those who died due to malaria.\"\n\"Equivalent to\" means ...",
+          "am": "Paragraph 4: \"The number of people killed by road traffic accident was equivalent to those who died due to malaria.\"\n\"Equivalent to\" means ..."
+        },
+        "options": [
+          {
+            "en": "much smaller than",
+            "am": "much smaller than"
+          },
+          {
+            "en": "different from",
+            "am": "different from"
+          },
+          {
+            "en": "caused by",
+            "am": "caused by"
+          },
+          {
+            "en": "equal to",
+            "am": "equal to"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "\"Equivalent to\" = equal to, the same amount as.",
+          "am": "\"Equivalent to\" = ከ... ጋር እኩል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Compared with the US, the number of people injured or killed in ONE crash in Ethiopia is ...",
+          "am": "ከአሜሪካ ጋር ሲነጻጸር በኢትዮጵያ በአንድ አደጋ የሚሞቱ/የሚጎዱ ..."
+        },
+        "options": [
+          {
+            "en": "about 3 times higher",
+            "am": "about 3 times higher"
+          },
+          {
+            "en": "about 30 times higher",
+            "am": "about 30 times higher"
+          },
+          {
+            "en": "the same",
+            "am": "the same"
+          },
+          {
+            "en": "30% lower",
+            "am": "30% lower"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "\"about 30 times higher than that of the US\".",
+          "am": "\"about 30 times higher\"።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Paragraph 5: \"It will continue affecting the livelihood of the community ... unless effective measures are taken.\"\nWhat does \"It\" refer to?",
+          "am": "\"It\" የሚያመለክተው ምንን ነው?"
+        },
+        "options": [
+          {
+            "en": "The WHO",
+            "am": "The WHO"
+          },
+          {
+            "en": "The economy",
+            "am": "The economy"
+          },
+          {
+            "en": "Road traffic deaths and injuries (the problem)",
+            "am": "Road traffic deaths and injuries (the problem)"
+          },
+          {
+            "en": "Malaria",
+            "am": "Malaria"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "\"It\" goes back to the subject of the sentence before: road traffic deaths and injuries, i.e. the problem.",
+          "am": "\"It\" ወደ ቀደመው ዓረፍተ ነገር ባለቤት ይመለሳል፦ የመንገድ ሞትና ጉዳት (ችግሩ)።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "The word \"livelihood\" (paragraphs 4–6) means ...",
+          "am": "\"livelihood\" የሚለው ቃል ትርጉሙ ..."
+        },
+        "options": [
+          {
+            "en": "a type of vehicle",
+            "am": "a type of vehicle"
+          },
+          {
+            "en": "a long life",
+            "am": "a long life"
+          },
+          {
+            "en": "a hospital",
+            "am": "a hospital"
+          },
+          {
+            "en": "the way people earn money to live",
+            "am": "the way people earn money to live"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Livelihood = the means of earning a living (income, job).",
+          "am": "Livelihood = መተዳደሪያ (ገቢ፣ ሥራ)።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "According to paragraph 6, how do road accidents push families into poverty?",
+          "am": "በአንቀጽ 6 መሠረት አደጋ ቤተሰብን ወደ ድህነት እንዴት ይገፋል?"
+        },
+        "options": [
+          {
+            "en": "By increasing their salaries",
+            "am": "By increasing their salaries"
+          },
+          {
+            "en": "Through medical costs and the loss of the family's income generators",
+            "am": "Through medical costs and the loss of the family's income generators"
+          },
+          {
+            "en": "By giving them new cars",
+            "am": "By giving them new cars"
+          },
+          {
+            "en": "By closing schools",
+            "am": "By closing schools"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "\"...the costs of medical care, treatment and loss of family's income generators.\"",
+          "am": "\"the costs of medical care, treatment and loss of family's income generators\"።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which is NOT mentioned as an impact on the national economy?",
+          "am": "በአገር ኢኮኖሚ ላይ ካሉ ተጽዕኖዎች ያልተጠቀሰው የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "Increasing foreign tourism",
+            "am": "Increasing foreign tourism"
+          },
+          {
+            "en": "Damaging valuable property",
+            "am": "Damaging valuable property"
+          },
+          {
+            "en": "Killing and disabling the productive age group",
+            "am": "Killing and disabling the productive age group"
+          },
+          {
+            "en": "Consuming scarce resources",
+            "am": "Consuming scarce resources"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Tourism is not mentioned. The other three are listed in paragraph 6.",
+          "am": "ቱሪዝም አልተጠቀሰም። ሌሎቹ ሦስቱ በአንቀጽ 6 ተዘርዝረዋል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Paragraph 7: \"...reaching a catastrophic level...\" The word \"catastrophic\" means ...",
+          "am": "Paragraph 7: \"...reaching a catastrophic level...\" The word \"catastrophic\" means ..."
+        },
+        "options": [
+          {
+            "en": "very small",
+            "am": "very small"
+          },
+          {
+            "en": "slowly improving",
+            "am": "slowly improving"
+          },
+          {
+            "en": "extremely bad, disastrous",
+            "am": "extremely bad, disastrous"
+          },
+          {
+            "en": "hopeful",
+            "am": "hopeful"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Catastrophic = causing great damage; a disaster.",
+          "am": "Catastrophic = ታላቅ ጉዳት የሚያደርስ፤ አደጋ።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "What does the writer suggest in the last paragraph?",
+          "am": "ጸሐፊው በመጨረሻው አንቀጽ ምን ይጠቁማል?"
+        },
+        "options": [
+          {
+            "en": "Stop all vehicles in Ethiopia",
+            "am": "Stop all vehicles in Ethiopia"
+          },
+          {
+            "en": "Nothing can be done",
+            "am": "Nothing can be done"
+          },
+          {
+            "en": "Build more hospitals only",
+            "am": "Build more hospitals only"
+          },
+          {
+            "en": "Collect and analyze timely, accurate data to find reasonable solutions",
+            "am": "Collect and analyze timely, accurate data to find reasonable solutions"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "The writer says timely, accurate, relevant data must be collected and analyzed to find solutions.",
+          "am": "ጸሐፊው መፍትሔ ለማግኘት ወቅታዊ፣ ትክክለኛ መረጃ መሰብሰብና መተንተን እንዳለበት ይናገራል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "What is the main purpose of the writer?",
+          "am": "የጸሐፊው ዋና ዓላማ ምንድን ነው?"
+        },
+        "options": [
+          {
+            "en": "To inform readers about the socio-economic impacts of road accidents",
+            "am": "To inform readers about the socio-economic impacts of road accidents"
+          },
+          {
+            "en": "To entertain readers with a story",
+            "am": "To entertain readers with a story"
+          },
+          {
+            "en": "To advertise cars",
+            "am": "To advertise cars"
+          },
+          {
+            "en": "To describe a beautiful road",
+            "am": "To describe a beautiful road"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "The text gives facts and numbers to inform; it does not tell a story or sell anything.",
+          "am": "ጽሑፉ ለማሳወቅ እውነታና ቁጥር ይሰጣል፤ ታሪክ አይነግርም፣ አይሸጥም።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "How are the ideas organized in the text?",
+          "am": "በጽሑፉ ውስጥ ሐሳቦቹ እንዴት ተደራጅተዋል?"
+        },
+        "options": [
+          {
+            "en": "From specific (Ethiopia) to general (the world)",
+            "am": "From specific (Ethiopia) to general (the world)"
+          },
+          {
+            "en": "From general (the world) to specific (Africa, Ethiopia, families)",
+            "am": "From general (the world) to specific (Africa, Ethiopia, families)"
+          },
+          {
+            "en": "In time order, from the oldest event to the newest",
+            "am": "In time order, from the oldest event to the newest"
+          },
+          {
+            "en": "By comparing two cars",
+            "am": "By comparing two cars"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "World (para 1–2) → Africa (3) → Ethiopia (4–5) → families and economy (6): general to specific.",
+          "am": "ዓለም → አፍሪካ → ኢትዮጵያ → ቤተሰብ፦ ከአጠቃላይ ወደ ዝርዝር።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "The best title for the whole text is ...",
+          "am": "ለጽሑፉ በሙሉ ምርጡ ርዕስ ..."
+        },
+        "options": [
+          {
+            "en": "Road Traffic Accidents: A Health and Economic Problem",
+            "am": "Road Traffic Accidents: A Health and Economic Problem"
+          },
+          {
+            "en": "The History of Cars",
+            "am": "The History of Cars"
+          },
+          {
+            "en": "How to Drive Safely in Africa",
+            "am": "How to Drive Safely in Africa"
+          },
+          {
+            "en": "Malaria in Ethiopia",
+            "am": "Malaria in Ethiopia"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "The whole text is about how road accidents harm health, families and economies.",
+          "am": "ጽሑፉ በሙሉ አደጋ ጤናን፣ ቤተሰብንና ኢኮኖሚን እንዴት እንደሚጎዳ ነው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "What type of text is this?",
+          "am": "ይህ ምን ዓይነት ጽሑፍ ነው?"
+        },
+        "options": [
+          {
+            "en": "Expository",
+            "am": "Expository"
+          },
+          {
+            "en": "Narrative",
+            "am": "Narrative"
+          },
+          {
+            "en": "Poem",
+            "am": "Poem"
+          },
+          {
+            "en": "Dialogue",
+            "am": "Dialogue"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "It explains a topic with facts and statistics: expository.",
+          "am": "ርዕሱን በእውነታና በስታቲስቲክስ ያብራራል፦ ገላጭ (expository)።"
+        },
+        "needs_calculation": false
+      }
+    ]
+  }
+}

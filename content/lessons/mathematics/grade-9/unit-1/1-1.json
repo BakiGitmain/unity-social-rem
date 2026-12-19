@@ -1164,6 +1164,18 @@
             "en": "1) The complement is $A' = \\{x \\mid x \\in U \\text{ and } x \\notin A\\}$ (the notebook wrote $x \\in A$). 2) The second De Morgan law is $(A \\cap B)' = U \\setminus (A \\cap B) = A' \\cup B'$ (the notebook wrote $U \\setminus (A \\cup B)$).",
             "am": "1) ማሟያው $A' = \\{x \\mid x \\in U \\text{ and } x \\notin A\\}$ ነው (በደብተሩ $x \\in A$ ተጽፏል)። 2) ሁለተኛው የደ ሞርጋን ሕግ $(A \\cap B)' = U \\setminus (A \\cap B) = A' \\cup B'$ ነው (በደብተሩ $U \\setminus (A \\cup B)$ ተጽፏል)።"
           }
+        },
+        {
+          "type": "keypoint",
+          "variant": "note",
+          "title": {
+            "en": "Two more difference rules",
+            "am": "ሁለት ተጨማሪ የልዩነት ደንቦች"
+          },
+          "text": {
+            "en": "$A setminus (B cup C) = (A setminus B) cap (A setminus C)$: to be outside \"B or C\", an element must be outside B AND outside C. Also $A setminus B = A setminus (A cap B)$: from A we only ever remove the part shared with B.",
+            "am": "$A setminus (B cup C) = (A setminus B) cap (A setminus C)$፦ ከ«B ወይም C» ውጭ ለመሆን አንድ አባል ከB ውጭ እና ከC ውጭ መሆን አለበት። እንዲሁም $A setminus B = A setminus (A cap B)$፦ ከA የምናስወግደው ከB ጋር የሚጋራውን ክፍል ብቻ ነው።"
+          }
         }
       ]
     },
@@ -1572,6 +1584,18 @@
           "text": {
             "en": "$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$. Why subtract? When we add $n(A)$ and $n(B)$, the elements in BOTH sets are counted twice. So we take them away once.",
             "am": "$n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$። ለምን እንቀንሳለን? $n(A)$ን እና $n(B)$ን ስንደምር በሁለቱም ስብስቦች ያሉት አባላት ሁለት ጊዜ ይቆጠራሉ። ስለዚህ አንድ ጊዜ እንቀንሳቸዋለን።"
+          }
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "Symmetric difference",
+            "am": "ሲሜትሪክ ልዩነት"
+          },
+          "text": {
+            "en": "$n(A Delta B) = n(A) + n(B) - 2n(A cap B)$. Why 2? $A Delta B$ leaves out the middle completely: once because it was counted in $n(A)$, once in $n(B)$.",
+            "am": "$n(A Delta B) = n(A) + n(B) - 2n(A cap B)$። ለምን 2? $A Delta B$ መሃሉን ሙሉ በሙሉ ይተዋል፦ አንድ ጊዜ በ$n(A)$ ስለተቆጠረ፣ አንድ ጊዜ በ$n(B)$።"
           }
         },
         {
@@ -5316,6 +5340,136 @@
         "answer": {
           "en": "14 students take only Chemistry.",
           "am": "14 ተማሪዎች ኬሚስትሪን ብቻ ይወስዳሉ።"
+        }
+      }
+    },
+    {
+      "id": "h19",
+      "type": "written",
+      "question": {
+        "en": "Class question 16: 100 students were asked whether they take Mathematics or English. 60 take Mathematics, 15 take both, and 20 take neither. How many take English but not Mathematics?",
+        "am": "የክፍል ጥያቄ 16፦ 100 ተማሪዎች ሒሳብ ወይም እንግሊዝኛ ይወስዱ እንደሆነ ተጠየቁ። 60 ሒሳብ ይወስዳሉ፣ 15 ሁለቱንም ይወስዳሉ፣ 20 አንዳቸውንም አይወስዱም። እንግሊዝኛ የሚወስዱ ግን ሒሳብ የማይወስዱ ስንት ናቸው?"
+      },
+      "tip": {
+        "en": "First find how many take at least one subject. Then take away the whole Mathematics circle.",
+        "am": "መጀመሪያ ቢያንስ አንዱን ትምህርት የሚወስዱ ስንት እንደሆኑ ፈልጉ። ከዚያ ሙሉውን የሒሳብ ክበብ ቀንሱ።"
+      },
+      "hints": [
+        {
+          "en": "At least one subject: $100 - 20 = 80$.",
+          "am": "ቢያንስ አንድ ትምህርት፦ $100 - 20 = 80$።"
+        },
+        {
+          "en": "The 60 Mathematics students already include the 15 who take both.",
+          "am": "60ዎቹ የሒሳብ ተማሪዎች ሁለቱንም የሚወስዱትን 15 ቀድመው ያካትታሉ።"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "English only",
+            "am": "እንግሊዝኛ ብቻ"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 20
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "venn": {
+          "sets": 2,
+          "labels": [
+            "M",
+            "E"
+          ],
+          "elements": {
+            "A": [
+              "45"
+            ],
+            "AB": [
+              "15"
+            ],
+            "B": [
+              "20"
+            ],
+            "none": [
+              "20"
+            ]
+          }
+        },
+        "guide": {
+          "asks": {
+            "en": "How many students are in the English circle but NOT in the Mathematics circle?",
+            "am": "በእንግሊዝኛ ክበብ ውስጥ ያሉ ግን በሒሳብ ክበብ ውስጥ የሌሉ ስንት ተማሪዎች ናቸው?"
+          },
+          "known": {
+            "en": "$n(U) = 100$, $n(M) = 60$, $n(M cap E) = 15$, neither $= 20$",
+            "am": "$n(U) = 100$፣ $n(M) = 60$፣ $n(M cap E) = 15$፣ አንዳቸውም $= 20$"
+          },
+          "rule": {
+            "en": "$n(M cup E) = n(U) - \text{neither}$. English only $= n(M cup E) - n(M)$.",
+            "am": "$n(M cup E) = n(U) - \text{አንዳቸውም}$። እንግሊዝኛ ብቻ $= n(M cup E) - n(M)$።"
+          },
+          "mistake": {
+            "en": "Doing $80 - 60 + 15 = 35$: that is ALL English students $n(E)$, not English only.",
+            "am": "$80 - 60 + 15 = 35$ ማድረግ፦ ያ ሁሉም የእንግሊዝኛ ተማሪዎች $n(E)$ ነው፣ እንግሊዝኛ ብቻ አይደለም።"
+          },
+          "check": {
+            "en": "$45 + 15 + 20 + 20 = 100$ ✓",
+            "am": "$45 + 15 + 20 + 20 = 100$ ✓"
+          }
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "At least one subject: $100 - 20 = 80$ → $n(M cup E) = 80$",
+              "am": "ቢያንስ አንድ ትምህርት፦ $100 - 20 = 80$ → $n(M cup E) = 80$"
+            },
+            "why": {
+              "en": "Everyone except the 20 outside both circles.",
+              "am": "ከሁለቱም ክበቦች ውጭ ካሉት 20 በስተቀር ሁሉም።"
+            },
+            "shade": "M∪E"
+          },
+          {
+            "text": {
+              "en": "Mathematics only $= 60 - 15 = 45$",
+              "am": "ሒሳብ ብቻ $= 60 - 15 = 45$"
+            },
+            "why": {
+              "en": "The 60 includes the 15 in the middle.",
+              "am": "60ው መሃል ያሉትን 15 ያካትታል።"
+            },
+            "shade": "M∖E"
+          },
+          {
+            "text": {
+              "en": "English only $= 80 - 60 = 20$",
+              "am": "እንግሊዝኛ ብቻ $= 80 - 60 = 20$"
+            },
+            "why": {
+              "en": "Remove the whole Mathematics circle (45 + 15) from the union.",
+              "am": "ሙሉውን የሒሳብ ክበብ (45 + 15) ከውህደቱ አስወግዱ።"
+            },
+            "shade": "E∖M"
+          },
+          {
+            "text": {
+              "en": "So $n(E) = 20 + 15 = 35$",
+              "am": "ስለዚህ $n(E) = 20 + 15 = 35$"
+            },
+            "why": {
+              "en": "English only + both.",
+              "am": "እንግሊዝኛ ብቻ + ሁለቱም።"
+            },
+            "shade": "E"
+          }
+        ],
+        "answer": {
+          "en": "20 students take English but not Mathematics.",
+          "am": "20 ተማሪዎች እንግሊዝኛ ይወስዳሉ ግን ሒሳብ አይወስዱም።"
         }
       }
     }

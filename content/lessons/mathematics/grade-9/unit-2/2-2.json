@@ -1,0 +1,1766 @@
+{
+  "subject": "mathematics",
+  "grade": 9,
+  "unit": {
+    "number": 2,
+    "slug": "unit-2",
+    "label": {
+      "en": "Unit Two",
+      "am": "ምዕራፍ ሁለት"
+    },
+    "title": {
+      "en": "The Number System",
+      "am": "የቁጥር ሥርዓት"
+    },
+    "description": {
+      "en": "Euclid's division lemma, primes and divisibility, GCF and LCM, rational and irrational numbers, real numbers and intervals, exponents and radicals.",
+      "am": "የዩክሊድ የማካፈል ለማ፣ ቀዳሚ ቁጥሮችና የመካፈል ሙከራዎች፣ ታ.ጋ.አ እና ት.ጋ.ብ፣ ምክንያታዊና ኢ-ምክንያታዊ ቁጥሮች፣ እውነተኛ ቁጥሮችና ክፍተቶች፣ ኤክስፖነንቶችና ራዲካሎች።"
+    }
+  },
+  "lesson": {
+    "code": "2.2",
+    "slug": "2-2",
+    "sort_order": 2,
+    "minutes": 16,
+    "title": {
+      "en": "GCF and LCM",
+      "am": "ታላቁ የጋራ አካፋይና ትንሹ የጋራ ብዜት"
+    },
+    "summary": {
+      "en": "Finding the GCF and LCM by listing, by prime factorization, by Euclid's division method and by the ladder method; GCF × LCM = a × b; and the classic exam word problems (ratio, remainders, \"increased by\").",
+      "am": "ታ.ጋ.አ እና ት.ጋ.ብን በመዘርዘር፣ በቀዳሚ ፋክተሮች፣ በዩክሊድ የማካፈል ዘዴና በመሰላል ዘዴ ማግኘት፤ ታ.ጋ.አ × ት.ጋ.ብ = a × b፤ እና የተለመዱ የፈተና የቃላት ጥያቄዎች (ጥምርታ፣ ቀሪ፣ «ሲጨመር»)።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "GCF and LCM",
+        "am": "ታ.ጋ.አ እና ት.ጋ.ብ"
+      },
+      "icon": "layers",
+      "blocks": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "icon": "target",
+              "title": {
+                "en": "GCF",
+                "am": "ታ.ጋ.አ (GCF)"
+              },
+              "text": {
+                "en": "**Greatest common factor**: the biggest number that divides all of them.",
+                "am": "**ታላቁ የጋራ አካፋይ**፦ ሁሉንም የሚያካፍል ትልቁ ቁጥር።"
+              }
+            },
+            {
+              "icon": "layers",
+              "title": {
+                "en": "LCM",
+                "am": "ት.ጋ.ብ (LCM)"
+              },
+              "text": {
+                "en": "**Least common multiple**: the smallest number all of them divide.",
+                "am": "**ትንሹ የጋራ ብዜት**፦ ሁሉም የሚያካፍሉት ትንሹ ቁጥር።"
+              }
+            }
+          ]
+        },
+        {
+          "type": "worked",
+          "title": {
+            "en": "By listing",
+            "am": "በመዘርዘር"
+          },
+          "problem": {
+            "en": "Find GCF(36, 56) and LCM(6, 8).",
+            "am": "ታ.ጋ.አ(36፣ 56) እና ት.ጋ.ብ(6፣ 8)ን ፈልጉ።"
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "Factors of 36: 1, 2, 3, **4**, 6, 9, 12, 18, 36",
+                "am": "የ36 አካፋዮች፦ 1፣ 2፣ 3፣ **4**፣ 6፣ 9፣ 12፣ 18፣ 36"
+              },
+              "why": {
+                "en": "List every number that divides 36.",
+                "am": "36ን የሚያካፍሉትን ሁሉ ዘርዝሩ።"
+              }
+            },
+            {
+              "text": {
+                "en": "Factors of 56: 1, 2, **4**, 7, 8, 14, 28, 56 → GCF = 4",
+                "am": "የ56 አካፋዮች፦ 1፣ 2፣ **4**፣ 7፣ 8፣ 14፣ 28፣ 56 → ታ.ጋ.አ = 4"
+              },
+              "why": {
+                "en": "Common: 1, 2, 4. The greatest is 4.",
+                "am": "የጋራ፦ 1፣ 2፣ 4። ትልቁ 4 ነው።"
+              }
+            },
+            {
+              "text": {
+                "en": "Multiples of 6: 6, 12, 18, **24**; of 8: 8, 16, **24** → LCM = 24",
+                "am": "የ6 ብዜቶች፦ 6፣ 12፣ 18፣ **24**፤ የ8፦ 8፣ 16፣ **24** → ት.ጋ.ብ = 24"
+              },
+              "why": {
+                "en": "The first number in both lists.",
+                "am": "በሁለቱም ዝርዝር ያለ የመጀመሪያው ቁጥር።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "GCF(36, 56) = 4, LCM(6, 8) = 24",
+            "am": "ታ.ጋ.አ(36፣ 56) = 4፣ ት.ጋ.ብ(6፣ 8) = 24"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Prime factorization method",
+        "am": "የቀዳሚ ፋክተሮች ዘዴ"
+      },
+      "icon": "git-branch",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "The rule",
+            "am": "ደንቡ"
+          },
+          "text": {
+            "en": "**GCF** = common primes with the **smallest** power. **LCM** = all primes with the **highest** power.",
+            "am": "**ታ.ጋ.አ** = የጋራ ቀዳሚዎች በ**ትንሹ** ኃይል። **ት.ጋ.ብ** = ሁሉም ቀዳሚዎች በ**ትልቁ** ኃይል።"
+          }
+        },
+        {
+          "type": "worked",
+          "title": {
+            "en": "GCF(12, 18, 36) and LCM(6, 10, 16)",
+            "am": "ታ.ጋ.አ(12፣ 18፣ 36) እና ት.ጋ.ብ(6፣ 10፣ 16)"
+          },
+          "problem": {
+            "en": "Use prime factorization.",
+            "am": "ቀዳሚ ፋክተሮችን ተጠቀሙ።"
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "$12 = 2^2 \\cdot 3$, $18 = 2 \\cdot 3^2$, $36 = 2^2 \\cdot 3^2$",
+                "am": "$12 = 2^2 \\cdot 3$፣ $18 = 2 \\cdot 3^2$፣ $36 = 2^2 \\cdot 3^2$"
+              },
+              "why": {
+                "en": "Break each number into primes.",
+                "am": "እያንዳንዱን ቁጥር ወደ ቀዳሚዎች ከፋፍሉ።"
+              }
+            },
+            {
+              "text": {
+                "en": "GCF $= 2^1 \\cdot 3^1 = 6$",
+                "am": "ታ.ጋ.አ $= 2^1 \\cdot 3^1 = 6$"
+              },
+              "why": {
+                "en": "Smallest power of 2 is $2^1$ (in 18); of 3 is $3^1$ (in 12).",
+                "am": "የ2 ትንሹ ኃይል $2^1$ (በ18)፤ የ3 $3^1$ (በ12)።"
+              }
+            },
+            {
+              "text": {
+                "en": "$6 = 2 \\cdot 3$, $10 = 2 \\cdot 5$, $16 = 2^4$",
+                "am": "$6 = 2 \\cdot 3$፣ $10 = 2 \\cdot 5$፣ $16 = 2^4$"
+              },
+              "why": {
+                "en": "Now the LCM numbers.",
+                "am": "አሁን የት.ጋ.ብ ቁጥሮች።"
+              }
+            },
+            {
+              "text": {
+                "en": "LCM $= 2^4 \\cdot 3 \\cdot 5 = 240$",
+                "am": "ት.ጋ.ብ $= 2^4 \\cdot 3 \\cdot 5 = 240$"
+              },
+              "why": {
+                "en": "Every prime that appears, each with its highest power.",
+                "am": "የሚታየው እያንዳንዱ ቀዳሚ፣ በትልቁ ኃይሉ።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "GCF = 6, LCM = 240",
+            "am": "ታ.ጋ.አ = 6፣ ት.ጋ.ብ = 240"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Euclid's division method for GCF",
+        "am": "ለታ.ጋ.አ የዩክሊድ የማካፈል ዘዴ"
+      },
+      "icon": "scale",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Divide the larger by the smaller. Then divide the divisor by the remainder. Repeat until the remainder is 0. The **last divisor** is the GCF.",
+            "am": "ትልቁን በትንሹ አካፍሉ። ከዚያ አካፋዩን በቀሪው አካፍሉ። ቀሪው 0 እስኪሆን ድገሙ። **የመጨረሻው አካፋይ** ታ.ጋ.አ ነው።"
+          }
+        },
+        {
+          "type": "worked",
+          "title": {
+            "en": "GCF(64, 120)",
+            "am": "ታ.ጋ.አ(64፣ 120)"
+          },
+          "problem": {
+            "en": "Find GCF(64, 120) by Euclid's method.",
+            "am": "ታ.ጋ.አ(64፣ 120)ን በዩክሊድ ዘዴ ፈልጉ።"
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "$120 = 64 \\cdot 1 + 56$",
+                "am": "$120 = 64 \\cdot 1 + 56$"
+              },
+              "why": {
+                "en": "Larger ÷ smaller.",
+                "am": "ትልቁ ÷ ትንሹ።"
+              }
+            },
+            {
+              "text": {
+                "en": "$64 = 56 \\cdot 1 + 8$",
+                "am": "$64 = 56 \\cdot 1 + 8$"
+              },
+              "why": {
+                "en": "Now divide the old divisor (64) by the remainder (56).",
+                "am": "አሁን የቀደመውን አካፋይ (64) በቀሪው (56) አካፍሉ።"
+              }
+            },
+            {
+              "text": {
+                "en": "$56 = 8 \\cdot 7 + 0$",
+                "am": "$56 = 8 \\cdot 7 + 0$"
+              },
+              "why": {
+                "en": "Remainder 0: stop.",
+                "am": "ቀሪ 0፦ አቁሙ።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "GCF = 8 (the last divisor)",
+            "am": "ታ.ጋ.አ = 8 (የመጨረሻው አካፋይ)"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Ladder method for LCM",
+        "am": "ለት.ጋ.ብ የመሰላል ዘዴ"
+      },
+      "icon": "list-checks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Divide by a prime that divides **at least two** of the numbers; bring the others down unchanged. Repeat. LCM = all the divisors × what is left.",
+            "am": "**ቢያንስ ሁለቱን** ቁጥሮች በሚያካፍል ቀዳሚ አካፍሉ፤ ሌሎቹን ሳይቀየሩ ወደ ታች አውርዱ። ድገሙ። ት.ጋ.ብ = ሁሉም አካፋዮች × የቀሩት።"
+          }
+        },
+        {
+          "type": "worked",
+          "title": {
+            "en": "LCM(16, 24, 36, 54)",
+            "am": "ት.ጋ.ብ(16፣ 24፣ 36፣ 54)"
+          },
+          "problem": {
+            "en": "Use the ladder method.",
+            "am": "የመሰላል ዘዴን ተጠቀሙ።"
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "÷2: 8, 12, 18, 27",
+                "am": "÷2፦ 8፣ 12፣ 18፣ 27"
+              },
+              "why": {
+                "en": "2 divides 16, 24, 36; 54 also → 27.",
+                "am": "2 16፣ 24፣ 36ን ያካፍላል፤ 54ንም → 27።"
+              }
+            },
+            {
+              "text": {
+                "en": "÷2: 4, 6, 9, 27",
+                "am": "÷2፦ 4፣ 6፣ 9፣ 27"
+              },
+              "why": {
+                "en": "9 and 27 come down unchanged.",
+                "am": "9 እና 27 ሳይቀየሩ ይወርዳሉ።"
+              }
+            },
+            {
+              "text": {
+                "en": "÷2: 2, 3, 9, 27 → ÷3: 2, 1, 3, 9 → ÷3: 2, 1, 1, 3",
+                "am": "÷2፦ 2፣ 3፣ 9፣ 27 → ÷3፦ 2፣ 1፣ 3፣ 9 → ÷3፦ 2፣ 1፣ 1፣ 3"
+              },
+              "why": {
+                "en": "Keep going while a prime divides two numbers.",
+                "am": "አንድ ቀዳሚ ሁለት ቁጥሮችን እስካካፈለ ቀጥሉ።"
+              }
+            },
+            {
+              "text": {
+                "en": "LCM $= 2 \\cdot 2 \\cdot 2 \\cdot 3 \\cdot 3 \\cdot 2 \\cdot 3 = 2^4 \\cdot 3^3 = 432$",
+                "am": "ት.ጋ.ብ $= 2 \\cdot 2 \\cdot 2 \\cdot 3 \\cdot 3 \\cdot 2 \\cdot 3 = 2^4 \\cdot 3^3 = 432$"
+              },
+              "why": {
+                "en": "Divisors (2, 2, 2, 3, 3) × what is left (2, 1, 1, 3).",
+                "am": "አካፋዮች (2፣ 2፣ 2፣ 3፣ 3) × የቀሩት (2፣ 1፣ 1፣ 3)።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "LCM = 432",
+            "am": "ት.ጋ.ብ = 432"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Two useful facts",
+        "am": "ሁለት ጠቃሚ እውነታዎች"
+      },
+      "icon": "lightbulb",
+      "blocks": [
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "GCF × LCM",
+            "am": "ታ.ጋ.አ × ት.ጋ.ብ"
+          },
+          "text": {
+            "en": "For **two** numbers: $\\text{GCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$.",
+            "am": "ለ**ሁለት** ቁጥሮች፦ $\\text{GCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$።"
+          }
+        },
+        {
+          "type": "worked",
+          "title": {
+            "en": "Exam favourite",
+            "am": "የፈተና ተወዳጅ"
+          },
+          "problem": {
+            "en": "The GCF of two numbers is 11, the LCM is 693 and one number is 77. Find the other.",
+            "am": "የሁለት ቁጥሮች ታ.ጋ.አ 11፣ ት.ጋ.ብ 693፣ አንዱ ቁጥር 77 ነው። ሌላውን ፈልጉ።"
+          },
+          "guide": {
+            "check": {
+              "en": "GCF(77, 99) = 11 ✓ and LCM = $7 \\cdot 9 \\cdot 11 = 693$ ✓",
+              "am": "ታ.ጋ.አ(77፣ 99) = 11 ✓ እና ት.ጋ.ብ = $7 \\cdot 9 \\cdot 11 = 693$ ✓"
+            }
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "$11 \\times 693 = 77 \\times b$",
+                "am": "$11 \\times 693 = 77 \\times b$"
+              },
+              "why": {
+                "en": "GCF × LCM = product of the two numbers.",
+                "am": "ታ.ጋ.አ × ት.ጋ.ብ = የሁለቱ ቁጥሮች ብዜት።"
+              }
+            },
+            {
+              "text": {
+                "en": "$b = \\frac{11 \\times 693}{77} = \\frac{7623}{77} = 99$",
+                "am": "$b = \\frac{11 \\times 693}{77} = \\frac{7623}{77} = 99$"
+              },
+              "why": {
+                "en": "Divide both sides by 77.",
+                "am": "ሁለቱንም ጎኖች በ77 አካፍሉ።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "99",
+            "am": "99"
+          }
+        },
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "For fractions: $\\text{GCF}\\left(\\frac{a}{b}, \\frac{c}{d}\\right) = \\frac{\\text{GCF}(a, c)}{\\text{LCM}(b, d)}$ and $\\text{LCM}\\left(\\frac{a}{b}, \\frac{c}{d}\\right) = \\frac{\\text{LCM}(a, c)}{\\text{GCF}(b, d)}$.",
+            "am": "ለክፍልፋዮች፦ $\\text{GCF}\\left(\\frac{a}{b}, \\frac{c}{d}\\right) = \\frac{\\text{GCF}(a, c)}{\\text{LCM}(b, d)}$ እና $\\text{LCM}\\left(\\frac{a}{b}, \\frac{c}{d}\\right) = \\frac{\\text{LCM}(a, c)}{\\text{GCF}(b, d)}$።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Word problems: which one, GCF or LCM?",
+        "am": "የቃላት ጥያቄዎች፦ ታ.ጋ.አ ወይስ ት.ጋ.ብ?"
+      },
+      "icon": "target",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "The question says…",
+              "am": "ጥያቄው የሚለው…"
+            },
+            {
+              "en": "Use",
+              "am": "ተጠቀሙ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "\"greatest\", \"largest\", cut into equal pieces",
+                "am": "«ትልቁ»፣ በእኩል ቁርጥራጮች መቁረጥ"
+              },
+              {
+                "en": "GCF",
+                "am": "ታ.ጋ.አ"
+              }
+            ],
+            [
+              {
+                "en": "\"least\", \"smallest\", \"together again\", \"exactly divisible by all\"",
+                "am": "«ትንሹ»፣ «እንደገና አብረው»፣ «በሁሉም በትክክል የሚካፈል»"
+              },
+              {
+                "en": "LCM",
+                "am": "ት.ጋ.ብ"
+              }
+            ],
+            [
+              {
+                "en": "\"leaves remainder $r$ in each case\"",
+                "am": "«በእያንዳንዱ $r$ ይቀራል»"
+              },
+              {
+                "en": "LCM + $r$",
+                "am": "ት.ጋ.ብ + $r$"
+              }
+            ],
+            [
+              {
+                "en": "\"increased by $k$, is divisible by…\"",
+                "am": "«በ$k$ ሲጨመር በ… ይካፈላል»"
+              },
+              {
+                "en": "LCM − $k$",
+                "am": "ት.ጋ.ብ − $k$"
+              }
+            ],
+            [
+              {
+                "en": "Ratio $m : n$ with GCF $g$",
+                "am": "ጥምርታ $m : n$ ከታ.ጋ.አ $g$ ጋር"
+              },
+              {
+                "en": "Numbers $mg$ and $ng$",
+                "am": "ቁጥሮቹ $mg$ እና $ng$"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "worked",
+          "title": {
+            "en": "Ratio and GCF",
+            "am": "ጥምርታና ታ.ጋ.አ"
+          },
+          "problem": {
+            "en": "Two numbers are in the ratio 15 : 11 and their GCF is 13. Find them.",
+            "am": "ሁለት ቁጥሮች በ15 : 11 ጥምርታ ናቸው፤ ታ.ጋ.አቸው 13 ነው። ፈልጓቸው።"
+          },
+          "steps": [
+            {
+              "text": {
+                "en": "Write them as $15k$ and $11k$.",
+                "am": "$15k$ እና $11k$ ብላችሁ ጻፏቸው።"
+              },
+              "why": {
+                "en": "A ratio 15 : 11 means both are multiples of the same $k$.",
+                "am": "15 : 11 ጥምርታ ማለት ሁለቱም የአንድ $k$ ብዜቶች ናቸው።"
+              }
+            },
+            {
+              "text": {
+                "en": "GCF$(15k, 11k) = k$, so $k = 13$.",
+                "am": "ታ.ጋ.አ$(15k, 11k) = k$፣ ስለዚህ $k = 13$።"
+              },
+              "why": {
+                "en": "15 and 11 share no factor, so the GCF is just $k$.",
+                "am": "15 እና 11 የጋራ አካፋይ የላቸውም፤ ስለዚህ ታ.ጋ.አ $k$ ብቻ ነው።"
+              }
+            },
+            {
+              "text": {
+                "en": "$15 \\cdot 13 = 195$, $11 \\cdot 13 = 143$",
+                "am": "$15 \\cdot 13 = 195$፣ $11 \\cdot 13 = 143$"
+              },
+              "why": {
+                "en": "Multiply back.",
+                "am": "መልሳችሁ አባዙ።"
+              }
+            }
+          ],
+          "answer": {
+            "en": "195 and 143",
+            "am": "195 እና 143"
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "GCF",
+        "am": "ታ.ጋ.አ"
+      },
+      "definition": {
+        "en": "Greatest common factor: the largest number that divides all the given numbers.",
+        "am": "ታላቁ የጋራ አካፋይ፦ የተሰጡትን ቁጥሮች ሁሉ የሚያካፍል ትልቁ ቁጥር።"
+      }
+    },
+    {
+      "term": {
+        "en": "LCM",
+        "am": "ት.ጋ.ብ"
+      },
+      "definition": {
+        "en": "Least common multiple: the smallest number that all the given numbers divide.",
+        "am": "ትንሹ የጋራ ብዜት፦ የተሰጡት ቁጥሮች ሁሉ የሚያካፍሉት ትንሹ ቁጥር።"
+      }
+    },
+    {
+      "term": {
+        "en": "Ladder method",
+        "am": "የመሰላል ዘዴ"
+      },
+      "definition": {
+        "en": "Dividing all the numbers by common primes, step by step, to find the LCM.",
+        "am": "ት.ጋ.ብን ለማግኘት ሁሉንም ቁጥሮች በጋራ ቀዳሚዎች ደረጃ በደረጃ ማካፈል።"
+      }
+    },
+    {
+      "term": {
+        "en": "Prime factorization",
+        "am": "ቀዳሚ ፋክተራይዜሽን"
+      },
+      "definition": {
+        "en": "Writing a number as a product of primes, e.g. $12 = 2^2 \\cdot 3$.",
+        "am": "ቁጥርን እንደ ቀዳሚዎች ብዜት መጻፍ፤ ለምሳሌ $12 = 2^2 \\cdot 3$።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "Methods",
+        "am": "ዘዴዎች"
+      },
+      "points": [
+        {
+          "en": "Primes: GCF = smallest powers of common primes; LCM = highest powers of all primes.",
+          "am": "ቀዳሚዎች፦ ታ.ጋ.አ = የጋራ ቀዳሚዎች ትንሹ ኃይል፤ ት.ጋ.ብ = የሁሉም ቀዳሚዎች ትልቁ ኃይል።"
+        },
+        {
+          "en": "Euclid: divide until remainder 0; the last divisor is the GCF.",
+          "am": "ዩክሊድ፦ ቀሪው 0 እስኪሆን አካፍሉ፤ የመጨረሻው አካፋይ ታ.ጋ.አ ነው።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Exam tricks",
+        "am": "የፈተና ዘዴዎች"
+      },
+      "points": [
+        {
+          "en": "GCF × LCM = a × b (two numbers).",
+          "am": "ታ.ጋ.አ × ት.ጋ.ብ = a × b (ሁለት ቁጥሮች)።"
+        },
+        {
+          "en": "Remainder $r$ each time → LCM + $r$. Increased by $k$ → LCM − $k$.",
+          "am": "በእያንዳንዱ ቀሪ $r$ → ት.ጋ.ብ + $r$። በ$k$ ሲጨመር → ት.ጋ.ብ − $k$።"
+        },
+        {
+          "en": "Ratio $m : n$, GCF $g$ → $mg$ and $ng$.",
+          "am": "ጥምርታ $m : n$፣ ታ.ጋ.አ $g$ → $mg$ እና $ng$።"
+        }
+      ]
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: GCF and LCM",
+      "am": "ፈተና፦ ታላቁ የጋራ አካፋይና ትንሹ የጋራ ብዜት"
+    },
+    "description": {
+      "en": "12 questions, most in national-exam style.",
+      "am": "12 ጥያቄዎች፣ አብዛኞቹ በብሔራዊ ፈተና ዓይነት።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "The GCF of two numbers is 11 and their LCM is 693. If one number is 77, the other is:",
+          "am": "የሁለት ቁጥሮች ታ.ጋ.አ 11 እና ት.ጋ.ብ 693 ነው። አንዱ 77 ከሆነ ሌላው፦"
+        },
+        "options": [
+          {
+            "en": "$63$",
+            "am": "$63$"
+          },
+          {
+            "en": "$99$",
+            "am": "$99$"
+          },
+          {
+            "en": "$121$",
+            "am": "$121$"
+          },
+          {
+            "en": "$9$",
+            "am": "$9$"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "$\\frac{11 \\times 693}{77} = 99$.",
+          "am": "$\\frac{11 \\times 693}{77} = 99$።"
+        },
+        "needs_calculation": true,
+        "steps": [
+          {
+            "text": {
+              "en": "$11 \\times 693 = 7623$",
+              "am": "$11 \\times 693 = 7623$"
+            }
+          },
+          {
+            "text": {
+              "en": "$7623 \\div 77 = 99$",
+              "am": "$7623 \\div 77 = 99$"
+            }
+          }
+        ],
+        "guide": {
+          "rule": {
+            "en": "GCF × LCM = a × b.",
+            "am": "ታ.ጋ.አ × ት.ጋ.ብ = a × b።"
+          },
+          "wrong": [
+            {
+              "en": "a) GCF(77, 63) = 7, not 11.",
+              "am": "a) ታ.ጋ.አ(77፣ 63) = 7 ነው፣ 11 አይደለም።"
+            },
+            {
+              "en": "c) LCM(77, 121) = 847, not 693.",
+              "am": "c) ት.ጋ.ብ(77፣ 121) = 847 ነው፣ 693 አይደለም።"
+            },
+            {
+              "en": "d) $693 \\div 77 = 9$ forgets the GCF.",
+              "am": "d) $693 \\div 77 = 9$ ታ.ጋ.አን ይረሳል።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "Bells ring every 6, 8 and 12 minutes. They ring together now. After how many minutes will they ring together again?",
+          "am": "ደወሎች በየ6፣ 8 እና 12 ደቂቃ ይደውላሉ። አሁን አብረው ደወሉ። ከስንት ደቂቃ በኋላ እንደገና አብረው ይደውላሉ?"
+        },
+        "options": [
+          {
+            "en": "$2$",
+            "am": "$2$"
+          },
+          {
+            "en": "$24$",
+            "am": "$24$"
+          },
+          {
+            "en": "$48$",
+            "am": "$48$"
+          },
+          {
+            "en": "$576$",
+            "am": "$576$"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "\"Together again\" → LCM(6, 8, 12) = 24.",
+          "am": "«እንደገና አብረው» → ት.ጋ.ብ(6፣ 8፣ 12) = 24።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "wrong": [
+            {
+              "en": "a) 2 is the GCF, not the LCM.",
+              "am": "a) 2 ታ.ጋ.አ ነው፣ ት.ጋ.ብ አይደለም።"
+            },
+            {
+              "en": "c) 48 is a common multiple, but not the least.",
+              "am": "c) 48 የጋራ ብዜት ነው ግን ትንሹ አይደለም።"
+            },
+            {
+              "en": "d) $6 \\times 8 \\times 12$ is just the product.",
+              "am": "d) $6 \\times 8 \\times 12$ ብዜቱ ብቻ ነው።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "The least number which leaves remainder 1 when divided by 6, 7, 8, 9 and 10 is:",
+          "am": "በ6፣ 7፣ 8፣ 9 እና 10 ሲካፈል 1 የሚቀረው ትንሹ ቁጥር፦"
+        },
+        "options": [
+          {
+            "en": "$2519$",
+            "am": "$2519$"
+          },
+          {
+            "en": "$2520$",
+            "am": "$2520$"
+          },
+          {
+            "en": "$2521$",
+            "am": "$2521$"
+          },
+          {
+            "en": "$5041$",
+            "am": "$5041$"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "LCM = $2^3 \\cdot 3^2 \\cdot 5 \\cdot 7 = 2520$, then + 1.",
+          "am": "ት.ጋ.ብ = $2^3 \\cdot 3^2 \\cdot 5 \\cdot 7 = 2520$፣ ከዚያ + 1።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "rule": {
+            "en": "Same remainder $r$ each time → LCM + $r$.",
+            "am": "በእያንዳንዱ ተመሳሳይ ቀሪ $r$ → ት.ጋ.ብ + $r$።"
+          },
+          "wrong": [
+            {
+              "en": "a) LCM − 1: that leaves remainder 5, 6, 7, 8, 9.",
+              "am": "a) ት.ጋ.ብ − 1፦ ያ 5፣ 6፣ 7፣ 8፣ 9 ያስቀራል።"
+            },
+            {
+              "en": "b) 2520 leaves remainder 0.",
+              "am": "b) 2520 ቀሪ 0 ያስቀራል።"
+            },
+            {
+              "en": "d) Leaves remainder 1, but it is not the least.",
+              "am": "d) ቀሪ 1 ያስቀራል ግን ትንሹ አይደለም።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "The smallest number which, increased by 10, is divisible by 12, 15, 18, 20 and 24 is:",
+          "am": "በ10 ሲጨመር በ12፣ 15፣ 18፣ 20 እና 24 የሚካፈለው ትንሹ ቁጥር፦"
+        },
+        "options": [
+          {
+            "en": "$350$",
+            "am": "$350$"
+          },
+          {
+            "en": "$360$",
+            "am": "$360$"
+          },
+          {
+            "en": "$370$",
+            "am": "$370$"
+          },
+          {
+            "en": "$710$",
+            "am": "$710$"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "LCM = 360; the number + 10 = 360 → 350.",
+          "am": "ት.ጋ.ብ = 360፤ ቁጥሩ + 10 = 360 → 350።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "rule": {
+            "en": "\"Increased by $k$\" → LCM − $k$.",
+            "am": "«በ$k$ ሲጨመር» → ት.ጋ.ብ − $k$።"
+          },
+          "wrong": [
+            {
+              "en": "b) 360 is the LCM itself; 360 + 10 is not divisible.",
+              "am": "b) 360 ራሱ ት.ጋ.ብ ነው፤ 360 + 10 አይካፈልም።"
+            },
+            {
+              "en": "c) 370 adds instead of subtracts.",
+              "am": "c) 370 ከመቀነስ ይልቅ ይደምራል።"
+            },
+            {
+              "en": "d) 710 = 720 − 10 works but is not the smallest.",
+              "am": "d) 710 = 720 − 10 ይሠራል ግን ትንሹ አይደለም።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "Two numbers are in the ratio 3 : 4 and their LCM is 84. The numbers are:",
+          "am": "ሁለት ቁጥሮች በ3 : 4 ጥምርታ ሲሆኑ ት.ጋ.ብቸው 84 ነው። ቁጥሮቹ፦"
+        },
+        "options": [
+          {
+            "en": "21 and 28",
+            "am": "21 እና 28"
+          },
+          {
+            "en": "3 and 4",
+            "am": "3 እና 4"
+          },
+          {
+            "en": "12 and 16",
+            "am": "12 እና 16"
+          },
+          {
+            "en": "63 and 84",
+            "am": "63 እና 84"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "$3k$, $4k$ → LCM $= 12k = 84$ → $k = 7$.",
+          "am": "$3k$፣ $4k$ → ት.ጋ.ብ $= 12k = 84$ → $k = 7$።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "wrong": [
+            {
+              "en": "b) LCM(3, 4) = 12, not 84.",
+              "am": "b) ት.ጋ.ብ(3፣ 4) = 12 ነው፣ 84 አይደለም።"
+            },
+            {
+              "en": "c) LCM(12, 16) = 48.",
+              "am": "c) ት.ጋ.ብ(12፣ 16) = 48።"
+            },
+            {
+              "en": "d) Ratio 63 : 84 = 3 : 4, but LCM = 252.",
+              "am": "d) ጥምርታ 63 : 84 = 3 : 4 ነው፣ ግን ት.ጋ.ብ = 252።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "GCF(12, 18, 36) is:",
+          "am": "ታ.ጋ.አ(12፣ 18፣ 36)፦"
+        },
+        "options": [
+          {
+            "en": "$3$",
+            "am": "$3$"
+          },
+          {
+            "en": "$6$",
+            "am": "$6$"
+          },
+          {
+            "en": "$12$",
+            "am": "$12$"
+          },
+          {
+            "en": "$36$",
+            "am": "$36$"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "$2^1 \\cdot 3^1 = 6$ (smallest powers).",
+          "am": "$2^1 \\cdot 3^1 = 6$ (ትንሹ ኃይሎች)።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "wrong": [
+            {
+              "en": "a) 3 is common but 6 is greater.",
+              "am": "a) 3 የጋራ ነው ግን 6 ይበልጣል።"
+            },
+            {
+              "en": "c) 12 does not divide 18.",
+              "am": "c) 12 18ን አያካፍልም።"
+            },
+            {
+              "en": "d) 36 is the LCM.",
+              "am": "d) 36 ት.ጋ.ብ ነው።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "In the prime factorization method, the LCM takes:",
+          "am": "በቀዳሚ ፋክተሮች ዘዴ ት.ጋ.ብ የሚወስደው፦"
+        },
+        "options": [
+          {
+            "en": "Common primes with the smallest power",
+            "am": "የጋራ ቀዳሚዎች በትንሹ ኃይል"
+          },
+          {
+            "en": "All primes with the highest power",
+            "am": "ሁሉም ቀዳሚዎች በትልቁ ኃይል"
+          },
+          {
+            "en": "All primes with the smallest power",
+            "am": "ሁሉም ቀዳሚዎች በትንሹ ኃይል"
+          },
+          {
+            "en": "Only the largest prime",
+            "am": "ትልቁን ቀዳሚ ብቻ"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "LCM must be a multiple of every number, so it needs every prime at its highest power.",
+          "am": "ት.ጋ.ብ የእያንዳንዱ ቁጥር ብዜት መሆን ስላለበት እያንዳንዱን ቀዳሚ በትልቁ ኃይሉ ይፈልጋል።"
+        },
+        "needs_calculation": false,
+        "guide": {
+          "wrong": [
+            {
+              "en": "a) That is the GCF rule.",
+              "am": "a) ያ የታ.ጋ.አ ደንብ ነው።"
+            },
+            {
+              "en": "c) Too small: not a multiple of all.",
+              "am": "c) በጣም ትንሽ፦ የሁሉም ብዜት አይደለም።"
+            },
+            {
+              "en": "d) Misses the other primes.",
+              "am": "d) ሌሎቹን ቀዳሚዎች ይዘላል።"
+            }
+          ]
+        }
+      },
+      {
+        "question": {
+          "en": "$\\text{GCF}\\left(\\frac{2}{3}, \\frac{4}{9}\\right)$ is:",
+          "am": "$\\text{GCF}\\left(\\frac{2}{3}, \\frac{4}{9}\\right)$፦"
+        },
+        "options": [
+          {
+            "en": "$\\frac{2}{9}$",
+            "am": "$\\frac{2}{9}$"
+          },
+          {
+            "en": "$\\frac{4}{3}$",
+            "am": "$\\frac{4}{3}$"
+          },
+          {
+            "en": "$\\frac{2}{3}$",
+            "am": "$\\frac{2}{3}$"
+          },
+          {
+            "en": "$\\frac{1}{9}$",
+            "am": "$\\frac{1}{9}$"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "$\\frac{\\text{GCF}(2, 4)}{\\text{LCM}(3, 9)} = \\frac{2}{9}$.",
+          "am": "$\\frac{\\text{GCF}(2, 4)}{\\text{LCM}(3, 9)} = \\frac{2}{9}$።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "rule": {
+            "en": "GCF of fractions = GCF of tops ÷ LCM of bottoms.",
+            "am": "የክፍልፋዮች ታ.ጋ.አ = የላይኞቹ ታ.ጋ.አ ÷ የታችኞቹ ት.ጋ.ብ።"
+          },
+          "wrong": [
+            {
+              "en": "b) That is the LCM: $\\frac{\\text{LCM}(2,4)}{\\text{GCF}(3,9)} = \\frac{4}{3}$.",
+              "am": "b) ያ ት.ጋ.ብ ነው፦ $\\frac{\\text{LCM}(2,4)}{\\text{GCF}(3,9)} = \\frac{4}{3}$።"
+            },
+            {
+              "en": "c) Uses GCF on the bottom too.",
+              "am": "c) ታችም ታ.ጋ.አ ይጠቀማል።"
+            },
+            {
+              "en": "d) Drops the GCF of the tops.",
+              "am": "d) የላይኞቹን ታ.ጋ.አ ይጥላል።"
+            }
+          ]
+        }
+      },
+      {
+        "kind": "number",
+        "question": {
+          "en": "Find GCF(64, 120) using Euclid's division method.",
+          "am": "ታ.ጋ.አ(64፣ 120)ን በዩክሊድ የማካፈል ዘዴ ፈልጉ።"
+        },
+        "answer": {
+          "value": 8
+        },
+        "explanation": {
+          "en": "$120 = 64 + 56$, $64 = 56 + 8$, $56 = 8 \\cdot 7$ → 8.",
+          "am": "$120 = 64 + 56$፣ $64 = 56 + 8$፣ $56 = 8 \\cdot 7$ → 8።"
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "$120 = 64 \\cdot 1 + 56$",
+              "am": "$120 = 64 \\cdot 1 + 56$"
+            }
+          },
+          {
+            "text": {
+              "en": "$64 = 56 \\cdot 1 + 8$",
+              "am": "$64 = 56 \\cdot 1 + 8$"
+            }
+          },
+          {
+            "text": {
+              "en": "$56 = 8 \\cdot 7 + 0$",
+              "am": "$56 = 8 \\cdot 7 + 0$"
+            }
+          }
+        ],
+        "needs_calculation": true
+      },
+      {
+        "kind": "number",
+        "question": {
+          "en": "Find the least number exactly divisible by 32, 36, 45, 60 and 80.",
+          "am": "በ32፣ 36፣ 45፣ 60 እና 80 በትክክል የሚካፈለውን ትንሹን ቁጥር ፈልጉ።"
+        },
+        "answer": {
+          "value": 1440
+        },
+        "explanation": {
+          "en": "LCM $= 2^5 \\cdot 3^2 \\cdot 5 = 1440$.",
+          "am": "ት.ጋ.ብ $= 2^5 \\cdot 3^2 \\cdot 5 = 1440$።"
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "$32 = 2^5$, $36 = 2^2 3^2$, $45 = 3^2 5$, $60 = 2^2 \\cdot 3 \\cdot 5$, $80 = 2^4 5$",
+              "am": "$32 = 2^5$, $36 = 2^2 3^2$, $45 = 3^2 5$, $60 = 2^2 \\cdot 3 \\cdot 5$, $80 = 2^4 5$"
+            }
+          },
+          {
+            "text": {
+              "en": "$2^5 \\cdot 3^2 \\cdot 5 = 1440$",
+              "am": "$2^5 \\cdot 3^2 \\cdot 5 = 1440$"
+            }
+          }
+        ],
+        "needs_calculation": true
+      },
+      {
+        "kind": "number",
+        "question": {
+          "en": "Find LCM(6, 10, 16).",
+          "am": "ት.ጋ.ብ(6፣ 10፣ 16)ን ፈልጉ።"
+        },
+        "answer": {
+          "value": 240
+        },
+        "explanation": {
+          "en": "$2^4 \\cdot 3 \\cdot 5 = 240$.",
+          "am": "$2^4 \\cdot 3 \\cdot 5 = 240$።"
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "$6 = 2 \\cdot 3$, $10 = 2 \\cdot 5$, $16 = 2^4$",
+              "am": "$6 = 2 \\cdot 3$, $10 = 2 \\cdot 5$, $16 = 2^4$"
+            }
+          },
+          {
+            "text": {
+              "en": "$2^4 \\cdot 3 \\cdot 5 = 240$",
+              "am": "$2^4 \\cdot 3 \\cdot 5 = 240$"
+            }
+          }
+        ],
+        "needs_calculation": true
+      },
+      {
+        "question": {
+          "en": "A teacher has 36 pens and 56 pencils. She makes identical packs using all of them. What is the greatest number of packs?",
+          "am": "አንዲት መምህርት 36 እስክሪብቶና 56 እርሳሶች አሏት። ሁሉንም ተጠቅማ ተመሳሳይ ጥቅሎችን ታዘጋጃለች። ከፍተኛው የጥቅሎች ብዛት ስንት ነው?"
+        },
+        "options": [
+          {
+            "en": "$2$",
+            "am": "$2$"
+          },
+          {
+            "en": "$4$",
+            "am": "$4$"
+          },
+          {
+            "en": "$8$",
+            "am": "$8$"
+          },
+          {
+            "en": "$504$",
+            "am": "$504$"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "\"Greatest\" + sharing equally → GCF(36, 56) = 4.",
+          "am": "«ከፍተኛ» + በእኩል ማካፈል → ታ.ጋ.አ(36፣ 56) = 4።"
+        },
+        "needs_calculation": true,
+        "guide": {
+          "wrong": [
+            {
+              "en": "a) Works, but 4 is greater.",
+              "am": "a) ይሠራል ግን 4 ይበልጣል።"
+            },
+            {
+              "en": "c) 8 does not divide 36.",
+              "am": "c) 8 36ን አያካፍልም።"
+            },
+            {
+              "en": "d) 504 is the LCM.",
+              "am": "d) 504 ት.ጋ.ብ ነው።"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "h1",
+      "question": {
+        "en": "C.W. 1: Find the GCF and LCM. (a) $2^3 \\cdot 3^2 \\cdot 5 \\cdot 7^4$, $2^2 \\cdot 3^5 \\cdot 5^2 \\cdot 7^3$ and $2^3 \\cdot 5^3 \\cdot 7^2$. (b) 42, 63 and 140.",
+        "am": "የክፍል ሥራ 1፦ ታ.ጋ.አ እና ት.ጋ.ብ ፈልጉ። (a) $2^3 \\cdot 3^2 \\cdot 5 \\cdot 7^4$፣ $2^2 \\cdot 3^5 \\cdot 5^2 \\cdot 7^3$ እና $2^3 \\cdot 5^3 \\cdot 7^2$። (b) 42፣ 63 እና 140።"
+      },
+      "tip": {
+        "en": "GCF: only primes in ALL numbers, smallest power. LCM: every prime, highest power.",
+        "am": "ታ.ጋ.አ፦ በሁሉም ቁጥሮች ያሉ ቀዳሚዎች ብቻ፣ ትንሹ ኃይል። ት.ጋ.ብ፦ እያንዳንዱ ቀዳሚ፣ ትልቁ ኃይል።"
+      },
+      "hints": [
+        {
+          "en": "(a) 3 is missing from the third number, so 3 is NOT in the GCF.",
+          "am": "(a) 3 በሦስተኛው ቁጥር የለም፤ ስለዚህ 3 በታ.ጋ.አ ውስጥ አይገባም።"
+        },
+        {
+          "en": "(b) $42 = 2 \\cdot 3 \\cdot 7$, $63 = 3^2 \\cdot 7$, $140 = 2^2 \\cdot 5 \\cdot 7$.",
+          "am": "(b) $42 = 2 \\cdot 3 \\cdot 7$፣ $63 = 3^2 \\cdot 7$፣ $140 = 2^2 \\cdot 5 \\cdot 7$።"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "(a) GCF",
+            "am": "(a) ታ.ጋ.አ"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 980
+          }
+        },
+        {
+          "label": {
+            "en": "(a) LCM",
+            "am": "(a) ት.ጋ.ብ"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 583443000
+          }
+        },
+        {
+          "label": {
+            "en": "(b) GCF",
+            "am": "(b) ታ.ጋ.አ"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 7
+          }
+        },
+        {
+          "label": {
+            "en": "(b) LCM",
+            "am": "(b) ት.ጋ.ብ"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 1260
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "guide": {
+          "rule": {
+            "en": "GCF = common primes, smallest power. LCM = all primes, highest power.",
+            "am": "ታ.ጋ.አ = የጋራ ቀዳሚዎች፣ ትንሹ ኃይል። ት.ጋ.ብ = ሁሉም ቀዳሚዎች፣ ትልቁ ኃይል።"
+          },
+          "mistake": {
+            "en": "Putting $3^2$ in the GCF of (a): 3 is not a factor of the third number.",
+            "am": "በ(a) ታ.ጋ.አ ውስጥ $3^2$ ማስገባት፦ 3 የሦስተኛው ቁጥር አካፋይ አይደለም።"
+          },
+          "check": {
+            "en": "You may type the LCM in power form: 2^3*3^5*5^3*7^4.",
+            "am": "ት.ጋ.ብን በኃይል መልክ መጻፍ ትችላላችሁ፦ 2^3*3^5*5^3*7^4።"
+          }
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "(a) Common primes: 2, 5, 7 (3 is missing from the third).",
+              "am": "(a) የጋራ ቀዳሚዎች፦ 2፣ 5፣ 7 (3 በሦስተኛው የለም)።"
+            },
+            "why": {
+              "en": "The GCF must divide every number.",
+              "am": "ታ.ጋ.አ እያንዳንዱን ቁጥር ማካፈል አለበት።"
+            }
+          },
+          {
+            "text": {
+              "en": "(a) GCF $= 2^2 \\cdot 5^1 \\cdot 7^2 = 4 \\cdot 5 \\cdot 49 = 980$",
+              "am": "(a) ታ.ጋ.አ $= 2^2 \\cdot 5^1 \\cdot 7^2 = 4 \\cdot 5 \\cdot 49 = 980$"
+            },
+            "why": {
+              "en": "Smallest powers: $2^2$, $5^1$, $7^2$.",
+              "am": "ትንሹ ኃይሎች፦ $2^2$፣ $5^1$፣ $7^2$።"
+            }
+          },
+          {
+            "text": {
+              "en": "(a) LCM $= 2^3 \\cdot 3^5 \\cdot 5^3 \\cdot 7^4$",
+              "am": "(a) ት.ጋ.ብ $= 2^3 \\cdot 3^5 \\cdot 5^3 \\cdot 7^4$"
+            },
+            "why": {
+              "en": "Highest powers of every prime ($= 583{,}443{,}000$).",
+              "am": "የእያንዳንዱ ቀዳሚ ትልቁ ኃይል ($= 583{,}443{,}000$)።"
+            }
+          },
+          {
+            "text": {
+              "en": "(b) $42 = 2 \\cdot 3 \\cdot 7$, $63 = 3^2 \\cdot 7$, $140 = 2^2 \\cdot 5 \\cdot 7$",
+              "am": "(b) $42 = 2 \\cdot 3 \\cdot 7$፣ $63 = 3^2 \\cdot 7$፣ $140 = 2^2 \\cdot 5 \\cdot 7$"
+            },
+            "why": {
+              "en": "Factorize first.",
+              "am": "መጀመሪያ ፋክተር አድርጉ።"
+            }
+          },
+          {
+            "text": {
+              "en": "(b) GCF $= 7$; LCM $= 2^2 \\cdot 3^2 \\cdot 5 \\cdot 7 = 1260$",
+              "am": "(b) ታ.ጋ.አ $= 7$፤ ት.ጋ.ብ $= 2^2 \\cdot 3^2 \\cdot 5 \\cdot 7 = 1260$"
+            },
+            "why": {
+              "en": "Only 7 is in all three.",
+              "am": "በሦስቱም ያለው 7 ብቻ ነው።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "(a) GCF $= 2^2 \\cdot 5 \\cdot 7^2 = 980$, LCM $= 2^3 \\cdot 3^5 \\cdot 5^3 \\cdot 7^4$; (b) GCF = 7, LCM = 1260",
+          "am": "(a) ታ.ጋ.አ $= 2^2 \\cdot 5 \\cdot 7^2 = 980$፣ ት.ጋ.ብ $= 2^3 \\cdot 3^5 \\cdot 5^3 \\cdot 7^4$፤ (b) ታ.ጋ.አ = 7፣ ት.ጋ.ብ = 1260"
+        }
+      }
+    },
+    {
+      "id": "h2",
+      "question": {
+        "en": "C.W. 2: Two numbers are in the ratio 15 : 11 and their GCF is 13. Find the numbers.",
+        "am": "የክፍል ሥራ 2፦ ሁለት ቁጥሮች በ15 : 11 ጥምርታ ሲሆኑ ታ.ጋ.አቸው 13 ነው። ቁጥሮቹን ፈልጉ።"
+      },
+      "tip": {
+        "en": "Write them as $15k$ and $11k$.",
+        "am": "$15k$ እና $11k$ ብላችሁ ጻፏቸው።"
+      },
+      "hints": [
+        {
+          "en": "15 and 11 share no factor, so the GCF is $k$.",
+          "am": "15 እና 11 የጋራ አካፋይ የላቸውም፤ ስለዚህ ታ.ጋ.አ $k$ ነው።"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "Larger number",
+            "am": "ትልቁ ቁጥር"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 195
+          }
+        },
+        {
+          "label": {
+            "en": "Smaller number",
+            "am": "ትንሹ ቁጥር"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 143
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Numbers: $15k$ and $11k$.",
+              "am": "ቁጥሮች፦ $15k$ እና $11k$።"
+            },
+            "why": {
+              "en": "Ratio 15 : 11.",
+              "am": "ጥምርታ 15 : 11።"
+            }
+          },
+          {
+            "text": {
+              "en": "GCF $= k = 13$.",
+              "am": "ታ.ጋ.አ $= k = 13$።"
+            },
+            "why": {
+              "en": "15 and 11 are coprime.",
+              "am": "15 እና 11 የጋራ አካፋይ የላቸውም።"
+            }
+          },
+          {
+            "text": {
+              "en": "$15 \\cdot 13 = 195$, $11 \\cdot 13 = 143$.",
+              "am": "$15 \\cdot 13 = 195$፣ $11 \\cdot 13 = 143$።"
+            },
+            "why": {
+              "en": "Multiply back.",
+              "am": "መልሳችሁ አባዙ።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "195 and 143",
+          "am": "195 እና 143"
+        }
+      }
+    },
+    {
+      "id": "h3",
+      "question": {
+        "en": "C.W. 3: Two numbers are in the ratio 3 : 4 and their LCM is 84. Find the numbers.",
+        "am": "የክፍል ሥራ 3፦ ሁለት ቁጥሮች በ3 : 4 ጥምርታ ሲሆኑ ት.ጋ.ብቸው 84 ነው። ቁጥሮቹን ፈልጉ።"
+      },
+      "tip": {
+        "en": "Write them as $3k$ and $4k$; their LCM is $12k$.",
+        "am": "$3k$ እና $4k$ ብላችሁ ጻፏቸው፤ ት.ጋ.ብቸው $12k$ ነው።"
+      },
+      "hints": [
+        {
+          "en": "$12k = 84$",
+          "am": "$12k = 84$"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "Smaller number",
+            "am": "ትንሹ ቁጥር"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 21
+          }
+        },
+        {
+          "label": {
+            "en": "Larger number",
+            "am": "ትልቁ ቁጥር"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 28
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Numbers: $3k$ and $4k$; LCM $= 3 \\cdot 4 \\cdot k = 12k$.",
+              "am": "ቁጥሮች፦ $3k$ እና $4k$፤ ት.ጋ.ብ $= 3 \\cdot 4 \\cdot k = 12k$።"
+            },
+            "why": {
+              "en": "3 and 4 share no factor.",
+              "am": "3 እና 4 የጋራ አካፋይ የላቸውም።"
+            }
+          },
+          {
+            "text": {
+              "en": "$12k = 84 \\Rightarrow k = 7$.",
+              "am": "$12k = 84 \\Rightarrow k = 7$።"
+            },
+            "why": {
+              "en": "Divide by 12.",
+              "am": "በ12 አካፍሉ።"
+            }
+          },
+          {
+            "text": {
+              "en": "$3 \\cdot 7 = 21$, $4 \\cdot 7 = 28$.",
+              "am": "$3 \\cdot 7 = 21$፣ $4 \\cdot 7 = 28$።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "21 and 28",
+          "am": "21 እና 28"
+        }
+      }
+    },
+    {
+      "id": "h4",
+      "question": {
+        "en": "C.W. 4: The GCF of two numbers is 11 and their LCM is 693. If one number is 77, find the other.",
+        "am": "የክፍል ሥራ 4፦ የሁለት ቁጥሮች ታ.ጋ.አ 11 እና ት.ጋ.ብ 693 ነው። አንዱ 77 ከሆነ ሌላውን ፈልጉ።"
+      },
+      "tip": {
+        "en": "GCF × LCM = product of the two numbers.",
+        "am": "ታ.ጋ.አ × ት.ጋ.ብ = የሁለቱ ቁጥሮች ብዜት።"
+      },
+      "hints": [
+        {
+          "en": "$77 \\times b = 11 \\times 693$",
+          "am": "$77 \\times b = 11 \\times 693$"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "Other number",
+            "am": "ሌላው ቁጥር"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 99
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "$11 \\times 693 = 77 \\times b$",
+              "am": "$11 \\times 693 = 77 \\times b$"
+            },
+            "why": {
+              "en": "GCF × LCM = a × b.",
+              "am": "ታ.ጋ.አ × ት.ጋ.ብ = a × b።"
+            }
+          },
+          {
+            "text": {
+              "en": "$b = 7623 \\div 77 = 99$",
+              "am": "$b = 7623 \\div 77 = 99$"
+            },
+            "why": {
+              "en": "Divide by 77.",
+              "am": "በ77 አካፍሉ።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "99",
+          "am": "99"
+        }
+      }
+    },
+    {
+      "id": "h5",
+      "question": {
+        "en": "C.W. 5: Find the least number which is exactly divisible by 32, 36, 45, 60 and 80.",
+        "am": "የክፍል ሥራ 5፦ በ32፣ 36፣ 45፣ 60 እና 80 በትክክል የሚካፈለውን ትንሹን ቁጥር ፈልጉ።"
+      },
+      "tip": {
+        "en": "\"Least\" + \"divisible by all\" → LCM.",
+        "am": "«ትንሹ» + «በሁሉም የሚካፈል» → ት.ጋ.ብ።"
+      },
+      "hints": [
+        {
+          "en": "Highest power of 2 is $2^5$ (from 32).",
+          "am": "የ2 ትልቁ ኃይል $2^5$ ነው (ከ32)።"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "Number",
+            "am": "ቁጥር"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 1440
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "$32 = 2^5$, $36 = 2^2 3^2$, $45 = 3^2 \\cdot 5$, $60 = 2^2 \\cdot 3 \\cdot 5$, $80 = 2^4 \\cdot 5$",
+              "am": "$32 = 2^5$፣ $36 = 2^2 3^2$፣ $45 = 3^2 \\cdot 5$፣ $60 = 2^2 \\cdot 3 \\cdot 5$፣ $80 = 2^4 \\cdot 5$"
+            },
+            "why": {
+              "en": "Factorize each.",
+              "am": "እያንዳንዱን ፋክተር አድርጉ።"
+            }
+          },
+          {
+            "text": {
+              "en": "LCM $= 2^5 \\cdot 3^2 \\cdot 5 = 32 \\cdot 9 \\cdot 5 = 1440$",
+              "am": "ት.ጋ.ብ $= 2^5 \\cdot 3^2 \\cdot 5 = 32 \\cdot 9 \\cdot 5 = 1440$"
+            },
+            "why": {
+              "en": "Highest powers.",
+              "am": "ትልቁ ኃይሎች።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "1440",
+          "am": "1440"
+        }
+      }
+    },
+    {
+      "id": "h6",
+      "question": {
+        "en": "C.W. 6: Find the least number which leaves remainder 1 when divided by 6, 7, 8, 9 and 10.",
+        "am": "የክፍል ሥራ 6፦ በ6፣ 7፣ 8፣ 9 እና 10 ሲካፈል 1 የሚቀረውን ትንሹን ቁጥር ፈልጉ።"
+      },
+      "tip": {
+        "en": "Same remainder each time → LCM + remainder.",
+        "am": "በእያንዳንዱ ተመሳሳይ ቀሪ → ት.ጋ.ብ + ቀሪ።"
+      },
+      "hints": [
+        {
+          "en": "LCM(6, 7, 8, 9, 10) $= 2^3 \\cdot 3^2 \\cdot 5 \\cdot 7$.",
+          "am": "ት.ጋ.ብ(6፣ 7፣ 8፣ 9፣ 10) $= 2^3 \\cdot 3^2 \\cdot 5 \\cdot 7$።"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "Number",
+            "am": "ቁጥር"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 2521
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "guide": {
+          "rule": {
+            "en": "A number with remainder $r$ for every divisor is LCM + $r$.",
+            "am": "ለሁሉም አካፋዮች ቀሪው $r$ የሆነ ቁጥር ት.ጋ.ብ + $r$ ነው።"
+          },
+          "mistake": {
+            "en": "Giving 2520: that leaves remainder 0, not 1.",
+            "am": "2520 መስጠት፦ ያ ቀሪ 0 ያስቀራል፣ 1 አይደለም።"
+          },
+          "check": {
+            "en": "$2521 = 6 \\cdot 420 + 1 = 7 \\cdot 360 + 1$ ✓",
+            "am": "$2521 = 6 \\cdot 420 + 1 = 7 \\cdot 360 + 1$ ✓"
+          }
+        },
+        "steps": [
+          {
+            "text": {
+              "en": "LCM $= 2^3 \\cdot 3^2 \\cdot 5 \\cdot 7 = 2520$",
+              "am": "ት.ጋ.ብ $= 2^3 \\cdot 3^2 \\cdot 5 \\cdot 7 = 2520$"
+            },
+            "why": {
+              "en": "8 gives $2^3$, 9 gives $3^2$, 10 gives 5, 7 gives 7.",
+              "am": "8 $2^3$፣ 9 $3^2$፣ 10 5፣ 7 7 ይሰጣሉ።"
+            }
+          },
+          {
+            "text": {
+              "en": "$2520 + 1 = 2521$",
+              "am": "$2520 + 1 = 2521$"
+            },
+            "why": {
+              "en": "Add the remainder.",
+              "am": "ቀሪውን ደምሩ።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "2521",
+          "am": "2521"
+        }
+      }
+    },
+    {
+      "id": "h7",
+      "question": {
+        "en": "C.W. 7: Find the smallest number which, when increased by 10, is divisible by 12, 15, 18, 20 and 24.",
+        "am": "የክፍል ሥራ 7፦ በ10 ሲጨመር በ12፣ 15፣ 18፣ 20 እና 24 የሚካፈለውን ትንሹን ቁጥር ፈልጉ።"
+      },
+      "tip": {
+        "en": "number + 10 = LCM, so number = LCM − 10.",
+        "am": "ቁጥር + 10 = ት.ጋ.ብ፣ ስለዚህ ቁጥር = ት.ጋ.ብ − 10።"
+      },
+      "hints": [
+        {
+          "en": "LCM $= 2^3 \\cdot 3^2 \\cdot 5$.",
+          "am": "ት.ጋ.ብ $= 2^3 \\cdot 3^2 \\cdot 5$።"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "Number",
+            "am": "ቁጥር"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 350
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "$12 = 2^2 3$, $15 = 3 \\cdot 5$, $18 = 2 \\cdot 3^2$, $20 = 2^2 5$, $24 = 2^3 3$",
+              "am": "$12 = 2^2 3$፣ $15 = 3 \\cdot 5$፣ $18 = 2 \\cdot 3^2$፣ $20 = 2^2 5$፣ $24 = 2^3 3$"
+            },
+            "why": {
+              "en": "Factorize.",
+              "am": "ፋክተር አድርጉ።"
+            }
+          },
+          {
+            "text": {
+              "en": "LCM $= 2^3 \\cdot 3^2 \\cdot 5 = 360$",
+              "am": "ት.ጋ.ብ $= 2^3 \\cdot 3^2 \\cdot 5 = 360$"
+            },
+            "why": {
+              "en": "Highest powers.",
+              "am": "ትልቁ ኃይሎች።"
+            }
+          },
+          {
+            "text": {
+              "en": "$360 - 10 = 350$",
+              "am": "$360 - 10 = 350$"
+            },
+            "why": {
+              "en": "\"Increased by 10\" gives the LCM, so subtract 10.",
+              "am": "«በ10 ሲጨመር» ት.ጋ.ብ ይሰጣል፤ ስለዚህ 10 ቀንሱ።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "350",
+          "am": "350"
+        }
+      }
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "question": {
+        "en": "Exam style: Find $\\text{LCM}\\left(\\frac{2}{3}, \\frac{4}{9}\\right)$.",
+        "am": "የፈተና ዓይነት፦ $\\text{LCM}\\left(\\frac{2}{3}, \\frac{4}{9}\\right)$ን ፈልጉ።"
+      },
+      "tip": {
+        "en": "LCM of tops ÷ GCF of bottoms.",
+        "am": "የላይኞቹ ት.ጋ.ብ ÷ የታችኞቹ ታ.ጋ.አ።"
+      },
+      "hints": [
+        {
+          "en": "LCM(2, 4) = 4, GCF(3, 9) = 3.",
+          "am": "ት.ጋ.ብ(2፣ 4) = 4፣ ታ.ጋ.አ(3፣ 9) = 3።"
+        }
+      ],
+      "answers": [
+        {
+          "label": {
+            "en": "LCM",
+            "am": "ት.ጋ.ብ"
+          },
+          "spec": {
+            "kind": "number",
+            "value": 1.3333333333333333
+          }
+        }
+      ],
+      "needs_calculation": true,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "LCM(2, 4) = 4",
+              "am": "ት.ጋ.ብ(2፣ 4) = 4"
+            },
+            "why": {
+              "en": "Tops.",
+              "am": "ላይኞቹ።"
+            }
+          },
+          {
+            "text": {
+              "en": "GCF(3, 9) = 3",
+              "am": "ታ.ጋ.አ(3፣ 9) = 3"
+            },
+            "why": {
+              "en": "Bottoms.",
+              "am": "ታችኞቹ።"
+            }
+          },
+          {
+            "text": {
+              "en": "$\\frac{4}{3}$",
+              "am": "$\\frac{4}{3}$"
+            }
+          }
+        ],
+        "answer": {
+          "en": "$\\frac{4}{3}$",
+          "am": "$\\frac{4}{3}$"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2068 @@
+{
+  "subject": "english",
+  "grade": 9,
+  "unit": {
+    "number": 3,
+    "slug": "unit-3",
+    "label": {
+      "en": "Unit Three",
+      "am": "ምዕራፍ ሦስት"
+    },
+    "title": {
+      "en": "Traffic Accidents",
+      "am": "የትራፊክ አደጋዎች"
+    },
+    "description": {
+      "en": "Causes, consequences and solutions of road traffic accidents, with listening, reading, grammar, speaking and writing skills.",
+      "am": "የመንገድ ትራፊክ አደጋዎች መንስኤዎች፣ ውጤቶችና መፍትሔዎች፤ ከማዳመጥ፣ ንባብ፣ ሰዋስው፣ ንግግርና ጽሑፍ ክህሎቶች ጋር።"
+    }
+  },
+  "lesson": {
+    "code": "3.9",
+    "slug": "3-9",
+    "sort_order": 9,
+    "minutes": 14,
+    "section": {
+      "code": "3.9",
+      "title": {
+        "en": "Grammar: Active and Passive Voice (Present and Future) and Verb Forms",
+        "am": "ሰዋስው፦ ገቢርና ተገብሮ (የአሁንና የወደፊት ጊዜ) እና የግስ ቅርጾች"
+      }
+    },
+    "title": {
+      "en": "Grammar: Active and Passive Voice (Present and Future) and Verb Forms",
+      "am": "ሰዋስው፦ ገቢርና ተገብሮ (የአሁንና የወደፊት ጊዜ) እና የግስ ቅርጾች"
+    },
+    "summary": {
+      "en": "Transitive and intransitive verbs, how to change active sentences to passive in the simple present, present progressive, present perfect and simple future, and regular and irregular verb forms (V1, V2, V3).",
+      "am": "ተሻጋሪና ኢተሻጋሪ ግሶች፣ ገቢር ዓረፍተ ነገርን ወደ ተገብሮ በአሁን ቀላል፣ በአሁን ቀጣይ፣ በአሁን ፍጹምና በወደፊት ቀላል ጊዜ መቀየር፣ እና መደበኛና ኢመደበኛ የግስ ቅርጾች (V1፣ V2፣ V3)።"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Transitive and intransitive verbs",
+        "am": "ተሻጋሪና ኢተሻጋሪ ግሶች"
+      },
+      "icon": "git-branch",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Feature",
+              "am": "ባሕርይ"
+            },
+            {
+              "en": "Transitive verb",
+              "am": "ተሻጋሪ ግስ"
+            },
+            {
+              "en": "Intransitive verb",
+              "am": "ኢተሻጋሪ ግስ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Object?",
+                "am": "ተሳቢ?"
+              },
+              {
+                "en": "YES: needs an object to complete the meaning",
+                "am": "አዎ፦ ትርጉሙን ለማሟላት ተሳቢ ያስፈልገዋል"
+              },
+              {
+                "en": "NO: the subject + verb is complete",
+                "am": "የለም፦ ባለቤት + ግስ በቂ ነው"
+              }
+            ],
+            [
+              {
+                "en": "Examples",
+                "am": "ምሳሌዎች"
+              },
+              {
+                "en": "He is washing **clothes**. She read **a novel**.",
+                "am": "He is washing **clothes**. She read **a novel**."
+              },
+              {
+                "en": "Solomon Barega **runs** fast. Her tooth **ached**.",
+                "am": "Solomon Barega **runs** fast. Her tooth **ached**."
+              }
+            ],
+            [
+              {
+                "en": "Common verbs",
+                "am": "የተለመዱ ግሶች"
+              },
+              {
+                "en": "write, buy, build, eat, send, help, cook",
+                "am": "write, buy, build, eat, send, help, cook"
+              },
+              {
+                "en": "arrive, sleep, die, cry, happen, go, laugh",
+                "am": "arrive, sleep, die, cry, happen, go, laugh"
+              }
+            ],
+            [
+              {
+                "en": "Passive?",
+                "am": "ተገብሮ?"
+              },
+              {
+                "en": "Can be passive",
+                "am": "ተገብሮ ሊሆን ይችላል"
+              },
+              {
+                "en": "Can NOT be passive",
+                "am": "ተገብሮ ሊሆን አይችልም"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "Quick test",
+            "am": "ፈጣን ፈተና"
+          },
+          "text": {
+            "en": "Ask \"what?\" or \"whom?\" after the verb. \"She read ... what?\" → a novel → **transitive**. \"Her tooth ached ... what?\" → no answer → **intransitive**. Intransitive verbs can be followed by an adverb (fast) or a preposition phrase (to school).",
+            "am": "ከግሱ በኋላ \"ምን?\" ወይም \"ማንን?\" ጠይቁ። \"She read ... ምን?\" → a novel → **ተሻጋሪ (transitive)**። \"Her tooth ached ... ምን?\" → መልስ የለም → **ኢተሻጋሪ (intransitive)**። ኢተሻጋሪ ግስ ተውሳከ ግስ (fast) ወይም መስተዋድድ ሐረግ (to school) ሊከተለው ይችላል።"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Active and passive: the idea",
+        "am": "ገቢርና ተገብሮ፦ ሐሳቡ"
+      },
+      "icon": "scale",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "In the **active voice**, the subject DOES the action. In the **passive voice**, the subject RECEIVES the action. We use the passive when the action or the object is more important than who did it, or when we don't know the doer (the **agent**).",
+            "am": "በ**ገቢር (active voice)** ባለቤቱ ድርጊቱን ይፈጽማል። በ**ተገብሮ (passive voice)** ባለቤቱ ድርጊቱን ይቀበላል። ድርጊቱ ወይም ተሳቢው ከፈጻሚው በላይ አስፈላጊ ሲሆን፣ ወይም ፈጻሚውን (**agent**) ሳናውቅ ተገብሮ እንጠቀማለን።"
+          }
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            {
+              "en": "Take the **object** of the active sentence and make it the subject.",
+              "am": "የገቢሩን **ተሳቢ** ወስዳችሁ ባለቤት አድርጉት።"
+            },
+            {
+              "en": "Keep the SAME tense, and put **be** in that tense (is, are, was, has been, will be...).",
+              "am": "ጊዜውን ሳትቀይሩ **be**ን በዚያ ጊዜ አስቀምጡ (is፣ are፣ was፣ has been፣ will be...)።"
+            },
+            {
+              "en": "Add the main verb in the **past participle (V3)**: written, cooked, done.",
+              "am": "ዋናውን ግስ በ**past participle (V3)** ጨምሩ፦ written፣ cooked፣ done።"
+            },
+            {
+              "en": "Add **by + agent** only if it is important (often it is left out).",
+              "am": "**by + ፈጻሚ** የምትጨምሩት አስፈላጊ ከሆነ ብቻ ነው (ብዙ ጊዜ ይቀራል)።"
+            }
+          ]
+        },
+        {
+          "type": "example",
+          "title": {
+            "en": "Example",
+            "am": "ምሳሌ"
+          },
+          "text": {
+            "en": "Active: **The students** always write **their homework** in this room.\nPassive: **Their homework** is always written in this room.",
+            "am": "ገቢር፦ **The students** always write **their homework** in this room.\nተገብሮ፦ **Their homework** is always written in this room. (የቤት ሥራቸው ሁልጊዜ በዚህ ክፍል ይጻፋል።)"
+          }
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Pronouns change",
+            "am": "ተውላጠ ስሞች ይቀየራሉ"
+          },
+          "text": {
+            "en": "Object pronouns become subject pronouns: me → I, him → he, her → she, us → we, them → they. \"She will help **me**\" → \"**I** will be helped by her.\"",
+            "am": "ተሳቢ ተውላጠ ስሞች ባለቤት ይሆናሉ፦ me → I፣ him → he፣ her → she፣ us → we፣ them → they። \"She will help **me**\" → \"**I** will be helped by her.\""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Simple present passive: am / is / are + V3",
+        "am": "የአሁን ቀላል ተገብሮ፦ am / is / are + V3"
+      },
+      "icon": "clock",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Form",
+              "am": "ዓይነት"
+            },
+            {
+              "en": "Active",
+              "am": "ገቢር"
+            },
+            {
+              "en": "Passive",
+              "am": "ተገብሮ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Positive",
+                "am": "አዎንታዊ"
+              },
+              {
+                "en": "She writes a book.",
+                "am": "She writes a book."
+              },
+              {
+                "en": "A book is written by her.",
+                "am": "A book is written by her."
+              }
+            ],
+            [
+              {
+                "en": "Negative",
+                "am": "አሉታዊ"
+              },
+              {
+                "en": "He does not play football.",
+                "am": "He does not play football."
+              },
+              {
+                "en": "Football is not played by him.",
+                "am": "Football is not played by him."
+              }
+            ],
+            [
+              {
+                "en": "Question",
+                "am": "ጥያቄ"
+              },
+              {
+                "en": "Does he play football?",
+                "am": "Does he play football?"
+              },
+              {
+                "en": "Is football played by him?",
+                "am": "Is football played by him?"
+              }
+            ],
+            [
+              {
+                "en": "Negative question",
+                "am": "አሉታዊ ጥያቄ"
+              },
+              {
+                "en": "Does he not play football?",
+                "am": "Does he not play football?"
+              },
+              {
+                "en": "Is football not played by him?",
+                "am": "Is football not played by him?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "note",
+          "title": {
+            "en": "Notice",
+            "am": "አስተውሉ"
+          },
+          "text": {
+            "en": "**do / does** disappear in the passive. Use **is** for one thing, **are** for many: \"Books **are** written.\"",
+            "am": "በተገብሮ **do / does** ይጠፋሉ። ለአንድ ነገር **is**፣ ለብዙ **are**፦ \"Books **are** written.\""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Present progressive passive: am / is / are + being + V3",
+        "am": "የአሁን ቀጣይ ተገብሮ፦ am / is / are + being + V3"
+      },
+      "icon": "hourglass",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Active",
+              "am": "ገቢር"
+            },
+            {
+              "en": "Passive",
+              "am": "ተገብሮ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "I am cooking food.",
+                "am": "I am cooking food."
+              },
+              {
+                "en": "Food is being cooked (by me).",
+                "am": "Food is being cooked (by me)."
+              }
+            ],
+            [
+              {
+                "en": "He is driving a car.",
+                "am": "He is driving a car."
+              },
+              {
+                "en": "A car is being driven by him.",
+                "am": "A car is being driven by him."
+              }
+            ],
+            [
+              {
+                "en": "I am not planting trees.",
+                "am": "I am not planting trees."
+              },
+              {
+                "en": "Trees are not being planted by me.",
+                "am": "Trees are not being planted by me."
+              }
+            ],
+            [
+              {
+                "en": "Is she watering the plants?",
+                "am": "Is she watering the plants?"
+              },
+              {
+                "en": "Are the plants being watered by her?",
+                "am": "Are the plants being watered by her?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Steps (module)",
+            "am": "ደረጃዎች (ሞጁል)"
+          },
+          "text": {
+            "en": "1) Take the object: food. 2) Choose is/are: food is singular → is. 3) Add **being** + V3 of cook: cooked → \"Food is being cooked.\"",
+            "am": "1) ተሳቢውን ውሰዱ፦ food። 2) is/are ምረጡ፦ food ነጠላ ነው → is። 3) **being** + የcook V3 ጨምሩ፦ cooked → \"Food is being cooked.\""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Present perfect and simple future passive",
+        "am": "የአሁን ፍጹምና የወደፊት ቀላል ተገብሮ"
+      },
+      "icon": "calendar-clock",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "Tense",
+              "am": "ጊዜ"
+            },
+            {
+              "en": "Active",
+              "am": "ገቢር"
+            },
+            {
+              "en": "Passive",
+              "am": "ተገብሮ"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Present perfect: has / have + been + V3",
+                "am": "አሁን ፍጹም"
+              },
+              {
+                "en": "She has cooked the food.",
+                "am": "She has cooked the food."
+              },
+              {
+                "en": "The food has been cooked.",
+                "am": "The food has been cooked."
+              }
+            ],
+            [
+              {
+                "en": "Present perfect",
+                "am": "አሁን ፍጹም"
+              },
+              {
+                "en": "The government has launched a new job portal.",
+                "am": "The government has launched a new job portal."
+              },
+              {
+                "en": "A new job portal has been launched by the government.",
+                "am": "A new job portal has been launched by the government."
+              }
+            ],
+            [
+              {
+                "en": "Simple future: will / shall + be + V3",
+                "am": "ወደፊት ቀላል"
+              },
+              {
+                "en": "I will write a letter.",
+                "am": "I will write a letter."
+              },
+              {
+                "en": "A letter will be written by me.",
+                "am": "A letter will be written by me."
+              }
+            ],
+            [
+              {
+                "en": "Future negative",
+                "am": "ወደፊት አሉታዊ"
+              },
+              {
+                "en": "She will not help us.",
+                "am": "She will not help us."
+              },
+              {
+                "en": "We will not be helped by her.",
+                "am": "We will not be helped by her."
+              }
+            ],
+            [
+              {
+                "en": "Future question",
+                "am": "ወደፊት ጥያቄ"
+              },
+              {
+                "en": "Will they accept our invitation?",
+                "am": "Will they accept our invitation?"
+              },
+              {
+                "en": "Will our invitation be accepted by them?",
+                "am": "Will our invitation be accepted by them?"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "keypoint",
+          "variant": "important",
+          "title": {
+            "en": "\"Nobody\" in the active",
+            "am": "\"Nobody\" በገቢር ውስጥ"
+          },
+          "text": {
+            "en": "\"**Nobody** has done this before\" → the passive is NEGATIVE without an agent: \"This **has not been done** before.\"",
+            "am": "\"**Nobody** has done this before\" → ተገብሮው አሉታዊ ይሆናል፣ ፈጻሚ የለውም፦ \"This **has not been done** before.\""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Verb forms: regular and irregular",
+        "am": "የግስ ቅርጾች፦ መደበኛና ኢመደበኛ"
+      },
+      "icon": "list-checks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Every verb has three main forms: base (**V1**), past simple (**V2**) and past participle (**V3**). The passive always uses V3. **Regular verbs** add -ed/-d (play – played – played). **Irregular verbs** change in other ways and must be learned one by one.",
+            "am": "እያንዳንዱ ግስ ሦስት ዋና ቅርጾች አሉት፦ መሠረታዊ (**V1**)፣ ያለፈ ቀላል (**V2**) እና past participle (**V3**)። ተገብሮ ሁልጊዜ V3 ይጠቀማል። **መደበኛ ግሶች (regular verbs)** -ed/-d ይጨምራሉ (play – played – played)። **ኢመደበኛ ግሶች (irregular verbs)** በሌላ መንገድ ይቀየራሉ፤ አንድ በአንድ መማር አለባቸው።"
+          }
+        },
+        {
+          "type": "table",
+          "headers": [
+            {
+              "en": "V1",
+              "am": "V1"
+            },
+            {
+              "en": "V2",
+              "am": "V2"
+            },
+            {
+              "en": "V3",
+              "am": "V3"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "see",
+                "am": "see"
+              },
+              {
+                "en": "saw",
+                "am": "saw"
+              },
+              {
+                "en": "seen",
+                "am": "seen"
+              }
+            ],
+            [
+              {
+                "en": "give",
+                "am": "give"
+              },
+              {
+                "en": "gave",
+                "am": "gave"
+              },
+              {
+                "en": "given",
+                "am": "given"
+              }
+            ],
+            [
+              {
+                "en": "drive",
+                "am": "drive"
+              },
+              {
+                "en": "drove",
+                "am": "drove"
+              },
+              {
+                "en": "driven",
+                "am": "driven"
+              }
+            ],
+            [
+              {
+                "en": "write",
+                "am": "write"
+              },
+              {
+                "en": "wrote",
+                "am": "wrote"
+              },
+              {
+                "en": "written",
+                "am": "written"
+              }
+            ],
+            [
+              {
+                "en": "take",
+                "am": "take"
+              },
+              {
+                "en": "took",
+                "am": "took"
+              },
+              {
+                "en": "taken",
+                "am": "taken"
+              }
+            ],
+            [
+              {
+                "en": "shake",
+                "am": "shake"
+              },
+              {
+                "en": "shook",
+                "am": "shook"
+              },
+              {
+                "en": "shaken",
+                "am": "shaken"
+              }
+            ],
+            [
+              {
+                "en": "throw",
+                "am": "throw"
+              },
+              {
+                "en": "threw",
+                "am": "threw"
+              },
+              {
+                "en": "thrown",
+                "am": "thrown"
+              }
+            ],
+            [
+              {
+                "en": "break",
+                "am": "break"
+              },
+              {
+                "en": "broke",
+                "am": "broke"
+              },
+              {
+                "en": "broken",
+                "am": "broken"
+              }
+            ],
+            [
+              {
+                "en": "grow",
+                "am": "grow"
+              },
+              {
+                "en": "grew",
+                "am": "grew"
+              },
+              {
+                "en": "grown",
+                "am": "grown"
+              }
+            ],
+            [
+              {
+                "en": "spend",
+                "am": "spend"
+              },
+              {
+                "en": "spent",
+                "am": "spent"
+              },
+              {
+                "en": "spent",
+                "am": "spent"
+              }
+            ],
+            [
+              {
+                "en": "leave",
+                "am": "leave"
+              },
+              {
+                "en": "left",
+                "am": "left"
+              },
+              {
+                "en": "left",
+                "am": "left"
+              }
+            ],
+            [
+              {
+                "en": "stick",
+                "am": "stick"
+              },
+              {
+                "en": "stuck",
+                "am": "stuck"
+              },
+              {
+                "en": "stuck",
+                "am": "stuck"
+              }
+            ],
+            [
+              {
+                "en": "burst",
+                "am": "burst"
+              },
+              {
+                "en": "burst",
+                "am": "burst"
+              },
+              {
+                "en": "burst",
+                "am": "burst"
+              }
+            ],
+            [
+              {
+                "en": "buy",
+                "am": "buy"
+              },
+              {
+                "en": "bought",
+                "am": "bought"
+              },
+              {
+                "en": "bought",
+                "am": "bought"
+              }
+            ],
+            [
+              {
+                "en": "do",
+                "am": "do"
+              },
+              {
+                "en": "did",
+                "am": "did"
+              },
+              {
+                "en": "done",
+                "am": "done"
+              }
+            ],
+            [
+              {
+                "en": "eat",
+                "am": "eat"
+              },
+              {
+                "en": "ate",
+                "am": "ate"
+              },
+              {
+                "en": "eaten",
+                "am": "eaten"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": {
+            "en": "Which form?",
+            "am": "የትኛው ቅርጽ?"
+          },
+          "text": {
+            "en": "After **let's / will / can / should / to** → V1. Past time (yesterday, last week) → V2. After **has / have / had** or **be** (passive) → V3.",
+            "am": "ከ**let's / will / can / should / to** በኋላ → V1። ያለፈ ጊዜ (yesterday፣ last week) → V2። ከ**has / have / had** ወይም **be** (ተገብሮ) በኋላ → V3።"
+          }
+        }
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": {
+        "en": "transitive verb",
+        "am": "ተሻጋሪ ግስ"
+      },
+      "definition": {
+        "en": "A verb that takes an object (She read a novel).",
+        "am": "ተሳቢ የሚወስድ ግስ (She read a novel)።"
+      }
+    },
+    {
+      "term": {
+        "en": "intransitive verb",
+        "am": "ኢተሻጋሪ ግስ"
+      },
+      "definition": {
+        "en": "A verb with no object (Her tooth ached).",
+        "am": "ተሳቢ የሌለው ግስ (Her tooth ached)።"
+      }
+    },
+    {
+      "term": {
+        "en": "active voice",
+        "am": "ገቢር"
+      },
+      "definition": {
+        "en": "The subject does the action (Abebe wrote the letter).",
+        "am": "ባለቤቱ ድርጊቱን ይፈጽማል (Abebe wrote the letter)።"
+      }
+    },
+    {
+      "term": {
+        "en": "passive voice",
+        "am": "ተገብሮ"
+      },
+      "definition": {
+        "en": "The subject receives the action: be + V3 (The letter was written).",
+        "am": "ባለቤቱ ድርጊቱን ይቀበላል፦ be + V3 (The letter was written)።"
+      }
+    },
+    {
+      "term": {
+        "en": "agent",
+        "am": "ፈጻሚ"
+      },
+      "definition": {
+        "en": "The doer of the action in a passive sentence, after \"by\".",
+        "am": "በተገብሮ ዓረፍተ ነገር ውስጥ ድርጊቱን የፈጸመው፣ ከ\"by\" በኋላ።"
+      }
+    },
+    {
+      "term": {
+        "en": "past participle",
+        "am": "ሦስተኛው የግስ ቅርጽ (V3)"
+      },
+      "definition": {
+        "en": "The third form of a verb (written, cooked, done), used in perfect tenses and the passive.",
+        "am": "ሦስተኛው የግስ ቅርጽ (written፣ cooked፣ done)፤ በፍጹም ጊዜያትና በተገብሮ ይጠቅማል።"
+      }
+    }
+  ],
+  "main_topics": [
+    {
+      "title": {
+        "en": "Transitive and intransitive",
+        "am": "ተሻጋሪና ኢተሻጋሪ"
+      },
+      "points": [
+        {
+          "en": "Transitive = has an object (read a novel); intransitive = no object (runs fast, ached).",
+          "am": "ተሻጋሪ = ተሳቢ አለው (read a novel)፤ ኢተሻጋሪ = ተሳቢ የለውም (runs fast፣ ached)።"
+        },
+        {
+          "en": "Only transitive verbs can be made passive.",
+          "am": "ተገብሮ የሚሆኑት ተሻጋሪ ግሶች ብቻ ናቸው።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Passive formulas",
+        "am": "የተገብሮ ቀመሮች"
+      },
+      "points": [
+        {
+          "en": "Simple present: am/is/are + V3 (A book is written).",
+          "am": "አሁን ቀላል፦ am/is/are + V3 (A book is written)።"
+        },
+        {
+          "en": "Present progressive: am/is/are + being + V3 (Food is being cooked).",
+          "am": "አሁን ቀጣይ፦ am/is/are + being + V3 (Food is being cooked)።"
+        },
+        {
+          "en": "Present perfect: has/have + been + V3 (The food has been cooked).",
+          "am": "አሁን ፍጹም፦ has/have + been + V3 (The food has been cooked)።"
+        },
+        {
+          "en": "Simple future: will/shall + be + V3 (A letter will be written).",
+          "am": "ወደፊት ቀላል፦ will/shall + be + V3 (A letter will be written)።"
+        },
+        {
+          "en": "Object → subject, keep the tense, by + agent (optional); me → I, him → he, them → they.",
+          "am": "ተሳቢ → ባለቤት፣ ጊዜውን ጠብቁ፣ by + ፈጻሚ (አማራጭ)፤ me → I፣ him → he፣ them → they።"
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Verb forms",
+        "am": "የግስ ቅርጾች"
+      },
+      "points": [
+        {
+          "en": "Regular: add -ed (play – played – played). Irregular: learn them (see – saw – seen, take – took – taken).",
+          "am": "መደበኛ፦ -ed ጨምሩ (play – played – played)። ኢመደበኛ፦ ተማሯቸው (see – saw – seen፣ take – took – taken)።"
+        },
+        {
+          "en": "V1 after let's/will/can/to; V2 for past time; V3 after has/have/had and be.",
+          "am": "V1 ከlet's/will/can/to በኋላ፤ V2 ለያለፈ ጊዜ፤ V3 ከhas/have/had እና be በኋላ።"
+        }
+      ]
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw1",
+      "type": "choice",
+      "question": {
+        "en": "Change into the passive: \"She does not write a book.\"",
+        "am": "ወደ ተገብሮ ቀይሩ፦ \"She does not write a book.\""
+      },
+      "tip": {
+        "en": "Find the object, keep the tense, use be + V3.",
+        "am": "ተሳቢውን ፈልጉ፣ ጊዜውን ጠብቁ፣ be + V3 ተጠቀሙ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "A book is not written by her.",
+                "am": "A book is not written by her."
+              },
+              {
+                "en": "A book does not written by her.",
+                "am": "A book does not written by her."
+              },
+              {
+                "en": "A book was not written by her.",
+                "am": "A book was not written by her."
+              },
+              {
+                "en": "A book is not wrote by her.",
+                "am": "A book is not wrote by her."
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Simple present negative → is not + V3; do/does disappear.",
+              "am": "አሁን ቀላል አሉታዊ → is not + V3፤ do/does ይጠፋል።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "A book is not written by her.",
+          "am": "A book is not written by her."
+        }
+      }
+    },
+    {
+      "id": "hw2",
+      "type": "choice",
+      "question": {
+        "en": "Change into the passive: \"Does she not write a book?\"",
+        "am": "ወደ ተገብሮ ቀይሩ፦ \"Does she not write a book?\""
+      },
+      "tip": {
+        "en": "Find the object, keep the tense, use be + V3.",
+        "am": "ተሳቢውን ፈልጉ፣ ጊዜውን ጠብቁ፣ be + V3 ተጠቀሙ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "Does a book not written by her?",
+                "am": "Does a book not written by her?"
+              },
+              {
+                "en": "Is a book not written by her?",
+                "am": "Is a book not written by her?"
+              },
+              {
+                "en": "Is a book not write by her?",
+                "am": "Is a book not write by her?"
+              },
+              {
+                "en": "Was a book not written by her?",
+                "am": "Was a book not written by her?"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Question: put is before the subject: Is a book not written by her?",
+              "am": "ጥያቄ፦ is ከባለቤቱ በፊት፦ Is a book not written by her?"
+            }
+          }
+        ],
+        "answer": {
+          "en": "Is a book not written by her?",
+          "am": "Is a book not written by her?"
+        }
+      }
+    },
+    {
+      "id": "hw3",
+      "type": "choice",
+      "question": {
+        "en": "Change into the passive: \"She is telling a story.\"",
+        "am": "ወደ ተገብሮ ቀይሩ፦ \"She is telling a story.\""
+      },
+      "tip": {
+        "en": "Find the object, keep the tense, use be + V3.",
+        "am": "ተሳቢውን ፈልጉ፣ ጊዜውን ጠብቁ፣ be + V3 ተጠቀሙ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "A story is told by her.",
+                "am": "A story is told by her."
+              },
+              {
+                "en": "A story is being told by her.",
+                "am": "A story is being told by her."
+              },
+              {
+                "en": "A story has been told by her.",
+                "am": "A story has been told by her."
+              },
+              {
+                "en": "A story was being tell by her.",
+                "am": "A story was being tell by her."
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Present progressive → is being + V3 (told).",
+              "am": "አሁን ቀጣይ → is being + V3 (told)።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "A story is being told by her.",
+          "am": "A story is being told by her."
+        }
+      }
+    },
+    {
+      "id": "hw4",
+      "type": "choice",
+      "question": {
+        "en": "Change into the passive: \"My father has helped a lot of people.\"",
+        "am": "ወደ ተገብሮ ቀይሩ፦ \"My father has helped a lot of people.\""
+      },
+      "tip": {
+        "en": "Find the object, keep the tense, use be + V3.",
+        "am": "ተሳቢውን ፈልጉ፣ ጊዜውን ጠብቁ፣ be + V3 ተጠቀሙ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "A lot of people has been helped by my father.",
+                "am": "A lot of people has been helped by my father."
+              },
+              {
+                "en": "A lot of people have been helped by my father.",
+                "am": "A lot of people have been helped by my father."
+              },
+              {
+                "en": "A lot of people have helped by my father.",
+                "am": "A lot of people have helped by my father."
+              },
+              {
+                "en": "A lot of people are helped by my father.",
+                "am": "A lot of people are helped by my father."
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "\"People\" is plural → have been + V3.",
+              "am": "\"People\" ብዙ ቁጥር ነው → have been + V3።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "A lot of people have been helped by my father.",
+          "am": "A lot of people have been helped by my father."
+        }
+      }
+    },
+    {
+      "id": "hw5",
+      "type": "choice",
+      "question": {
+        "en": "Change into the passive: \"Nobody has done this before.\"",
+        "am": "ወደ ተገብሮ ቀይሩ፦ \"Nobody has done this before.\""
+      },
+      "tip": {
+        "en": "Find the object, keep the tense, use be + V3.",
+        "am": "ተሳቢውን ፈልጉ፣ ጊዜውን ጠብቁ፣ be + V3 ተጠቀሙ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "This has been done by nobody before.",
+                "am": "This has been done by nobody before."
+              },
+              {
+                "en": "This has not been done before.",
+                "am": "This has not been done before."
+              },
+              {
+                "en": "This is not done before.",
+                "am": "This is not done before."
+              },
+              {
+                "en": "This has not done before.",
+                "am": "This has not done before."
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "\"Nobody\" makes the passive negative, and we drop the agent.",
+              "am": "\"Nobody\" ተገብሮውን አሉታዊ ያደርጋል፤ ፈጻሚው ይቀራል።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "This has not been done before.",
+          "am": "This has not been done before."
+        }
+      }
+    },
+    {
+      "id": "hw6",
+      "type": "choice",
+      "question": {
+        "en": "Change into the passive: \"We shall not betray our country.\"",
+        "am": "ወደ ተገብሮ ቀይሩ፦ \"We shall not betray our country.\""
+      },
+      "tip": {
+        "en": "Find the object, keep the tense, use be + V3.",
+        "am": "ተሳቢውን ፈልጉ፣ ጊዜውን ጠብቁ፣ be + V3 ተጠቀሙ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "Our country shall not be betrayed by us.",
+                "am": "Our country shall not be betrayed by us."
+              },
+              {
+                "en": "Our country shall not betrayed by us.",
+                "am": "Our country shall not betrayed by us."
+              },
+              {
+                "en": "Our country is not betrayed by us.",
+                "am": "Our country is not betrayed by us."
+              },
+              {
+                "en": "Our country shall not being betrayed by us.",
+                "am": "Our country shall not being betrayed by us."
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Future negative → shall not be + V3.",
+              "am": "ወደፊት አሉታዊ → shall not be + V3።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "Our country shall not be betrayed by us.",
+          "am": "Our country shall not be betrayed by us."
+        }
+      }
+    },
+    {
+      "id": "hw7",
+      "type": "choice",
+      "question": {
+        "en": "Choose the correct verb form: \"My dog jumped out of the pool and _____ himself.\"",
+        "am": "ትክክለኛውን የግስ ቅርጽ ምረጡ፦ \"My dog jumped out of the pool and _____ himself.\""
+      },
+      "tip": {
+        "en": "Look at the word before the blank (has, should have, let's...) and the time.",
+        "am": "ከክፍት ቦታው በፊት ያለውን ቃልና ጊዜውን ተመልከቱ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 1,
+            "options": [
+              {
+                "en": "shake",
+                "am": "shake"
+              },
+              {
+                "en": "shook",
+                "am": "shook"
+              },
+              {
+                "en": "shaken",
+                "am": "shaken"
+              },
+              {
+                "en": "shaking",
+                "am": "shaking"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "Past time (jumped) → V2: shook.",
+              "am": "ያለፈ ጊዜ (jumped) → V2፦ shook።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "shook",
+          "am": "shook"
+        }
+      }
+    },
+    {
+      "id": "hw8",
+      "type": "choice",
+      "question": {
+        "en": "Choose the correct verb form: \"You should have _____ Trish's face when she got her surprise.\"",
+        "am": "ትክክለኛውን የግስ ቅርጽ ምረጡ፦ \"You should have _____ Trish's face when she got her surprise.\""
+      },
+      "tip": {
+        "en": "Look at the word before the blank (has, should have, let's...) and the time.",
+        "am": "ከክፍት ቦታው በፊት ያለውን ቃልና ጊዜውን ተመልከቱ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 2,
+            "options": [
+              {
+                "en": "saw",
+                "am": "saw"
+              },
+              {
+                "en": "had seen",
+                "am": "had seen"
+              },
+              {
+                "en": "seen",
+                "am": "seen"
+              },
+              {
+                "en": "see",
+                "am": "see"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "After \"should have\" → V3: seen.",
+              "am": "ከ\"should have\" በኋላ → V3፦ seen።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "seen",
+          "am": "seen"
+        }
+      }
+    },
+    {
+      "id": "hw9",
+      "type": "choice",
+      "question": {
+        "en": "Choose the correct verb form: \"This is the ninth time that pitcher has _____ a foul ball.\"",
+        "am": "ትክክለኛውን የግስ ቅርጽ ምረጡ፦ \"This is the ninth time that pitcher has _____ a foul ball.\""
+      },
+      "tip": {
+        "en": "Look at the word before the blank (has, should have, let's...) and the time.",
+        "am": "ከክፍት ቦታው በፊት ያለውን ቃልና ጊዜውን ተመልከቱ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 2,
+            "options": [
+              {
+                "en": "throw",
+                "am": "throw"
+              },
+              {
+                "en": "threw",
+                "am": "threw"
+              },
+              {
+                "en": "thrown",
+                "am": "thrown"
+              },
+              {
+                "en": "throwed",
+                "am": "throwed"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "After \"has\" → V3: thrown.",
+              "am": "ከ\"has\" በኋላ → V3፦ thrown።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "thrown",
+          "am": "thrown"
+        }
+      }
+    },
+    {
+      "id": "hw10",
+      "type": "choice",
+      "question": {
+        "en": "Choose the correct verb form: \"Let's _____ a hike on Saturday.\"",
+        "am": "ትክክለኛውን የግስ ቅርጽ ምረጡ፦ \"Let's _____ a hike on Saturday.\""
+      },
+      "tip": {
+        "en": "Look at the word before the blank (has, should have, let's...) and the time.",
+        "am": "ከክፍት ቦታው በፊት ያለውን ቃልና ጊዜውን ተመልከቱ።"
+      },
+      "hints": [],
+      "answers": [
+        {
+          "label": {
+            "en": "Choose the answer",
+            "am": "መልሱን ምረጡ"
+          },
+          "spec": {
+            "kind": "choice",
+            "correct": 0,
+            "options": [
+              {
+                "en": "take",
+                "am": "take"
+              },
+              {
+                "en": "took",
+                "am": "took"
+              },
+              {
+                "en": "taken",
+                "am": "taken"
+              },
+              {
+                "en": "taking",
+                "am": "taking"
+              }
+            ]
+          }
+        }
+      ],
+      "needs_calculation": false,
+      "solution": {
+        "steps": [
+          {
+            "text": {
+              "en": "After \"let's\" → V1: take.",
+              "am": "ከ\"let's\" በኋላ → V1፦ take።"
+            }
+          }
+        ],
+        "answer": {
+          "en": "take",
+          "am": "take"
+        }
+      }
+    }
+  ],
+  "quiz": {
+    "title": {
+      "en": "Quiz: Grammar: Active and Passive Voice (Present and Future) and Verb Forms",
+      "am": "ፈተና፦ ሰዋስው፦ ገቢርና ተገብሮ (የአሁንና የወደፊት ጊዜ) እና የግስ ቅርጾች"
+    },
+    "description": {
+      "en": "National-exam style: choose the best answer (A–D).",
+      "am": "የብሔራዊ ፈተና ዓይነት፦ ትክክለኛውን መልስ (A–D) ምረጡ።"
+    },
+    "questions": [
+      {
+        "question": {
+          "en": "Which sentence has an INTRANSITIVE verb?",
+          "am": "ኢተሻጋሪ ግስ ያለው ዓረፍተ ነገር የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "The baby slept peacefully.",
+            "am": "The baby slept peacefully."
+          },
+          {
+            "en": "He is washing clothes.",
+            "am": "He is washing clothes."
+          },
+          {
+            "en": "She read a novel.",
+            "am": "She read a novel."
+          },
+          {
+            "en": "They built a school.",
+            "am": "They built a school."
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "\"Slept\" has no object (peacefully is an adverb). The others have objects.",
+          "am": "\"Slept\" ተሳቢ የለውም (peacefully ተውሳከ ግስ ነው)።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which verb can NOT be made passive?",
+          "am": "ተገብሮ ሊሆን የማይችለው ግስ የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "arrive",
+            "am": "arrive"
+          },
+          {
+            "en": "write",
+            "am": "write"
+          },
+          {
+            "en": "build",
+            "am": "build"
+          },
+          {
+            "en": "send",
+            "am": "send"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "\"Arrive\" is intransitive (no object), so it has no passive.",
+          "am": "\"Arrive\" ኢተሻጋሪ ነው፤ ተገብሮ የለውም።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"She writes a book.\" Passive: ...",
+          "am": "Active: \"She writes a book.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "A book was written by her.",
+            "am": "A book was written by her."
+          },
+          {
+            "en": "A book is written by her.",
+            "am": "A book is written by her."
+          },
+          {
+            "en": "A book is writing by her.",
+            "am": "A book is writing by her."
+          },
+          {
+            "en": "A book written by her.",
+            "am": "A book written by her."
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Simple present → is + V3.",
+          "am": "አሁን ቀላል → is + V3።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"Does he play football?\" Passive: ...",
+          "am": "Active: \"Does he play football?\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "Is football played by him?",
+            "am": "Is football played by him?"
+          },
+          {
+            "en": "Does football played by him?",
+            "am": "Does football played by him?"
+          },
+          {
+            "en": "Was football played by him?",
+            "am": "Was football played by him?"
+          },
+          {
+            "en": "Is football play by him?",
+            "am": "Is football play by him?"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Questions: is/are before the subject + V3; does disappears.",
+          "am": "ጥያቄ፦ is/are ከባለቤቱ በፊት + V3፤ does ይጠፋል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Our classroom _____ every morning.\"",
+          "am": "\"Our classroom _____ every morning.\""
+        },
+        "options": [
+          {
+            "en": "cleans",
+            "am": "cleans"
+          },
+          {
+            "en": "is cleaned",
+            "am": "is cleaned"
+          },
+          {
+            "en": "is cleaning",
+            "am": "is cleaning"
+          },
+          {
+            "en": "clean",
+            "am": "clean"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "The classroom does not clean; it receives the action → passive is cleaned.",
+          "am": "ክፍሉ አያጸዳም፤ ይጸዳል → is cleaned።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"He is driving a car.\" Passive: ...",
+          "am": "Active: \"He is driving a car.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "A car is driven by him.",
+            "am": "A car is driven by him."
+          },
+          {
+            "en": "A car is being driven by him.",
+            "am": "A car is being driven by him."
+          },
+          {
+            "en": "A car has been driven by him.",
+            "am": "A car has been driven by him."
+          },
+          {
+            "en": "A car was being drove by him.",
+            "am": "A car was being drove by him."
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Present progressive → is being + V3 (driven).",
+          "am": "አሁን ቀጣይ → is being + V3 (driven)።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"Questions are being asked by them.\" The active form is ...",
+          "am": "\"Questions are being asked by them.\" The active form is ..."
+        },
+        "options": [
+          {
+            "en": "They are asking questions.",
+            "am": "They are asking questions."
+          },
+          {
+            "en": "They ask questions.",
+            "am": "They ask questions."
+          },
+          {
+            "en": "They have asked questions.",
+            "am": "They have asked questions."
+          },
+          {
+            "en": "They asked questions.",
+            "am": "They asked questions."
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "are being + V3 = present progressive → They are asking questions.",
+          "am": "are being + V3 = አሁን ቀጣይ → They are asking questions።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"Is she watering the plants?\" Passive: ...",
+          "am": "Active: \"Is she watering the plants?\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "Are the plants being watered by her?",
+            "am": "Are the plants being watered by her?"
+          },
+          {
+            "en": "Is the plants being watered by her?",
+            "am": "Is the plants being watered by her?"
+          },
+          {
+            "en": "Are the plants watered by her?",
+            "am": "Are the plants watered by her?"
+          },
+          {
+            "en": "Were the plants being watered by her?",
+            "am": "Were the plants being watered by her?"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "\"Plants\" is plural → Are ... being watered.",
+          "am": "\"Plants\" ብዙ ቁጥር → Are ... being watered።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"Mangesh has bought a car recently.\" Passive: ...",
+          "am": "Active: \"Mangesh has bought a car recently.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "A car has been bought by Mangesh recently.",
+            "am": "A car has been bought by Mangesh recently."
+          },
+          {
+            "en": "A car has bought by Mangesh recently.",
+            "am": "A car has bought by Mangesh recently."
+          },
+          {
+            "en": "A car have been bought by Mangesh recently.",
+            "am": "A car have been bought by Mangesh recently."
+          },
+          {
+            "en": "A car is bought by Mangesh recently.",
+            "am": "A car is bought by Mangesh recently."
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Present perfect → has been + V3; \"a car\" is singular → has.",
+          "am": "አሁን ፍጹም → has been + V3።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The new hospital _____ by the government this year.\" (present perfect)",
+          "am": "\"The new hospital _____ by the government this year.\" (present perfect)"
+        },
+        "options": [
+          {
+            "en": "has built",
+            "am": "has built"
+          },
+          {
+            "en": "have been built",
+            "am": "have been built"
+          },
+          {
+            "en": "has been built",
+            "am": "has been built"
+          },
+          {
+            "en": "is building",
+            "am": "is building"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "The hospital receives the action; present perfect passive = has been + V3.",
+          "am": "ሆስፒታሉ ድርጊቱን ይቀበላል፤ has been + V3።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"I will write a letter.\" Passive: ...",
+          "am": "Active: \"I will write a letter.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "A letter will written by me.",
+            "am": "A letter will written by me."
+          },
+          {
+            "en": "A letter will be written by me.",
+            "am": "A letter will be written by me."
+          },
+          {
+            "en": "A letter will be write by me.",
+            "am": "A letter will be write by me."
+          },
+          {
+            "en": "A letter is written by me.",
+            "am": "A letter is written by me."
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "Simple future → will be + V3; I becomes \"by me\".",
+          "am": "ወደፊት ቀላል → will be + V3፤ I → by me።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"She will help me.\" Passive: ...",
+          "am": "Active: \"She will help me.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "Me will be helped by her.",
+            "am": "Me will be helped by her."
+          },
+          {
+            "en": "She will be helped by me.",
+            "am": "She will be helped by me."
+          },
+          {
+            "en": "I will help by her.",
+            "am": "I will help by her."
+          },
+          {
+            "en": "I will be helped by her.",
+            "am": "I will be helped by her."
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "The object \"me\" becomes the subject \"I\".",
+          "am": "ተሳቢው \"me\" ባለቤቱ \"I\" ይሆናል።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"Will they accept our invitation?\" Passive: ...",
+          "am": "Active: \"Will they accept our invitation?\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "Will our invitation be accepted by them?",
+            "am": "Will our invitation be accepted by them?"
+          },
+          {
+            "en": "Will our invitation accepted by them?",
+            "am": "Will our invitation accepted by them?"
+          },
+          {
+            "en": "Is our invitation accepted by them?",
+            "am": "Is our invitation accepted by them?"
+          },
+          {
+            "en": "Will they be accepted by our invitation?",
+            "am": "Will they be accepted by our invitation?"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "Future question → Will + subject + be + V3.",
+          "am": "የወደፊት ጥያቄ → Will + ባለቤት + be + V3።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Choose the correct past participle (V3) of \"throw\".",
+          "am": "የ\"throw\" ትክክለኛው V3 ..."
+        },
+        "options": [
+          {
+            "en": "threw",
+            "am": "threw"
+          },
+          {
+            "en": "thrown",
+            "am": "thrown"
+          },
+          {
+            "en": "throwed",
+            "am": "throwed"
+          },
+          {
+            "en": "throwing",
+            "am": "throwing"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "throw – threw – thrown.",
+          "am": "throw – threw – thrown።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"We _____ the whole day lounging on the beach.\"",
+          "am": "\"We _____ the whole day lounging on the beach.\""
+        },
+        "options": [
+          {
+            "en": "spend",
+            "am": "spend"
+          },
+          {
+            "en": "had spend",
+            "am": "had spend"
+          },
+          {
+            "en": "spent",
+            "am": "spent"
+          },
+          {
+            "en": "spended",
+            "am": "spended"
+          }
+        ],
+        "answer": 2,
+        "explanation": {
+          "en": "Past action → V2 \"spent\" (spend – spent – spent).",
+          "am": "ያለፈ ድርጊት → V2 \"spent\"።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"The water balloon _____ when it hit its target.\"",
+          "am": "\"The water balloon _____ when it hit its target.\""
+        },
+        "options": [
+          {
+            "en": "busted",
+            "am": "busted"
+          },
+          {
+            "en": "burst",
+            "am": "burst"
+          },
+          {
+            "en": "broken",
+            "am": "broken"
+          },
+          {
+            "en": "bursted",
+            "am": "bursted"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "burst – burst – burst (the same in all forms).",
+          "am": "burst – burst – burst (በሁሉም ቅርጽ አንድ ነው)።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Which verb is REGULAR?",
+          "am": "መደበኛ ግስ የትኛው ነው?"
+        },
+        "options": [
+          {
+            "en": "go",
+            "am": "go"
+          },
+          {
+            "en": "gather",
+            "am": "gather"
+          },
+          {
+            "en": "give",
+            "am": "give"
+          },
+          {
+            "en": "grow",
+            "am": "grow"
+          }
+        ],
+        "answer": 1,
+        "explanation": {
+          "en": "gather – gathered – gathered (adds -ed). The others are irregular.",
+          "am": "gather – gathered – gathered (-ed ይጨምራል)። ሌሎቹ ኢመደበኛ ናቸው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Why do we often use the passive?",
+          "am": "ብዙውን ጊዜ ተገብሮ ለምን እንጠቀማለን?"
+        },
+        "options": [
+          {
+            "en": "When the doer is more important than the action",
+            "am": "When the doer is more important than the action"
+          },
+          {
+            "en": "Only in the future tense",
+            "am": "Only in the future tense"
+          },
+          {
+            "en": "Only in questions",
+            "am": "Only in questions"
+          },
+          {
+            "en": "When the action/object is more important or the doer is unknown",
+            "am": "When the action/object is more important or the doer is unknown"
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "The passive focuses on the action or object; the agent is often unknown or not important.",
+          "am": "ተገብሮ ድርጊቱን ወይም ተሳቢውን ያጎላል፤ ፈጻሚው ብዙ ጊዜ የማይታወቅ ወይም አስፈላጊ ያልሆነ ነው።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "\"English _____ in many countries.\"",
+          "am": "\"English _____ in many countries.\""
+        },
+        "options": [
+          {
+            "en": "is spoken",
+            "am": "is spoken"
+          },
+          {
+            "en": "speaks",
+            "am": "speaks"
+          },
+          {
+            "en": "is speaking",
+            "am": "is speaking"
+          },
+          {
+            "en": "has spoke",
+            "am": "has spoke"
+          }
+        ],
+        "answer": 0,
+        "explanation": {
+          "en": "English does not speak; people speak it → passive is spoken.",
+          "am": "English አይናገርም፤ ይነገራል → is spoken።"
+        },
+        "needs_calculation": false
+      },
+      {
+        "question": {
+          "en": "Active: \"We will not visit the hill station this year.\" Passive: ...",
+          "am": "Active: \"We will not visit the hill station this year.\" Passive: ..."
+        },
+        "options": [
+          {
+            "en": "We will not be visited by the hill station.",
+            "am": "We will not be visited by the hill station."
+          },
+          {
+            "en": "The hill station will not visited by us this year.",
+            "am": "The hill station will not visited by us this year."
+          },
+          {
+            "en": "The hill station is not visited by us this year.",
+            "am": "The hill station is not visited by us this year."
+          },
+          {
+            "en": "The hill station will not be visited by us this year.",
+            "am": "The hill station will not be visited by us this year."
+          }
+        ],
+        "answer": 3,
+        "explanation": {
+          "en": "Future negative → will not be + V3.",
+          "am": "ወደፊት አሉታዊ → will not be + V3።"
+        },
+        "needs_calculation": false
+      }
+    ]
+  }
+}
