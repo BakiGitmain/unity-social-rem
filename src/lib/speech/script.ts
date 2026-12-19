@@ -233,3 +233,28 @@ export function topicSegments(topics: MainTopic[], lang: Lang): Segment[] {
 export function playable(segments: Segment[], hasAmharicVoice: boolean): Segment[] {
   return hasAmharicVoice ? segments : segments.filter((s) => s.lang === "en");
 }
+
+/* ---------- recorded audio (made once by scripts/audio, stored in Supabase Storage) ---------- */
+
+/** Bump when the voices change: every file gets a new name, so old audio is never played. */
+export const AUDIO_VERSION = "v1";
+export const AUDIO_BUCKET = "lesson-audio";
+
+/** cyrb53: small fast 53-bit string hash (same result in the browser and in Node). */
+export function hash53(str: string, seed = 0): string {
+  let h1 = 0xdeadbeef ^ seed;
+  let h2 = 0x41c6ce57 ^ seed;
+  for (let i = 0; i < str.length; i++) {
+    const ch = str.charCodeAt(i);
+    h1 = Math.imul(h1 ^ ch, 2654435761);
+    h2 = Math.imul(h2 ^ ch, 1597334677);
+  }
+  h1 = Math.imul(h1 ^ (h1 >>> 16), 2246822507) ^ Math.imul(h2 ^ (h2 >>> 13), 3266489909);
+  h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
+  return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
+}
+
+/** Storage path of one spoken segment: same text + language = same file, whatever lesson it is in. */
+export function audioPath(seg: Pick<Segment, "text" | "lang">): string {
+  return `${AUDIO_VERSION}/${seg.lang}/${hash53(`${seg.lang}|${seg.text}`)}.mp3`;
+}

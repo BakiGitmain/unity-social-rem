@@ -120,8 +120,8 @@ const DICT = {
   stopReading: { en: "Stop reading", am: "ማንበብ አቁም" },
   readingSpeed: { en: "Reading speed", am: "የንባብ ፍጥነት" },
   noAmharicVoice: {
-    en: "This device has no Amharic voice, so the English notes are read. Microsoft Edge has Amharic voices.",
-    am: "ይህ መሣሪያ የአማርኛ ድምፅ የለውም፤ ስለዚህ የእንግሊዝኛው ማስታወሻ ይነበባል። Microsoft Edge የአማርኛ ድምፅ አለው።",
+    en: "Some Amharic sentences have no recording yet and this device has no Amharic voice, so they were skipped.",
+    am: "አንዳንድ የአማርኛ ዓረፍተ ነገሮች ገና አልተቀዱም፤ ይህ መሣሪያም የአማርኛ ድምፅ ስለሌለው ታልፈዋል።",
   },
   partOf: { en: "Part {n} of {t}", am: "ክፍል {n} ከ{t}" },
   next: { en: "Next", am: "ቀጣይ" },

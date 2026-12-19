@@ -6,13 +6,15 @@ import { Pause, Play, Square, Volume2 } from "lucide-react";
 import type { Lang, LessonSection, MainTopic } from "@/lib/types";
 import type { Locale } from "@/lib/locale";
 import { t } from "@/lib/site-i18n";
-import { playable, sectionSegments, topicSegments, type Segment, type SpeechLang } from "@/lib/speech/script";
+import { AUDIO_BUCKET, audioPath, sectionSegments, topicSegments, type Segment, type SpeechLang } from "@/lib/speech/script";
 
 type View = "learn" | "all" | "topics";
 type State = "idle" | "playing" | "paused";
 
 const RATES = [1, 1.25, 0.8] as const;
 const RATE_KEY = "usr-read-rate";
+/** Recorded voices (made once by scripts/audio): public Supabase Storage files named by audioPath(). */
+const AUDIO_BASE = process.env.NEXT_PUBLIC_SUPABASE_URL ? `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/${AUDIO_BUCKET}` : "";
 
 /** Best voice per language: a natural / online voice when the device has one. */
 function chooseVoice(voices: SpeechSynthesisVoice[], lang: SpeechLang): SpeechSynthesisVoice | null {
@@ -47,8 +49,8 @@ function mark(seg: Segment) {
 
 /**
  * Speaker button on the study page: reads the notes (Learn: the current part; Read all: from the part on screen to
- * the end) or the Main Topics, using the browser's own voices (free, works offline, nothing is sent anywhere).
- * English and Amharic sentences get their own voice; without an Amharic voice the English notes are read.
+ * the end) or the Main Topics with recorded voices (Kokoro / MMS, files in Supabase Storage made by scripts/audio).
+ * A sentence without a file is read by the device voice; nothing about the student is sent anywhere.
  */
 export function ReadAloud({
   view,
@@ -71,15 +73,15 @@ export function ReadAloud({
   const [rateIdx, setRateIdx] = useState(0);
   const [notice, setNotice] = useState(false);
   const voices = useRef<SpeechSynthesisVoice[]>([]);
+  const player = useRef<HTMLAudioElement | null>(null);
   const run = useRef(0);
   const segs = useRef<Segment[]>([]);
   const at = useRef(0);
   const rate = useRef<number>(RATES[0]);
-  const how = useRef<{ lang: Lang; hasAm: boolean }>({ lang: "en", hasAm: false });
   const amUi = locale === "am" ? "am" : "";
 
   useEffect(() => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    if (typeof window === "undefined" || typeof Audio === "undefined") return;
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setSupported(true);
     const saved = Number(localStorage.getItem(RATE_KEY));
@@ -89,20 +91,24 @@ export function ReadAloud({
       rate.current = RATES[i];
     }
     const runs = run; // the chain counter (not a DOM node): bump it on unmount so no queued sentence starts
-    const load = () => (voices.current = speechSynthesis.getVoices());
+    const audio = player;
+    const synth = "speechSynthesis" in window ? window.speechSynthesis : null;
+    const load = () => synth && (voices.current = synth.getVoices());
     load();
-    speechSynthesis.addEventListener("voiceschanged", load);
+    synth?.addEventListener("voiceschanged", load);
     return () => {
-      speechSynthesis.removeEventListener("voiceschanged", load);
+      synth?.removeEventListener("voiceschanged", load);
       runs.current++;
-      speechSynthesis.cancel();
+      synth?.cancel();
+      audio.current?.pause();
       clearMark();
     };
   }, []);
 
+  /** Recorded file first (clear voice); if it is missing, the device voice; if there is none, skip the sentence. */
   const speakAt = useCallback((first: number, myRun: number) => {
-    // One utterance per segment; each one starts the next when it ends. A newer run (pause, stop, restart) ends this chain.
-    const step = (i: number) => {
+    const synth = "speechSynthesis" in window ? window.speechSynthesis : null;
+    const step = (i: number): void => {
       if (myRun !== run.current) return;
       const seg = segs.current[i];
       if (!seg) {
@@ -112,29 +118,53 @@ export function ReadAloud({
         return;
       }
       at.current = i;
-      const u = new SpeechSynthesisUtterance(seg.text);
-      const voice = chooseVoice(voices.current, seg.lang);
-      if (voice) u.voice = voice;
-      u.lang = voice?.lang ?? (seg.lang === "am" ? "am-ET" : "en-US");
-      u.rate = rate.current;
-      u.onstart = () => myRun === run.current && mark(seg);
-      u.onend = () => step(i + 1);
-      u.onerror = (e) => {
-        if (e.error === "interrupted" || e.error === "canceled") return;
-        step(i + 1);
+      const next = (): void => void (myRun === run.current && step(i + 1));
+      const device = (): void => {
+        if (myRun !== run.current) return;
+        const voice = chooseVoice(voices.current, seg.lang);
+        if (!synth || (seg.lang === "am" && !voice)) {
+          if (seg.lang === "am") setNotice(true);
+          return next();
+        }
+        const u = new SpeechSynthesisUtterance(seg.text);
+        if (voice) u.voice = voice;
+        u.lang = voice?.lang ?? "en-US";
+        u.rate = rate.current;
+        u.onstart = () => myRun === run.current && mark(seg);
+        u.onend = next;
+        u.onerror = (e) => (e.error === "interrupted" || e.error === "canceled" ? undefined : next());
+        synth.cancel();
+        setTimeout(() => myRun === run.current && synth.speak(u), 60); // Chrome drops a speak() right after cancel()
       };
-      speechSynthesis.speak(u);
+      const audio = player.current;
+      if (!AUDIO_BASE || !audio) return device();
+      audio.onplaying = () => myRun === run.current && mark(seg);
+      audio.onended = next;
+      audio.onerror = device;
+      audio.src = `${AUDIO_BASE}/${audioPath(seg)}`;
+      audio.playbackRate = rate.current;
+      audio.play().catch((e: unknown) => {
+        // AbortError = we moved on; NotAllowedError = autoplay blocked → device voice
+        if (!(e instanceof DOMException && e.name === "AbortError")) device();
+      });
+      // warm up the next file while this one plays
+      const after = segs.current[i + 1];
+      if (after) fetch(`${AUDIO_BASE}/${audioPath(after)}`, { cache: "force-cache" }).catch(() => {});
     };
     step(first);
   }, []);
 
-  /** Cancel whatever is speaking, then speak from segment i (short delay: Chrome drops a speak() right after cancel()). */
+  const halt = () => {
+    run.current++;
+    if ("speechSynthesis" in window) speechSynthesis.cancel();
+    player.current?.pause();
+  };
+
   const playFrom = useCallback(
     (i: number) => {
-      const myRun = ++run.current;
-      speechSynthesis.cancel();
+      halt();
       setState("playing");
-      setTimeout(() => speakAt(i, myRun), 60);
+      speakAt(i, run.current);
     },
     [speakAt],
   );
@@ -142,23 +172,27 @@ export function ReadAloud({
   const stop = useCallback(() => {
     run.current++;
     if (typeof window !== "undefined" && "speechSynthesis" in window) speechSynthesis.cancel();
+    player.current?.pause();
     setState("idle");
     clearMark();
   }, []);
 
-  const start = () => {
-    if (!voices.current.length) voices.current = speechSynthesis.getVoices();
-    const hasAm = voices.current.some((v) => v.lang.toLowerCase().startsWith("am"));
-    const readLang: Lang = !hasAm && lang !== "en" ? "en" : lang;
-    setNotice(!hasAm && lang !== "en");
-    how.current = { lang: readLang, hasAm };
-    const all =
+  const build = useCallback(
+    (from: number) =>
       view === "topics"
-        ? topicSegments(topics, readLang)
+        ? topicSegments(topics, lang)
         : view === "learn"
-          ? sectionSegments(sections.slice(part, part + 1), readLang, part)
-          : sectionSegments(sections, readLang);
-    segs.current = playable(all, hasAm);
+          ? sectionSegments(sections.slice(from, from + 1), lang, from)
+          : sectionSegments(sections, lang),
+    [view, topics, sections, lang],
+  );
+
+  const start = () => {
+    // Created inside the tap, so phones (iOS) allow this element to play the following sentences too.
+    if (!player.current) player.current = new Audio();
+    if ("speechSynthesis" in window && !voices.current.length) voices.current = speechSynthesis.getVoices();
+    setNotice(false);
+    segs.current = build(part);
     if (!segs.current.length) return;
     const from = view === "all" ? Math.max(0, segs.current.findIndex((s) => s.part >= part)) : 0;
     playFrom(from);
@@ -175,11 +209,11 @@ export function ReadAloud({
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (!playing) return stop();
     const id = setTimeout(() => {
-      segs.current = playable(sectionSegments(sections.slice(part, part + 1), how.current.lang, part), how.current.hasAm);
+      segs.current = build(part);
       playFrom(0);
     }, 450); // after the slide animation, so the highlight finds the new part
     return () => clearTimeout(id);
-  }, [part, view, playing, sections, playFrom, stop]);
+  }, [part, view, playing, build, playFrom, stop]);
 
   useEffect(() => {
     if (!notice) return;
@@ -192,7 +226,8 @@ export function ReadAloud({
     setRateIdx(i);
     rate.current = RATES[i];
     localStorage.setItem(RATE_KEY, String(RATES[i]));
-    if (state === "playing") playFrom(at.current);
+    if (player.current) player.current.playbackRate = RATES[i];
+    if (state === "playing" && player.current?.paused) playFrom(at.current); // device voice: restart the sentence
   };
 
   if (!supported) return null;

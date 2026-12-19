@@ -51,3 +51,7 @@ lessons-inbox/
 # tutorial voice-over audio (generated, never committed)
 tutorial-voice/
 tutorial-voice-v2/
+
+# read-aloud generator (scripts/audio): its own tools and downloaded voice models
+/scripts/audio/node_modules
+/scripts/audio/models

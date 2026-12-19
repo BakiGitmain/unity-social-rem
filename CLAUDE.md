@@ -45,12 +45,17 @@ in English, Amharic, or both.
   when logged in also saved to `lesson_progress` via the `save_lesson_progress` RPC (keeps the higher values), and
   merged on login by `<ProgressSync>`. Shown as bars on lesson cards (unit page) and unit cards (grade page).
 - The full quiz is lazy-loaded in the browser; the notes are hidden while it runs (focus mode).
-- **Read aloud** (speaker button next to the notes-language switch, same places as Rem): browser `speechSynthesis`
-  only (free, offline, nothing sent; NOT OpenAI). Learn = the current part (Next/Back keeps reading), Read all = from
-  the part on screen, Main Topics = all topics. Pure + tested `src/lib/speech/script.ts` (math/symbols → words, IPA
-  dropped, short segments, English/Amharic voice chosen per sentence by script); UI `components/study/read-aloud.tsx`
-  highlights the block being read (`data-speak-part` / `data-speak-blocks`, CSS `.speak-now`). No Amharic voice on the
-  device → reads the English notes with a note (Edge has Amharic voices). Speed 1× / 1.25× / 0.8× in localStorage.
+- **Read aloud** (speaker button next to the notes-language switch, same places as Rem): plays RECORDED human-like
+  voices, free and open source, made on a PC (NOT OpenAI): English = Kokoro-82M `af_heart` (Apache-2.0), Amharic =
+  Meta MMS-TTS amh via sherpa-onnx (CC-BY-NC, fine for this non-commercial site). Files: public bucket `lesson-audio`,
+  `v1/<en|am>/<hash>.mp3`, one per segment, name = `audioPath(seg)` from pure + tested `src/lib/speech/script.ts`
+  (math/symbols → words, IPA dropped, short segments, language per sentence by script). A segment without a file falls
+  back to the device voice (`speechSynthesis`); no Amharic voice either → skipped with a note.
+  **After adding or editing a lesson run** `cd scripts/audio && npm install && node generate.mjs` (only makes missing
+  files; `--lesson=<slug>`, `--dry`; ~1 s per English sentence; uses SUPABASE_SECRET_KEY from .env.local, never print it).
+  Learn = the current part (Next/Back keeps reading), Read all = from the part on screen, Main Topics = all topics. UI
+  `components/study/read-aloud.tsx` (one reused <audio>, first play inside the tap for iOS) highlights the block being
+  read (`data-speak-part` / `data-speak-blocks`, CSS `.speak-now`). Speed 1× / 1.25× / 0.8× in localStorage.
 
 ## Math toolkit (all math lessons)
 - Math is DATA, never images: inline LaTeX in `$…$` in any text (KaTeX: `components/math/tex.tsx`, also in Rem chat via

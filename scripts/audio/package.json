@@ -1,0 +1,12 @@
+{
+  "name": "usr-lesson-audio",
+  "private": true,
+  "type": "module",
+  "description": "Makes the read-aloud MP3s once on a PC (free open-source voices) and uploads them to Supabase Storage. Not part of the website build.",
+  "scripts": { "start": "node generate.mjs" },
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "kokoro-js": "^1.2.1",
+    "sherpa-onnx-node": "^1.12.0"
+  }
+}

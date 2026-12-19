@@ -188,6 +188,10 @@ history. `--update` (`node scripts/lesson-to-sql.mjs --update <file.json>`) stil
 admin, but the generated SQL **refuses to run** if the lesson has admin versions or a draft (so admin edits are never lost).
 Never write migrations that update or delete lesson content by hand.
 
+**Read-aloud voices:** after the push (or any lesson edit) record the new sentences:
+`cd scripts/audio && npm install && node generate.mjs --lesson=<slug>` (only missing files are made; without
+`--lesson` it checks every lesson). Sentences with no recording are read by the device voice until then.
+
 ## 7. Build, run, and wait for approval
 
 1. `npm run build`: must pass with no errors.

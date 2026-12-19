@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Read-aloud generator: a separate Node tool with its own packages.
+    "scripts/audio/**",
   ]),
 ]);
 

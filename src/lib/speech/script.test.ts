@@ -107,3 +107,12 @@ test("topics and playable without an Amharic voice", () => {
   assert.equal(playable(s, false).length, 2);
   assert.equal(playable(s, true).length, 3);
 });
+
+test("audio paths are stable and depend on text + language", async () => {
+  const { audioPath, hash53 } = await import("./script.ts");
+  assert.equal(hash53("hello"), hash53("hello"));
+  assert.notEqual(hash53("hello"), hash53("hello!"));
+  const p = audioPath({ text: "So do I.", lang: "en" });
+  assert.match(p, /^v1\/en\/[0-9a-z]+\.mp3$/);
+  assert.notEqual(p, audioPath({ text: "So do I.", lang: "am" }));
+});
